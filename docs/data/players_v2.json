@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-02T03:48:43.872059+00:00",
+ "generated_at": "2026-12-03T08:34:19.761803+00:00",
  "version": "1.0.0",
- "build": "dbe8a38",
+ "build": "71c4684",
  "total": 796,
- "publishable": 138,
- "tracking": 658,
+ "publishable": 140,
+ "tracking": 656,
  "shown": 796,
  "tracking_capped": 0,
  "outcomes": {
@@ -6995,6 +6995,266 @@
     ],
     "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
     "frase_en": "Called up 1 times by Mi Selección (Federación Mexicana de Fútbol), U17."
+   },
+   "anomalie": [],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Molto giovane (17 anni): ampio margine di sviluppo",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt",
+     "2 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata"
+    ],
+    "next_steps": [
+     "Recuperare statistiche di rendimento (referti gara)",
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Very young (17 yo): plenty of room to develop",
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt",
+     "2 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats"
+    ],
+    "next_steps_en": [
+     "Get performance stats (match reports)",
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
+   "id": 794,
+   "name": "Tadija Cojic",
+   "age": 17,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Tadija Cojic, 17 anni, FK IMT Belgrad U19",
+     "url": "https://www.transfermarkt.us/tadija-cojic/profil/spieler/1435117"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Tadija Cojic, 17 anni, FK IMT Belgrad U19",
+     "url": "https://www.transfermarkt.us/tadija-cojic/profil/spieler/1435117"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Tadija Cojic, 17 anni, FK IMT Belgrad U19",
+     "url": "https://www.transfermarkt.us/tadija-cojic/profil/spieler/1435117"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Attacking Midfield",
+   "club": "FK IMT Belgrad U19",
+   "league": null,
+   "region": "Serbia",
+   "gender": "male",
+   "score": 17,
+   "confidence": 0.63,
+   "breakdown": {
+    "youth": 15.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 2,
+    "detection_count": 2
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "fss.rs",
+     "url": "https://fss.rs/fifa-u17-world-cup-igrac-utakmice-tadija-cojic-kapiten-savo-radanovic-i-strelac-dragan-anokic-nakon-plasmana-u-osminu-finala-svetskog-prvenstva-u-kataru/",
+     "seen": "2026-12-02T03:21:58.600712"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/tadija-cojic/profil/spieler/1435117",
+     "seen": "2026-12-03T08:04:19.487160"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-02T03:21:58.600712",
+   "last_seen": "2026-12-03T08:04:19.487160",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da Fudbalski savez Srbije, Sub-17.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-17"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-17",
+      "fonte": "Fudbalski savez Srbije",
+      "url": "https://fss.rs/fifa-u17-world-cup-igrac-utakmice-tadija-cojic-kapiten-savo-radanovic-i-strelac-dragan-anokic-nakon-plasmana-u-osminu-finala-svetskog-prvenstva-u-kataru/"
+     }
+    ],
+    "fonte": "Fudbalski savez Srbije",
+    "frase_en": "Called up 1 times by Fudbalski savez Srbije, U17."
+   },
+   "anomalie": [],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Molto giovane (17 anni): ampio margine di sviluppo",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt",
+     "2 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata"
+    ],
+    "next_steps": [
+     "Recuperare statistiche di rendimento (referti gara)",
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Very young (17 yo): plenty of room to develop",
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt",
+     "2 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats"
+    ],
+    "next_steps_en": [
+     "Get performance stats (match reports)",
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
+   "id": 795,
+   "name": "Savo Radanovic",
+   "age": 17,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Savo Radanovic, 17 anni, Red Star Belgrade",
+     "url": "https://www.transfermarkt.us/savo-radanovic/profil/spieler/1141848"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Savo Radanovic, 17 anni, Red Star Belgrade",
+     "url": "https://www.transfermarkt.us/savo-radanovic/profil/spieler/1141848"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Savo Radanovic, 17 anni, Red Star Belgrade",
+     "url": "https://www.transfermarkt.us/savo-radanovic/profil/spieler/1141848"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Goalkeeper",
+   "club": "Red Star Belgrade",
+   "league": null,
+   "region": "Serbia",
+   "gender": "male",
+   "score": 17,
+   "confidence": 0.63,
+   "breakdown": {
+    "youth": 15.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 2,
+    "detection_count": 2
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "fss.rs",
+     "url": "https://fss.rs/fifa-u17-world-cup-igrac-utakmice-tadija-cojic-kapiten-savo-radanovic-i-strelac-dragan-anokic-nakon-plasmana-u-osminu-finala-svetskog-prvenstva-u-kataru/",
+     "seen": "2026-12-02T03:21:58.600712"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/savo-radanovic/profil/spieler/1141848",
+     "seen": "2026-12-03T08:04:19.487160"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-02T03:21:58.600712",
+   "last_seen": "2026-12-03T08:04:19.487160",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da Fudbalski savez Srbije, Sub-17.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-17"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-17",
+      "fonte": "Fudbalski savez Srbije",
+      "url": "https://fss.rs/fifa-u17-world-cup-igrac-utakmice-tadija-cojic-kapiten-savo-radanovic-i-strelac-dragan-anokic-nakon-plasmana-u-osminu-finala-svetskog-prvenstva-u-kataru/"
+     }
+    ],
+    "fonte": "Fudbalski savez Srbije",
+    "frase_en": "Called up 1 times by Fudbalski savez Srbije, U17."
    },
    "anomalie": [],
    "publishable": true,
@@ -18791,7 +19051,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 200
+    "detection_count": 201
    },
    "n_sources": 4,
    "sources": [
@@ -18836,7 +19096,7 @@
      "Giovane (19 anni)",
      "Produzione documentata: 12 gol e 9 assist in 33 presenze",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 200 rilevamenti"
+     "Segnale persistente: 201 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -18847,7 +19107,7 @@
      "Young (19 yo)",
      "Documented output: 12 goals and 9 assists in 33 appearances",
      "4 distinct domains mention him",
-     "Persistent signal: 200 detections"
+     "Persistent signal: 201 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -19012,7 +19272,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 206
+    "detection_count": 207
    },
    "n_sources": 4,
    "sources": [
@@ -19057,7 +19317,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 206 rilevamenti"
+     "Segnale persistente: 207 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -19072,7 +19332,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 206 detections"
+     "Persistent signal: 207 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -21325,7 +21585,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 199
+    "detection_count": 200
    },
    "n_sources": 4,
    "sources": [
@@ -21370,7 +21630,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 199 rilevamenti"
+     "Segnale persistente: 200 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -21385,7 +21645,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 199 detections"
+     "Persistent signal: 200 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -21684,7 +21944,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 203
+    "detection_count": 204
    },
    "n_sources": 3,
    "sources": [
@@ -21724,7 +21984,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 203 rilevamenti"
+     "Segnale persistente: 204 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -21739,7 +21999,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 203 detections"
+     "Persistent signal: 204 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -22179,7 +22439,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 194
+    "detection_count": 195
    },
    "n_sources": 2,
    "sources": [
@@ -22214,7 +22474,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 194 rilevamenti"
+     "Segnale persistente: 195 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -22227,7 +22487,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 194 detections"
+     "Persistent signal: 195 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -25159,7 +25419,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 199
+    "detection_count": 200
    },
    "n_sources": 4,
    "sources": [
@@ -25204,7 +25464,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 199 rilevamenti"
+     "Segnale persistente: 200 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -25217,7 +25477,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 199 detections"
+     "Persistent signal: 200 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -25277,7 +25537,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 197
+    "detection_count": 198
    },
    "n_sources": 4,
    "sources": [
@@ -25322,7 +25582,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 197 rilevamenti"
+     "Segnale persistente: 198 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -25337,7 +25597,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 197 detections"
+     "Persistent signal: 198 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -25751,7 +26011,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 199
+    "detection_count": 200
    },
    "n_sources": 2,
    "sources": [
@@ -25786,7 +26046,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 199 rilevamenti"
+     "Segnale persistente: 200 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -25799,7 +26059,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 199 detections"
+     "Persistent signal: 200 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -27481,7 +27741,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 209
+    "detection_count": 210
    },
    "n_sources": 3,
    "sources": [
@@ -27520,7 +27780,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 209 rilevamenti"
+     "Segnale persistente: 210 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -27532,7 +27792,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 209 detections"
+     "Persistent signal: 210 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -46191,7 +46451,7 @@
     "asymmetry": 0.0,
     "selection": 14.0,
     "n_sources": 2,
-    "detection_count": 3
+    "detection_count": 4
    },
    "n_sources": 2,
    "sources": [
@@ -46212,7 +46472,7 @@
    "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-11-05T07:12:31.916508",
-   "last_seen": "2026-11-16T22:26:29.997229",
+   "last_seen": "2026-12-03T08:04:19.487160",
    "selezione": {
     "quante": 2,
     "frase": "Convocato 2 volte da Nigeria Football Federation, Sub-17.",
@@ -83786,252 +84046,6 @@
       "categoria": "sub-17",
       "fonte": "Fudbalski savez Srbije",
       "url": "https://fss.rs/fifa-u17-world-cup-igrac-utakmice-vojin-marinkovic-strelac-nebojsa-grujic-i-heroj-veljko-popovic-nakon-pobede-protiv-kolumbije/"
-     }
-    ],
-    "fonte": "Fudbalski savez Srbije",
-    "frase_en": "Called up 1 times by Fudbalski savez Srbije, U17."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [],
-    "cautions": [
-     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Una sola fonte: non ancora corroborato",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società",
-     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
-    ],
-    "pros_en": [],
-    "cautions_en": [
-     "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "The club appears in no source: re-verify before relying on it",
-     "Single source: not yet corroborated",
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Confirm the birth year with the club",
-     "Find a second independent source (aggregators, local press)"
-    ]
-   }
-  },
-  {
-   "id": 794,
-   "name": "Tadija Cojic",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": null,
-   "region": "Serbia",
-   "gender": "male",
-   "score": 4,
-   "confidence": 0.45,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 0.0,
-    "selection": 4.0,
-    "n_sources": 1,
-    "detection_count": 1
-   },
-   "n_sources": 1,
-   "sources": [
-    {
-     "domain": "fss.rs",
-     "url": "https://fss.rs/fifa-u17-world-cup-igrac-utakmice-tadija-cojic-kapiten-savo-radanovic-i-strelac-dragan-anokic-nakon-plasmana-u-osminu-finala-svetskog-prvenstva-u-kataru/",
-     "seen": "2026-12-02T03:21:58.600712"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
-   "coverage_tier": "standard",
-   "first_detected": "2026-12-02T03:21:58.600712",
-   "last_seen": "2026-12-02T03:21:58.600712",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Fudbalski savez Srbije, Sub-17.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-17"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-17",
-      "fonte": "Fudbalski savez Srbije",
-      "url": "https://fss.rs/fifa-u17-world-cup-igrac-utakmice-tadija-cojic-kapiten-savo-radanovic-i-strelac-dragan-anokic-nakon-plasmana-u-osminu-finala-svetskog-prvenstva-u-kataru/"
-     }
-    ],
-    "fonte": "Fudbalski savez Srbije",
-    "frase_en": "Called up 1 times by Fudbalski savez Srbije, U17."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [],
-    "cautions": [
-     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Una sola fonte: non ancora corroborato",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società",
-     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
-    ],
-    "pros_en": [],
-    "cautions_en": [
-     "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "The club appears in no source: re-verify before relying on it",
-     "Single source: not yet corroborated",
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Confirm the birth year with the club",
-     "Find a second independent source (aggregators, local press)"
-    ]
-   }
-  },
-  {
-   "id": 795,
-   "name": "Savo Radanovic",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": null,
-   "region": "Serbia",
-   "gender": "male",
-   "score": 4,
-   "confidence": 0.45,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 0.0,
-    "selection": 4.0,
-    "n_sources": 1,
-    "detection_count": 1
-   },
-   "n_sources": 1,
-   "sources": [
-    {
-     "domain": "fss.rs",
-     "url": "https://fss.rs/fifa-u17-world-cup-igrac-utakmice-tadija-cojic-kapiten-savo-radanovic-i-strelac-dragan-anokic-nakon-plasmana-u-osminu-finala-svetskog-prvenstva-u-kataru/",
-     "seen": "2026-12-02T03:21:58.600712"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
-   "coverage_tier": "standard",
-   "first_detected": "2026-12-02T03:21:58.600712",
-   "last_seen": "2026-12-02T03:21:58.600712",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Fudbalski savez Srbije, Sub-17.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-17"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-17",
-      "fonte": "Fudbalski savez Srbije",
-      "url": "https://fss.rs/fifa-u17-world-cup-igrac-utakmice-tadija-cojic-kapiten-savo-radanovic-i-strelac-dragan-anokic-nakon-plasmana-u-osminu-finala-svetskog-prvenstva-u-kataru/"
      }
     ],
     "fonte": "Fudbalski savez Srbije",
