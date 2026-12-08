@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-07T09:24:22.835102+00:00",
+ "generated_at": "2026-12-08T02:58:33.229516+00:00",
  "version": "1.0.0",
- "build": "f50df70",
- "total": 803,
+ "build": "5da05d6",
+ "total": 808,
  "publishable": 146,
- "tracking": 657,
- "shown": 803,
+ "tracking": 662,
+ "shown": 808,
  "tracking_capped": 0,
  "outcomes": {
-  "checked": 6,
-  "avg_lead_time_days": 41.7,
+  "checked": 7,
+  "avg_lead_time_days": 38.0,
   "casi": [
    {
     "player_id": 566,
@@ -55,6 +55,15 @@
     "url": "https://m.tribunnews.com/superskor/7818854/sosok-fadly-alberto-hengga-pemain-timnas-indonesia-viral-karena-aksi-tendangan-kungfu-di-epa-u20?page=all&s=paging_new",
     "dominio": "m.tribunnews.com",
     "quando": "2026-11-02T21:52:37.962662"
+   },
+   {
+    "player_id": 767,
+    "nome": "Sega Fall Mbodji",
+    "club": "Génération Foot",
+    "giorni": 16,
+    "url": "https://wiwsport.com/2026/12/07/mondial-u17-auteur-dun-double-sega-fall-mbodji-elu-homme-du-match-face-au-mali/",
+    "dominio": "wiwsport.com",
+    "quando": "2026-12-08T02:28:32.064714"
    },
    {
     "player_id": 379,
@@ -6015,6 +6024,111 @@
    }
   },
   {
+   "id": 767,
+   "name": "Sega Fall Mbodji",
+   "age": 16,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Wiwsport",
+     "tipo": "national_press",
+     "citazione": "Mondial U17 : En vidéo, le but de Sega Fall Mbodji qui église pour les Lionceaux face à la Croatie",
+     "url": "https://wiwsport.com/2026/11/20/mondial-u17-en-video-le-but-de-sega-fall-mbodji-qui-eglise-pour-les-lionceaux-face-a-la-croatie/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Sega Fall Mbodji, 16 anni, Génération Foot",
+     "url": "https://www.transfermarkt.us/sega-mbodji/profil/spieler/1475230"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Sega Fall Mbodji, 16 anni, Génération Foot",
+     "url": "https://www.transfermarkt.us/sega-mbodji/profil/spieler/1475230"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Right Winger",
+   "club": "Génération Foot",
+   "league": null,
+   "region": "Senegal",
+   "gender": "male",
+   "score": 19,
+   "confidence": 0.73,
+   "breakdown": {
+    "youth": 18.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 2,
+    "detection_count": 3
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "wiwsport.com",
+     "url": "https://wiwsport.com/2026/11/20/mondial-u17-en-video-le-but-de-sega-fall-mbodji-qui-eglise-pour-les-lionceaux-face-a-la-croatie/",
+     "seen": "2026-11-21T07:37:08.422975"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/sega-mbodji/profil/spieler/1475230",
+     "seen": "2026-11-21T19:40:42.931550"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {},
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-11-21T07:37:08.422975",
+   "last_seen": "2026-12-08T02:28:32.064714",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Molto giovane (16 anni): ampio margine di sviluppo",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt",
+     "2 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata"
+    ],
+    "next_steps": [
+     "Recuperare statistiche di rendimento (referti gara)",
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Very young (16 yo): plenty of room to develop",
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt",
+     "2 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats"
+    ],
+    "next_steps_en": [
+     "Get performance stats (match reports)",
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
    "id": 49,
    "name": "Gui Amorim",
    "age": 17,
@@ -7569,111 +7683,6 @@
    "coverage_tier": "low_coverage",
    "first_detected": "2026-09-21T05:18:51.145487",
    "last_seen": "2026-09-21T13:12:26.817521",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": true,
-   "assessment": {
-    "pros": [
-     "Molto giovane (16 anni): ampio margine di sviluppo",
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "Nome e club scritti da Transfermarkt",
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Nessuna statistica di rendimento documentata"
-    ],
-    "next_steps": [
-     "Recuperare statistiche di rendimento (referti gara)",
-     "Richiedere video o programmare una visione diretta",
-     "Telefonata al club: conferma anagrafica e status contrattuale"
-    ],
-    "pros_en": [
-     "Very young (16 yo): plenty of room to develop",
-     "Minor context: potentially underpriced",
-     "Name and club stated by Transfermarkt",
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "No documented performance stats"
-    ],
-    "next_steps_en": [
-     "Get performance stats (match reports)",
-     "Request video or schedule a live viewing",
-     "Call the club: confirm identity and contract status"
-    ]
-   }
-  },
-  {
-   "id": 767,
-   "name": "Sega Fall Mbodji",
-   "age": 16,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Wiwsport",
-     "tipo": "national_press",
-     "citazione": "Mondial U17 : En vidéo, le but de Sega Fall Mbodji qui église pour les Lionceaux face à la Croatie",
-     "url": "https://wiwsport.com/2026/11/20/mondial-u17-en-video-le-but-de-sega-fall-mbodji-qui-eglise-pour-les-lionceaux-face-a-la-croatie/"
-    },
-    "club": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Sega Fall Mbodji, 16 anni, Génération Foot",
-     "url": "https://www.transfermarkt.us/sega-mbodji/profil/spieler/1475230"
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Sega Fall Mbodji, 16 anni, Génération Foot",
-     "url": "https://www.transfermarkt.us/sega-mbodji/profil/spieler/1475230"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Right Winger",
-   "club": "Génération Foot",
-   "league": null,
-   "region": "Senegal",
-   "gender": "male",
-   "score": 16,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 18.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 0.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "wiwsport.com",
-     "url": "https://wiwsport.com/2026/11/20/mondial-u17-en-video-le-but-de-sega-fall-mbodji-qui-eglise-pour-les-lionceaux-face-a-la-croatie/",
-     "seen": "2026-11-21T07:37:08.422975"
-    },
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/sega-mbodji/profil/spieler/1475230",
-     "seen": "2026-11-21T19:40:42.931550"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {},
-   "identity_complete": true,
-   "review_flags": "eta_dichiarato,club_dichiarato",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-11-21T07:37:08.422975",
-   "last_seen": "2026-11-21T19:40:42.931550",
    "selezione": {},
    "anomalie": [],
    "publishable": true,
@@ -19704,7 +19713,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 206
+    "detection_count": 207
    },
    "n_sources": 4,
    "sources": [
@@ -19749,7 +19758,7 @@
      "Giovane (19 anni)",
      "Produzione documentata: 12 gol e 9 assist in 33 presenze",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 206 rilevamenti"
+     "Segnale persistente: 207 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -19760,7 +19769,7 @@
      "Young (19 yo)",
      "Documented output: 12 goals and 9 assists in 33 appearances",
      "4 distinct domains mention him",
-     "Persistent signal: 206 detections"
+     "Persistent signal: 207 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -20032,7 +20041,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 214
+    "detection_count": 215
    },
    "n_sources": 4,
    "sources": [
@@ -20077,7 +20086,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 214 rilevamenti"
+     "Segnale persistente: 215 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -20092,7 +20101,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 214 detections"
+     "Persistent signal: 215 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -20421,7 +20430,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 211
+    "detection_count": 212
    },
    "n_sources": 3,
    "sources": [
@@ -20461,7 +20470,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 211 rilevamenti"
+     "Segnale persistente: 212 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -20476,7 +20485,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 211 detections"
+     "Persistent signal: 212 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -22238,7 +22247,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 206
+    "detection_count": 207
    },
    "n_sources": 4,
    "sources": [
@@ -22283,7 +22292,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 206 rilevamenti"
+     "Segnale persistente: 207 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -22298,7 +22307,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 206 detections"
+     "Persistent signal: 207 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -22597,7 +22606,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 210
+    "detection_count": 211
    },
    "n_sources": 3,
    "sources": [
@@ -22637,7 +22646,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 210 rilevamenti"
+     "Segnale persistente: 211 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -22652,7 +22661,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 210 detections"
+     "Persistent signal: 211 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -23195,7 +23204,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 202
+    "detection_count": 203
    },
    "n_sources": 2,
    "sources": [
@@ -23230,7 +23239,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 202 rilevamenti"
+     "Segnale persistente: 203 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -23243,7 +23252,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 202 detections"
+     "Persistent signal: 203 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -26074,7 +26083,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 207
+    "detection_count": 208
    },
    "n_sources": 4,
    "sources": [
@@ -26119,7 +26128,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 207 rilevamenti"
+     "Segnale persistente: 208 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -26132,7 +26141,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 207 detections"
+     "Persistent signal: 208 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -26192,7 +26201,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 204
+    "detection_count": 205
    },
    "n_sources": 4,
    "sources": [
@@ -26237,7 +26246,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 204 rilevamenti"
+     "Segnale persistente: 205 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -26252,7 +26261,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 204 detections"
+     "Persistent signal: 205 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -26770,7 +26779,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 206
+    "detection_count": 207
    },
    "n_sources": 2,
    "sources": [
@@ -26805,7 +26814,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 206 rilevamenti"
+     "Segnale persistente: 207 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -26818,7 +26827,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 206 detections"
+     "Persistent signal: 207 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -28398,7 +28407,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 217
+    "detection_count": 218
    },
    "n_sources": 3,
    "sources": [
@@ -28437,7 +28446,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 217 rilevamenti"
+     "Segnale persistente: 218 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -28449,7 +28458,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 217 detections"
+     "Persistent signal: 218 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -28509,7 +28518,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 215
+    "detection_count": 216
    },
    "n_sources": 3,
    "sources": [
@@ -28548,7 +28557,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 215 rilevamenti"
+     "Segnale persistente: 216 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -28560,7 +28569,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 215 detections"
+     "Persistent signal: 216 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -32932,7 +32941,7 @@
     "asymmetry": -20.0,
     "selection": 4.0,
     "n_sources": 2,
-    "detection_count": 39
+    "detection_count": 40
    },
    "n_sources": 2,
    "sources": [
@@ -32953,7 +32962,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,gia_coperto_da_tutti",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-08T02:28:32.064714",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -32982,7 +32991,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 39 rilevamenti"
+     "Segnale persistente: 40 rilevamenti"
     ],
     "cautions": [
      "Nessuna statistica di rendimento documentata",
@@ -32995,7 +33004,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
      "2 distinct domains mention him",
-     "Persistent signal: 39 detections"
+     "Persistent signal: 40 detections"
     ],
     "cautions_en": [
      "No documented performance stats",
@@ -33055,7 +33064,7 @@
     "asymmetry": -20.0,
     "selection": 4.0,
     "n_sources": 2,
-    "detection_count": 38
+    "detection_count": 39
    },
    "n_sources": 2,
    "sources": [
@@ -33076,7 +33085,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,gia_coperto_da_tutti",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-08T02:28:32.064714",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -33105,7 +33114,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 38 rilevamenti"
+     "Segnale persistente: 39 rilevamenti"
     ],
     "cautions": [
      "Nessuna statistica di rendimento documentata",
@@ -33118,7 +33127,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
      "2 distinct domains mention him",
-     "Persistent signal: 38 detections"
+     "Persistent signal: 39 detections"
     ],
     "cautions_en": [
      "No documented performance stats",
@@ -34356,20 +34365,20 @@
    },
    "position": "Centre-Forward",
    "club": "Inter",
-   "league": null,
+   "league": "Serie A",
    "region": "Senegal",
    "gender": "male",
    "score": 0,
-   "confidence": 0.91,
+   "confidence": 1.0,
    "breakdown": {
     "youth": 7.0,
     "production": 0.0,
     "asymmetry": -20.0,
     "selection": 0.0,
-    "n_sources": 3,
-    "detection_count": 4
+    "n_sources": 4,
+    "detection_count": 5
    },
-   "n_sources": 3,
+   "n_sources": 4,
    "sources": [
     {
      "domain": "wiwsport.com",
@@ -34385,9 +34394,14 @@
      "domain": "us.soccerway.com",
      "url": "https://us.soccerway.com/player/mendy-paul/08diwGf5/",
      "seen": "2026-10-28T22:46:31.972702"
+    },
+    {
+     "domain": "soccerway.com",
+     "url": "https://www.soccerway.com/player/mendy-paul/08diwGf5/",
+     "seen": "2026-12-08T02:28:32.064714"
     }
    ],
-   "n_sources_registro": 2,
+   "n_sources_registro": 3,
    "stats": {
     "goals": 0,
     "assists": 0,
@@ -34398,7 +34412,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,gia_coperto_da_tutti",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-10-21T17:34:25.188613",
-   "last_seen": "2026-11-20T07:39:29.256882",
+   "last_seen": "2026-12-08T02:28:32.064714",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -34406,7 +34420,8 @@
     "pros": [
      "Giovane (19 anni)",
      "Nome e club scritti da Wiwsport",
-     "3 domini distinti lo nominano"
+     "4 domini distinti lo nominano",
+     "Segnale persistente: 5 rilevamenti"
     ],
     "cautions": [
      "Nessuna statistica di rendimento documentata",
@@ -34418,7 +34433,8 @@
     "pros_en": [
      "Young (19 yo)",
      "Name and club stated by Wiwsport",
-     "3 distinct domains mention him"
+     "4 distinct domains mention him",
+     "Persistent signal: 5 detections"
     ],
     "cautions_en": [
      "No documented performance stats",
@@ -36664,6 +36680,192 @@
    }
   },
   {
+   "id": 709,
+   "name": "John Carlo Rendon",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Philippine Football Federation",
+     "tipo": "federation",
+     "citazione": "Before that, the Macau goalkeeper saved five shots on goal by Sylar Alcantara, Quito Pascual, Oliverio, John Carlo Rendon, and Micah Alva.",
+     "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "Philippines",
+   "gender": "male",
+   "score": 30,
+   "confidence": 1.0,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 0.0,
+    "selection": 24.0,
+    "n_sources": 3,
+    "detection_count": 10
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "pff.org.ph",
+     "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/",
+     "seen": "2026-10-28T13:24:37.898261"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/john-rendon/profil/spieler/1538258",
+     "seen": "2026-10-28T22:46:31.972702"
+    },
+    {
+     "domain": "transfermarkt.co.uk",
+     "url": "https://www.transfermarkt.co.uk/john-rendon/profil/spieler/1538258",
+     "seen": "2026-12-08T02:28:32.064714"
+    }
+   ],
+   "n_sources_registro": 3,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-10-28T13:24:37.898261",
+   "last_seen": "2026-12-08T02:28:32.064714",
+   "selezione": {
+    "quante": 6,
+    "frase": "Convocato 6 volte da Philippine Football Federation, Sub-15.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-15"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-15",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/"
+     },
+     {
+      "data": "",
+      "categoria": "sub-15",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#authorImage"
+     },
+     {
+      "data": "",
+      "categoria": "sub-15",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#blogposting"
+     },
+     {
+      "data": "",
+      "categoria": "sub-15",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#breadcrumblist"
+     },
+     {
+      "data": "",
+      "categoria": "sub-15",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#organizationLogo"
+     },
+     {
+      "data": "",
+      "categoria": "sub-15",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#webpage"
+     }
+    ],
+    "fonte": "Philippine Football Federation",
+    "frase_en": "Called up 6 times by Philippine Football Federation, U15."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "6 convocazioni di Philippine Football Federation, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "6 call-ups by Philippine Football Federation, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/",
+      "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#authorImage",
+      "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#blogposting",
+      "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#breadcrumblist"
+     ],
+     "dati": {
+      "convocazioni": 6,
+      "tipi_fonte": [
+       "aggregator",
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "3 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata",
+     "Club non identificato"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "3 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "The club appears in no source: re-verify before relying on it",
+     "No documented performance stats",
+     "Age not confirmed",
+     "Club not identified"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
    "id": 161,
    "name": "Lovro Majer",
    "age": null,
@@ -36943,6 +37145,178 @@
      "Age not confirmed"
     ],
     "next_steps_en": [
+     "Confirm the birth year with the club"
+    ]
+   }
+  },
+  {
+   "id": 570,
+   "name": "Duncan Musialela",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "South African Football Association",
+     "tipo": "federation",
+     "citazione": "Amajita found themselves a goal down from a Duncan Musialela header as early as the 28th minute.",
+     "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "South Africa",
+   "gender": "male",
+   "score": 29,
+   "confidence": 0.91,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 4.0,
+    "asymmetry": 0.0,
+    "selection": 22.0,
+    "n_sources": 3,
+    "detection_count": 9
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "safa.net",
+     "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/",
+     "seen": "2026-09-25T21:45:40.789129"
+    },
+    {
+     "domain": "besoccer.com",
+     "url": "https://www.besoccer.com/player/duncan-musialela-3882265",
+     "seen": "2026-10-08T06:31:45.040268"
+    },
+    {
+     "domain": "bg.soccerway.com",
+     "url": "https://bg.soccerway.com/player/musialela-duncan/jRKjby1E/",
+     "seen": "2026-12-08T02:28:32.064714"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-09-25T21:45:40.789129",
+   "last_seen": "2026-12-08T02:28:32.064714",
+   "selezione": {
+    "quante": 4,
+    "frase": "Convocato 4 volte da South African Football Association, Sub-20.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-20"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-20",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/"
+     },
+     {
+      "data": "",
+      "categoria": "sub-20",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#article"
+     },
+     {
+      "data": "",
+      "categoria": "sub-20",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#breadcrumb"
+     },
+     {
+      "data": "",
+      "categoria": "sub-20",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#primaryimage"
+     }
+    ],
+    "fonte": "South African Football Association",
+    "frase_en": "Called up 4 times by South African Football Association, U20."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "4 convocazioni di South African Football Association, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "4 call-ups by South African Football Association, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/",
+      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#article",
+      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#breadcrumb",
+      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#primaryimage"
+     ],
+     "dati": {
+      "convocazioni": 4,
+      "tipi_fonte": [
+       "aggregator",
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 1 gol",
+     "3 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Età non confermata",
+     "Club non identificato"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società"
+    ],
+    "pros_en": [
+     "Documented output: 1 goals",
+     "3 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "The club appears in no source: re-verify before relying on it",
+     "Age not confirmed",
+     "Club not identified"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
      "Confirm the birth year with the club"
     ]
    }
@@ -40460,173 +40834,6 @@
    }
   },
   {
-   "id": 570,
-   "name": "Duncan Musialela",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "South African Football Association",
-     "tipo": "federation",
-     "citazione": "Amajita found themselves a goal down from a Duncan Musialela header as early as the 28th minute.",
-     "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": null,
-   "region": "South Africa",
-   "gender": "male",
-   "score": 23,
-   "confidence": 0.73,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 4.0,
-    "asymmetry": 0.0,
-    "selection": 22.0,
-    "n_sources": 2,
-    "detection_count": 8
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "safa.net",
-     "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/",
-     "seen": "2026-09-25T21:45:40.789129"
-    },
-    {
-     "domain": "besoccer.com",
-     "url": "https://www.besoccer.com/player/duncan-musialela-3882265",
-     "seen": "2026-10-08T06:31:45.040268"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 1,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-25T21:45:40.789129",
-   "last_seen": "2026-11-20T07:39:29.256882",
-   "selezione": {
-    "quante": 4,
-    "frase": "Convocato 4 volte da South African Football Association, Sub-20.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-20"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-20",
-      "fonte": "South African Football Association",
-      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/"
-     },
-     {
-      "data": "",
-      "categoria": "sub-20",
-      "fonte": "South African Football Association",
-      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#article"
-     },
-     {
-      "data": "",
-      "categoria": "sub-20",
-      "fonte": "South African Football Association",
-      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#breadcrumb"
-     },
-     {
-      "data": "",
-      "categoria": "sub-20",
-      "fonte": "South African Football Association",
-      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#primaryimage"
-     }
-    ],
-    "fonte": "South African Football Association",
-    "frase_en": "Called up 4 times by South African Football Association, U20."
-   },
-   "anomalie": [
-    {
-     "codice": "asimmetria_copertura",
-     "titolo": "Scelto dalla federazione, assente dalla stampa",
-     "frase": "4 convocazioni di South African Football Association, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
-     "frase_en": "4 call-ups by South African Football Association, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
-     "forza": "indicativa",
-     "prove": [
-      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/",
-      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#article",
-      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#breadcrumb",
-      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#primaryimage"
-     ],
-     "dati": {
-      "convocazioni": 4,
-      "tipi_fonte": [
-       "aggregator",
-       "federation"
-      ]
-     }
-    }
-   ],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Produzione documentata: 1 gol",
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Età non confermata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società"
-    ],
-    "pros_en": [
-     "Documented output: 1 goals",
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "Age not confirmed",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Confirm the birth year with the club"
-    ]
-   }
-  },
-  {
    "id": 475,
    "name": "Ramotalahi Kareem",
    "age": null,
@@ -40907,187 +41114,6 @@
       "https://pff.org.ph/3rd-asian-cup-stint-for-filipinas-u17-after-27-qualifier-sweep/#authorImage",
       "https://pff.org.ph/3rd-asian-cup-stint-for-filipinas-u17-after-27-qualifier-sweep/#breadcrumblist",
       "https://pff.org.ph/3rd-asian-cup-stint-for-filipinas-u17-after-27-qualifier-sweep/#listItem"
-     ],
-     "dati": {
-      "convocazioni": 6,
-      "tipi_fonte": [
-       "aggregator",
-       "federation"
-      ]
-     }
-    }
-   ],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats",
-     "Age not confirmed",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Confirm the birth year with the club",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 709,
-   "name": "John Carlo Rendon",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Philippine Football Federation",
-     "tipo": "federation",
-     "citazione": "Before that, the Macau goalkeeper saved five shots on goal by Sylar Alcantara, Quito Pascual, Oliverio, John Carlo Rendon, and Micah Alva.",
-     "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": null,
-   "region": "Philippines",
-   "gender": "male",
-   "score": 22,
-   "confidence": 0.73,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 0.0,
-    "selection": 24.0,
-    "n_sources": 2,
-    "detection_count": 9
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "pff.org.ph",
-     "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/",
-     "seen": "2026-10-28T13:24:37.898261"
-    },
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/john-rendon/profil/spieler/1538258",
-     "seen": "2026-10-28T22:46:31.972702"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-10-28T13:24:37.898261",
-   "last_seen": "2026-11-20T07:39:29.256882",
-   "selezione": {
-    "quante": 6,
-    "frase": "Convocato 6 volte da Philippine Football Federation, Sub-15.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-15"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-15",
-      "fonte": "Philippine Football Federation",
-      "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/"
-     },
-     {
-      "data": "",
-      "categoria": "sub-15",
-      "fonte": "Philippine Football Federation",
-      "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#authorImage"
-     },
-     {
-      "data": "",
-      "categoria": "sub-15",
-      "fonte": "Philippine Football Federation",
-      "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#blogposting"
-     },
-     {
-      "data": "",
-      "categoria": "sub-15",
-      "fonte": "Philippine Football Federation",
-      "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#breadcrumblist"
-     },
-     {
-      "data": "",
-      "categoria": "sub-15",
-      "fonte": "Philippine Football Federation",
-      "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#organizationLogo"
-     },
-     {
-      "data": "",
-      "categoria": "sub-15",
-      "fonte": "Philippine Football Federation",
-      "url": "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#webpage"
-     }
-    ],
-    "fonte": "Philippine Football Federation",
-    "frase_en": "Called up 6 times by Philippine Football Federation, U15."
-   },
-   "anomalie": [
-    {
-     "codice": "asimmetria_copertura",
-     "titolo": "Scelto dalla federazione, assente dalla stampa",
-     "frase": "6 convocazioni di Philippine Football Federation, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
-     "frase_en": "6 call-ups by Philippine Football Federation, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
-     "forza": "indicativa",
-     "prove": [
-      "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/",
-      "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#authorImage",
-      "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#blogposting",
-      "https://pff.org.ph/3-in-a-row-for-ph-in-fifa-u15-world-cup/#breadcrumblist"
      ],
      "dati": {
       "convocazioni": 6,
@@ -46361,6 +46387,134 @@
      "Verify the current club",
      "Confirm the birth year with the club",
      "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 748,
+   "name": "Fuki Ito",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Nigeria Football Federation",
+     "tipo": "federation",
+     "citazione": "Fuki Ito’s 80 th minute strike a mere consolation for the Asians",
+     "url": "https://thenff.com/fifa-u17-womens-world-cup-nigeria-champions-of-the-world/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Soccerway",
+     "tipo": "aggregator",
+     "citazione": "Fuki Ito (Beleza) Stats",
+     "url": "https://www.soccerway.com/player/ito-fuki/tjGn5Ttn/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Midfielder",
+   "club": "Beleza W",
+   "league": null,
+   "region": "Nigeria",
+   "gender": "female",
+   "score": 16,
+   "confidence": 0.91,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 3,
+    "detection_count": 3
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "thenff.com",
+     "url": "https://thenff.com/fifa-u17-womens-world-cup-nigeria-champions-of-the-world/",
+     "seen": "2026-11-07T22:13:01.552863"
+    },
+    {
+     "domain": "us.soccerway.com",
+     "url": "https://us.soccerway.com/player/ito-fuki/tjGn5Ttn/",
+     "seen": "2026-11-08T06:33:37.175902"
+    },
+    {
+     "domain": "soccerway.com",
+     "url": "https://www.soccerway.com/player/ito-fuki/tjGn5Ttn/",
+     "seen": "2026-12-08T02:28:32.064714"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,eta_assente,club_dichiarato",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-11-07T22:13:01.552863",
+   "last_seen": "2026-12-08T02:28:32.064714",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da Nigeria Football Federation, Sub-17.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-17"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-17",
+      "fonte": "Nigeria Football Federation",
+      "url": "https://thenff.com/fifa-u17-womens-world-cup-nigeria-champions-of-the-world/"
+     }
+    ],
+    "fonte": "Nigeria Football Federation",
+    "frase_en": "Called up 1 times by Nigeria Football Federation, U17."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Soccerway",
+     "3 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Soccerway",
+     "3 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Get performance stats (match reports)"
     ]
    }
   },
@@ -54754,129 +54908,6 @@
      "Verify the current club",
      "Confirm the birth year with the club",
      "Find a second independent source (aggregators, local press)"
-    ]
-   }
-  },
-  {
-   "id": 748,
-   "name": "Fuki Ito",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Nigeria Football Federation",
-     "tipo": "federation",
-     "citazione": "Fuki Ito’s 80 th minute strike a mere consolation for the Asians",
-     "url": "https://thenff.com/fifa-u17-womens-world-cup-nigeria-champions-of-the-world/"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Midfielder",
-   "club": "Beleza W",
-   "league": null,
-   "region": "Nigeria",
-   "gender": "female",
-   "score": 11,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 4.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "thenff.com",
-     "url": "https://thenff.com/fifa-u17-womens-world-cup-nigeria-champions-of-the-world/",
-     "seen": "2026-11-07T22:13:01.552863"
-    },
-    {
-     "domain": "us.soccerway.com",
-     "url": "https://us.soccerway.com/player/ito-fuki/tjGn5Ttn/",
-     "seen": "2026-11-08T06:33:37.175902"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {},
-   "identity_complete": false,
-   "review_flags": "eta_mancante,eta_assente,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-11-07T22:13:01.552863",
-   "last_seen": "2026-11-08T06:33:37.175902",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Nigeria Football Federation, Sub-17.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-17"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-17",
-      "fonte": "Nigeria Football Federation",
-      "url": "https://thenff.com/fifa-u17-womens-world-cup-nigeria-champions-of-the-world/"
-     }
-    ],
-    "fonte": "Nigeria Football Federation",
-    "frase_en": "Called up 1 times by Nigeria Football Federation, U17."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Confermare l'anno di nascita con la società",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced",
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Confirm the birth year with the club",
-     "Get performance stats (match reports)"
     ]
    }
   },
@@ -70235,7 +70266,7 @@
     "asymmetry": 0.0,
     "selection": 4.0,
     "n_sources": 2,
-    "detection_count": 3
+    "detection_count": 4
    },
    "n_sources": 2,
    "sources": [
@@ -70261,7 +70292,7 @@
    "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-11-07T22:13:01.552863",
-   "last_seen": "2026-11-20T07:39:29.256882",
+   "last_seen": "2026-12-08T02:28:32.064714",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da Nigeria Football Federation, Sub-17.",
@@ -84669,14 +84700,14 @@
    "region": "Senegal",
    "gender": "male",
    "score": 4,
-   "confidence": 0.63,
+   "confidence": 0.73,
    "breakdown": {
     "youth": 6.0,
     "production": 0.0,
     "asymmetry": 0.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 2
+    "detection_count": 3
    },
    "n_sources": 2,
    "sources": [
@@ -84702,7 +84733,7 @@
    "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-11-26T08:46:43.071280",
-   "last_seen": "2026-11-26T21:49:49.577421",
+   "last_seen": "2026-12-08T02:28:32.064714",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -85059,6 +85090,236 @@
     ],
     "fonte": "Fudbalski savez Srbije",
     "frase_en": "Called up 1 times by Fudbalski savez Srbije, U17."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 806,
+   "name": "Djigui Koita",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Wiwsport",
+     "tipo": "national_press",
+     "citazione": "À la 13e minute, Djigui Koita a ouvert le score sur un coup franc direct parfaitement exécuté.",
+     "url": "https://wiwsport.com/2026/12/07/mondial-u17-heroiques-les-lionceaux-eliminent-le-mali-aux-tirs-au-but-6-5-apres-un-nul-spectaculaire-2-2/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "Senegal",
+   "gender": "male",
+   "score": 4,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 4.0,
+    "asymmetry": 0.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "wiwsport.com",
+     "url": "https://wiwsport.com/2026/12/07/mondial-u17-heroiques-les-lionceaux-eliminent-le-mali-aux-tirs-au-but-6-5-apres-un-nul-spectaculaire-2-2/",
+     "seen": "2026-12-08T02:28:32.064714"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-08T02:28:32.064714",
+   "last_seen": "2026-12-08T02:28:32.064714",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 1 gol"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Età non confermata",
+     "Club non identificato"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [
+     "Documented output: 1 goals"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "Age not confirmed",
+     "Club not identified"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 808,
+   "name": "Fred Acheampong",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Ghana Football Association",
+     "tipo": "federation",
+     "citazione": "Fred Acheampong gets FIFA U17 World Cup-final role",
+     "url": "https://www.ghanafa.org/fred-acheampong-gets-fifa-u17-world-cup-final-role"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "Ghana",
+   "gender": "unknown",
+   "score": 4,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 0.0,
+    "selection": 4.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "ghanafa.org",
+     "url": "https://www.ghanafa.org/fred-acheampong-gets-fifa-u17-world-cup-final-role",
+     "seen": "2026-12-08T02:28:32.064714"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-08T02:28:32.064714",
+   "last_seen": "2026-12-08T02:28:32.064714",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da Ghana Football Association, Sub-17.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-17"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-17",
+      "fonte": "Ghana Football Association",
+      "url": "https://www.ghanafa.org/fred-acheampong-gets-fifa-u17-world-cup-final-role"
+     }
+    ],
+    "fonte": "Ghana Football Association",
+    "frase_en": "Called up 1 times by Ghana Football Association, U17."
    },
    "anomalie": [],
    "publishable": false,
@@ -90435,6 +90696,315 @@
    "coverage_tier": "low_coverage",
    "first_detected": "2026-12-02T03:21:58.600712",
    "last_seen": "2026-12-02T03:21:58.600712",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 804,
+   "name": "Abdou Karim Diallo",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "Senegal",
+   "gender": "male",
+   "score": 3,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 0.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "wiwsport.com",
+     "url": "https://wiwsport.com/2026/12/07/mondial-u17-heroiques-les-lionceaux-eliminent-le-mali-aux-tirs-au-but-6-5-apres-un-nul-spectaculaire-2-2/",
+     "seen": "2026-12-08T02:28:32.064714"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-08T02:28:32.064714",
+   "last_seen": "2026-12-08T02:28:32.064714",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 805,
+   "name": "Ibrahima Konté",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "Senegal",
+   "gender": "male",
+   "score": 3,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 0.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "wiwsport.com",
+     "url": "https://wiwsport.com/2026/12/07/mondial-u17-heroiques-les-lionceaux-eliminent-le-mali-aux-tirs-au-but-6-5-apres-un-nul-spectaculaire-2-2/",
+     "seen": "2026-12-08T02:28:32.064714"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-08T02:28:32.064714",
+   "last_seen": "2026-12-08T02:28:32.064714",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 807,
+   "name": "Baba Camara",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Wiwsport",
+     "tipo": "national_press",
+     "citazione": "Baba Camara n’a rien pu faire face à cette frappe.",
+     "url": "https://wiwsport.com/2026/12/07/mondial-u17-heroiques-les-lionceaux-eliminent-le-mali-aux-tirs-au-but-6-5-apres-un-nul-spectaculaire-2-2/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "Senegal",
+   "gender": "male",
+   "score": 3,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 0.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "wiwsport.com",
+     "url": "https://wiwsport.com/2026/12/07/mondial-u17-heroiques-les-lionceaux-eliminent-le-mali-aux-tirs-au-but-6-5-apres-un-nul-spectaculaire-2-2/",
+     "seen": "2026-12-08T02:28:32.064714"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-08T02:28:32.064714",
+   "last_seen": "2026-12-08T02:28:32.064714",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
