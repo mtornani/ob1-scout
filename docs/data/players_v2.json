@@ -1,16 +1,25 @@
 {
- "generated_at": "2026-12-10T23:40:02.838975+00:00",
+ "generated_at": "2026-12-11T15:56:07.569905+00:00",
  "version": "1.0.0",
- "build": "62c1129",
- "total": 809,
- "publishable": 149,
- "tracking": 660,
- "shown": 809,
+ "build": "8170ee6",
+ "total": 811,
+ "publishable": 150,
+ "tracking": 661,
+ "shown": 811,
  "tracking_capped": 0,
  "outcomes": {
-  "checked": 7,
-  "avg_lead_time_days": 38.0,
+  "checked": 8,
+  "avg_lead_time_days": 42.5,
   "casi": [
+   {
+    "player_id": 583,
+    "nome": "Gilberto Mora",
+    "club": "Club Tijuana",
+    "giorni": 74,
+    "url": "https://khelnow.com/football/world-football-all-u20-players-heading-fifa-world-cup-202606",
+    "dominio": "khelnow.com",
+    "quando": "2026-12-11T15:36:42.823835"
+   },
    {
     "player_id": 566,
     "nome": "Lê Sỹ Bách",
@@ -4352,6 +4361,115 @@
    }
   },
   {
+   "id": 583,
+   "name": "Gilberto Mora",
+   "age": 17,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Gilberto Rafael Mora Zambrano, 17 anni, Club Tijuana",
+     "url": "https://www.transfermarkt.us/gilberto-mora/profil/spieler/1155723"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Gilberto Rafael Mora Zambrano, 17 anni, Club Tijuana",
+     "url": "https://www.transfermarkt.us/gilberto-mora/profil/spieler/1155723"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Gilberto Rafael Mora Zambrano, 17 anni, Club Tijuana",
+     "url": "https://www.transfermarkt.us/gilberto-mora/profil/spieler/1155723"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "forward",
+   "club": "Club Tijuana",
+   "league": null,
+   "region": "Brazil",
+   "gender": "male",
+   "score": 25,
+   "confidence": 0.91,
+   "breakdown": {
+    "youth": 15.0,
+    "production": 4.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 3,
+    "detection_count": 3
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/gilberto-mora/profil/spieler/1155723",
+     "seen": "2026-09-27T21:31:32.127223"
+    },
+    {
+     "domain": "trivela.com.br",
+     "url": "https://trivela.com.br/europa/gilberto-mora-mexico-barcelona-real-madrid/",
+     "seen": "2026-09-27T21:31:32.127223"
+    },
+    {
+     "domain": "khelnow.com",
+     "url": "https://khelnow.com/football/world-football-all-u20-players-heading-fifa-world-cup-202606",
+     "seen": "2026-12-11T15:36:42.823835"
+    }
+   ],
+   "n_sources_registro": 3,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-09-27T21:31:32.127223",
+   "last_seen": "2026-12-11T15:36:42.823835",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Molto giovane (17 anni): ampio margine di sviluppo",
+     "Produzione documentata: 1 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt"
+    ],
+    "cautions": [],
+    "next_steps": [
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Very young (17 yo): plenty of room to develop",
+     "Documented output: 1 goals",
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt"
+    ],
+    "cautions_en": [],
+    "next_steps_en": [
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
    "id": 113,
    "name": "Jorman Camilo Mendoza Garrido",
    "age": 18,
@@ -6898,110 +7016,6 @@
     ],
     "next_steps_en": [
      "Get performance stats (match reports)",
-     "Request video or schedule a live viewing",
-     "Call the club: confirm identity and contract status"
-    ]
-   }
-  },
-  {
-   "id": 583,
-   "name": "Gilberto Mora",
-   "age": 17,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Gilberto Rafael Mora Zambrano, 17 anni, Club Tijuana",
-     "url": "https://www.transfermarkt.us/gilberto-mora/profil/spieler/1155723"
-    },
-    "club": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Gilberto Rafael Mora Zambrano, 17 anni, Club Tijuana",
-     "url": "https://www.transfermarkt.us/gilberto-mora/profil/spieler/1155723"
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Gilberto Rafael Mora Zambrano, 17 anni, Club Tijuana",
-     "url": "https://www.transfermarkt.us/gilberto-mora/profil/spieler/1155723"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "forward",
-   "club": "Club Tijuana",
-   "league": null,
-   "region": "Brazil",
-   "gender": "male",
-   "score": 17,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 15.0,
-    "production": 4.0,
-    "asymmetry": 8.0,
-    "selection": 0.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/gilberto-mora/profil/spieler/1155723",
-     "seen": "2026-09-27T21:31:32.127223"
-    },
-    {
-     "domain": "trivela.com.br",
-     "url": "https://trivela.com.br/europa/gilberto-mora-mexico-barcelona-real-madrid/",
-     "seen": "2026-09-27T21:31:32.127223"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 1,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": true,
-   "review_flags": "eta_dichiarato,club_dichiarato",
-   "coverage_tier": "standard",
-   "first_detected": "2026-09-27T21:31:32.127223",
-   "last_seen": "2026-09-27T21:31:32.127223",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": true,
-   "assessment": {
-    "pros": [
-     "Molto giovane (17 anni): ampio margine di sviluppo",
-     "Produzione documentata: 1 gol",
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "Nome e club scritti da Transfermarkt"
-    ],
-    "cautions": [],
-    "next_steps": [
-     "Richiedere video o programmare una visione diretta",
-     "Telefonata al club: conferma anagrafica e status contrattuale"
-    ],
-    "pros_en": [
-     "Very young (17 yo): plenty of room to develop",
-     "Documented output: 1 goals",
-     "Minor context: potentially underpriced",
-     "Name and club stated by Transfermarkt"
-    ],
-    "cautions_en": [],
-    "next_steps_en": [
      "Request video or schedule a live viewing",
      "Call the club: confirm identity and contract status"
     ]
@@ -14579,6 +14593,109 @@
    }
   },
   {
+   "id": 353,
+   "name": "Abdelhamid Maali",
+   "age": 20,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Le360 Sport",
+     "tipo": "national_press",
+     "citazione": "Abdelhamid Maali, jeune international U23 et milieu de terrain de l’Ittihad de Tanger",
+     "url": "https://sport.le360.ma/football/botola/exclusif-malgre-la-tragedie-abdelhamid-maalivoit-lavenir-avec-ambition_GCDEU3B4KRFI3MODW7RYKVSOIM/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Abdelhamid Maali, 20 anni, Ittihad Tanger",
+     "url": "https://www.transfermarkt.us/abdelhamid-maali/profil/spieler/1134280"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Abdelhamid Maali, 20 anni, Ittihad Tanger",
+     "url": "https://www.transfermarkt.us/abdelhamid-maali/profil/spieler/1134280"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "midfielder",
+   "club": "Ittihad de Tanger",
+   "league": "Botola Pro Inwi",
+   "region": "Morocco",
+   "gender": "male",
+   "score": 8,
+   "confidence": 0.63,
+   "breakdown": {
+    "youth": 4.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 2,
+    "detection_count": 2
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "sport.le360.ma",
+     "url": "https://sport.le360.ma/football/botola/exclusif-malgre-la-tragedie-abdelhamid-maalivoit-lavenir-avec-ambition_GCDEU3B4KRFI3MODW7RYKVSOIM/",
+     "seen": "2026-09-01T11:56:15.018093"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/abdelhamid-maali/profil/spieler/1134280",
+     "seen": "2026-12-11T15:36:42.823835"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {},
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-09-01T11:56:15.018093",
+   "last_seen": "2026-12-11T15:36:42.823835",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt",
+     "2 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata"
+    ],
+    "next_steps": [
+     "Recuperare statistiche di rendimento (referti gara)",
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt",
+     "2 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats"
+    ],
+    "next_steps_en": [
+     "Get performance stats (match reports)",
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
    "id": 387,
    "name": "Hamidou Makalou",
    "age": 20,
@@ -20035,7 +20152,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 211
+    "detection_count": 212
    },
    "n_sources": 4,
    "sources": [
@@ -20080,7 +20197,7 @@
      "Giovane (19 anni)",
      "Produzione documentata: 12 gol e 9 assist in 33 presenze",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 211 rilevamenti"
+     "Segnale persistente: 212 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -20091,7 +20208,7 @@
      "Young (19 yo)",
      "Documented output: 12 goals and 9 assists in 33 appearances",
      "4 distinct domains mention him",
-     "Persistent signal: 211 detections"
+     "Persistent signal: 212 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -20363,7 +20480,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 219
+    "detection_count": 220
    },
    "n_sources": 4,
    "sources": [
@@ -20408,7 +20525,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 219 rilevamenti"
+     "Segnale persistente: 220 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -20423,7 +20540,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 219 detections"
+     "Persistent signal: 220 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -20752,7 +20869,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 215
+    "detection_count": 216
    },
    "n_sources": 3,
    "sources": [
@@ -20792,7 +20909,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 215 rilevamenti"
+     "Segnale persistente: 216 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -20807,7 +20924,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 215 detections"
+     "Persistent signal: 216 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -21837,7 +21954,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -21853,7 +21970,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -21882,7 +21999,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -21897,7 +22014,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -21959,7 +22076,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -21975,7 +22092,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -22004,7 +22121,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -22019,7 +22136,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -22081,7 +22198,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -22097,7 +22214,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -22126,7 +22243,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -22141,7 +22258,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -22203,7 +22320,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -22219,7 +22336,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -22248,7 +22365,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -22263,7 +22380,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -22325,7 +22442,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -22341,7 +22458,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -22370,7 +22487,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -22385,7 +22502,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -22447,7 +22564,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 24
+    "detection_count": 25
    },
    "n_sources": 1,
    "sources": [
@@ -22463,7 +22580,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:40:56.884177",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -22492,7 +22609,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 24 rilevamenti"
+     "Segnale persistente: 25 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -22507,7 +22624,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 24 detections"
+     "Persistent signal: 25 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -22569,7 +22686,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 210
+    "detection_count": 211
    },
    "n_sources": 4,
    "sources": [
@@ -22614,7 +22731,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 210 rilevamenti"
+     "Segnale persistente: 211 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -22629,7 +22746,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 210 detections"
+     "Persistent signal: 211 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -22928,7 +23045,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 215
+    "detection_count": 216
    },
    "n_sources": 3,
    "sources": [
@@ -22968,7 +23085,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 215 rilevamenti"
+     "Segnale persistente: 216 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -22983,7 +23100,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 215 detections"
+     "Persistent signal: 216 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -23746,7 +23863,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -23762,7 +23879,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -23791,7 +23908,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -23806,7 +23923,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -23868,7 +23985,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -23884,7 +24001,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -23913,7 +24030,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -23928,7 +24045,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -23990,7 +24107,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -24006,7 +24123,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -24035,7 +24152,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -24050,7 +24167,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -24112,7 +24229,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -24128,7 +24245,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -24157,7 +24274,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -24172,7 +24289,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -24234,7 +24351,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -24250,7 +24367,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -24279,7 +24396,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -24294,7 +24411,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -24356,7 +24473,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -24372,7 +24489,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -24401,7 +24518,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -24416,7 +24533,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -24478,7 +24595,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -24494,7 +24611,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -24523,7 +24640,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -24538,7 +24655,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -24600,7 +24717,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -24616,7 +24733,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -24645,7 +24762,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -24660,7 +24777,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -24722,7 +24839,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -24738,7 +24855,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -24767,7 +24884,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -24782,7 +24899,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -24844,7 +24961,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -24860,7 +24977,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -24889,7 +25006,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -24904,7 +25021,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -24966,7 +25083,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -24982,7 +25099,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -25011,7 +25128,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -25026,7 +25143,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -25088,7 +25205,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -25104,7 +25221,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -25133,7 +25250,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -25148,7 +25265,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -25210,7 +25327,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 24
+    "detection_count": 25
    },
    "n_sources": 1,
    "sources": [
@@ -25226,7 +25343,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:40:56.884177",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -25255,7 +25372,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 24 rilevamenti"
+     "Segnale persistente: 25 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -25270,7 +25387,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 24 detections"
+     "Persistent signal: 25 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -25332,7 +25449,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 24
+    "detection_count": 25
    },
    "n_sources": 1,
    "sources": [
@@ -25348,7 +25465,7 @@
    "review_flags": "fonte_singola,eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:40:56.884177",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -25377,7 +25494,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 24 rilevamenti"
+     "Segnale persistente: 25 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -25392,7 +25509,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 24 detections"
+     "Persistent signal: 25 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -26410,7 +26527,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 212
+    "detection_count": 213
    },
    "n_sources": 4,
    "sources": [
@@ -26455,7 +26572,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 212 rilevamenti"
+     "Segnale persistente: 213 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -26468,7 +26585,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 212 detections"
+     "Persistent signal: 213 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -28733,10 +28850,10 @@
     "production": 0.0,
     "asymmetry": 8.0,
     "selection": 0.0,
-    "n_sources": 3,
-    "detection_count": 222
+    "n_sources": 4,
+    "detection_count": 224
    },
-   "n_sources": 3,
+   "n_sources": 4,
    "sources": [
     {
      "domain": "itatiaia.com.br",
@@ -28752,9 +28869,14 @@
      "domain": "soccerway.com",
      "url": "https://www.soccerway.com/player/romero-mateus/IL69dpAd/",
      "seen": "2026-08-29T16:50:29.768229"
+    },
+    {
+     "domain": "besoccer.com",
+     "url": "https://www.besoccer.com/player/mateus-romero-3411549",
+     "seen": "2026-12-11T15:36:42.823835"
     }
    ],
-   "n_sources_registro": 3,
+   "n_sources_registro": 4,
    "stats": {
     "goals": 0,
     "assists": 0,
@@ -28772,8 +28894,8 @@
    "assessment": {
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
-     "3 domini distinti lo nominano",
-     "Segnale persistente: 222 rilevamenti"
+     "4 domini distinti lo nominano",
+     "Segnale persistente: 224 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -28784,8 +28906,8 @@
     ],
     "pros_en": [
      "Minor context: potentially underpriced",
-     "3 distinct domains mention him",
-     "Persistent signal: 222 detections"
+     "4 distinct domains mention him",
+     "Persistent signal: 224 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -31606,6 +31728,246 @@
    }
   },
   {
+   "id": 810,
+   "name": "Emihle Mbali",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "il valore 22 non è scritto da nessuna fonte competente",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "South African Football Association",
+     "tipo": "federation",
+     "citazione": "Emihle Mbali (22) of the University of Fort Hare (UFH)",
+     "url": "https://www.safa.net/general-news/hollywoodbets-super-league-feature-meet-the-trio-of-ec-neymars/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "South African Football Association",
+     "tipo": "federation",
+     "citazione": "Emihle Mbali (22) of the University of Fort Hare (UFH)",
+     "url": "https://www.safa.net/general-news/hollywoodbets-super-league-feature-meet-the-trio-of-ec-neymars/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "University of Fort Hare (UFH)",
+   "league": "Hollywoodbets Super League Amplified",
+   "region": "South Africa",
+   "gender": "unknown",
+   "score": 6,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 1.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "safa.net",
+     "url": "https://www.safa.net/general-news/hollywoodbets-super-league-feature-meet-the-trio-of-ec-neymars/",
+     "seen": "2026-12-11T15:36:42.823835"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": true,
+   "review_flags": "fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-11T15:36:42.823835",
+   "last_seen": "2026-12-11T15:36:42.823835",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da South African Football Association.",
+    "dal": "",
+    "al": "",
+    "categorie": [],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/general-news/hollywoodbets-super-league-feature-meet-the-trio-of-ec-neymars/"
+     }
+    ],
+    "fonte": "South African Football Association",
+    "frase_en": "Called up 1 times by South African Football Association."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da South African Football Association"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by South African Football Association"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 811,
+   "name": "Onelisa Nanasele",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "il valore 27 non è scritto da nessuna fonte competente",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "South African Football Association",
+     "tipo": "federation",
+     "citazione": "Onelisa Nanasele (27) of Diepkloof Ladies",
+     "url": "https://www.safa.net/general-news/hollywoodbets-super-league-feature-meet-the-trio-of-ec-neymars/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "South African Football Association",
+     "tipo": "federation",
+     "citazione": "Onelisa Nanasele (27) of Diepkloof Ladies",
+     "url": "https://www.safa.net/general-news/hollywoodbets-super-league-feature-meet-the-trio-of-ec-neymars/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Diepkloof Ladies",
+   "league": "Hollywoodbets Super League Amplified",
+   "region": "South Africa",
+   "gender": "female",
+   "score": 6,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 1.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "safa.net",
+     "url": "https://www.safa.net/general-news/hollywoodbets-super-league-feature-meet-the-trio-of-ec-neymars/",
+     "seen": "2026-12-11T15:36:42.823835"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": true,
+   "review_flags": "fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-11T15:36:42.823835",
+   "last_seen": "2026-12-11T15:36:42.823835",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da South African Football Association.",
+    "dal": "",
+    "al": "",
+    "categorie": [],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/general-news/hollywoodbets-super-league-feature-meet-the-trio-of-ec-neymars/"
+     }
+    ],
+    "fonte": "South African Football Association",
+    "frase_en": "Called up 1 times by South African Football Association."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da South African Football Association"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by South African Football Association"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
    "id": 441,
    "name": "Lê Thắng Long",
    "age": null,
@@ -33156,7 +33518,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 24
+    "detection_count": 25
    },
    "n_sources": 4,
    "sources": [
@@ -33192,7 +33554,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,gia_coperto_da_tutti",
    "coverage_tier": "standard",
    "first_detected": "2026-08-28T15:47:13.194942",
-   "last_seen": "2026-12-06T08:00:17.381814",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -33268,7 +33630,7 @@
     "asymmetry": -20.0,
     "selection": 4.0,
     "n_sources": 2,
-    "detection_count": 40
+    "detection_count": 41
    },
    "n_sources": 2,
    "sources": [
@@ -33289,7 +33651,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,gia_coperto_da_tutti",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-08T02:28:32.064714",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -33318,7 +33680,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 40 rilevamenti"
+     "Segnale persistente: 41 rilevamenti"
     ],
     "cautions": [
      "Nessuna statistica di rendimento documentata",
@@ -33331,7 +33693,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
      "2 distinct domains mention him",
-     "Persistent signal: 40 detections"
+     "Persistent signal: 41 detections"
     ],
     "cautions_en": [
      "No documented performance stats",
@@ -33391,7 +33753,7 @@
     "asymmetry": -20.0,
     "selection": 4.0,
     "n_sources": 2,
-    "detection_count": 39
+    "detection_count": 40
    },
    "n_sources": 2,
    "sources": [
@@ -33412,7 +33774,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,gia_coperto_da_tutti",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-08T02:28:32.064714",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -33441,7 +33803,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 39 rilevamenti"
+     "Segnale persistente: 40 rilevamenti"
     ],
     "cautions": [
      "Nessuna statistica di rendimento documentata",
@@ -33454,7 +33816,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
      "2 distinct domains mention him",
-     "Persistent signal: 39 detections"
+     "Persistent signal: 40 detections"
     ],
     "cautions_en": [
      "No documented performance stats",
@@ -48420,7 +48782,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 9
+    "detection_count": 10
    },
    "n_sources": 4,
    "sources": [
@@ -48456,7 +48818,7 @@
    "review_flags": "eta_mancante,eta_assente,club_assente",
    "coverage_tier": "standard",
    "first_detected": "2026-09-07T05:05:59.266107",
-   "last_seen": "2026-11-22T19:55:20.435809",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -48464,7 +48826,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 9 rilevamenti"
+     "Segnale persistente: 10 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -48478,7 +48840,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 9 detections"
+     "Persistent signal: 10 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -52127,7 +52489,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 1,
-    "detection_count": 25
+    "detection_count": 26
    },
    "n_sources": 1,
    "sources": [
@@ -52143,7 +52505,7 @@
    "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-06T20:50:13.671544",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -52171,7 +52533,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
-     "Segnale persistente: 25 rilevamenti"
+     "Segnale persistente: 26 rilevamenti"
     ],
     "cautions": [
      "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
@@ -52187,7 +52549,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
-     "Persistent signal: 25 detections"
+     "Persistent signal: 26 detections"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -72795,108 +73157,6 @@
    }
   },
   {
-   "id": 353,
-   "name": "Abdelhamid Maali",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Le360 Sport",
-     "tipo": "national_press",
-     "citazione": "Abdelhamid Maali, jeune international U23 et milieu de terrain de l’Ittihad de Tanger",
-     "url": "https://sport.le360.ma/football/botola/exclusif-malgre-la-tragedie-abdelhamid-maalivoit-lavenir-avec-ambition_GCDEU3B4KRFI3MODW7RYKVSOIM/"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "midfielder",
-   "club": "Ittihad de Tanger",
-   "league": "Botola Pro Inwi",
-   "region": "Morocco",
-   "gender": "male",
-   "score": 6,
-   "confidence": 0.45,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 0.0,
-    "n_sources": 1,
-    "detection_count": 1
-   },
-   "n_sources": 1,
-   "sources": [
-    {
-     "domain": "sport.le360.ma",
-     "url": "https://sport.le360.ma/football/botola/exclusif-malgre-la-tragedie-abdelhamid-maalivoit-lavenir-avec-ambition_GCDEU3B4KRFI3MODW7RYKVSOIM/",
-     "seen": "2026-09-01T11:56:15.018093"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {},
-   "identity_complete": false,
-   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-01T11:56:15.018093",
-   "last_seen": "2026-09-01T11:56:15.018093",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato"
-    ],
-    "cautions": [
-     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Una sola fonte: non ancora corroborato",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Confermare l'anno di nascita con la società",
-     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced"
-    ],
-    "cautions_en": [
-     "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "The club appears in no source: re-verify before relying on it",
-     "Single source: not yet corroborated",
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Confirm the birth year with the club",
-     "Find a second independent source (aggregators, local press)",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
    "id": 405,
    "name": "Rose Beui",
    "age": null,
@@ -79096,6 +79356,123 @@
    }
   },
   {
+   "id": 354,
+   "name": "Mohamed Ouahbi",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Le360 Sport",
+     "tipo": "national_press",
+     "citazione": "Mondial U20: qui est Mohamed Ouahbi, le faiseur de rêves marocain?",
+     "url": "https://sport.le360.ma/football/lions-atlas/mondial-u20-qui-est-mohamed-ouahbi-le-faiseur-de-reves-marocain_462QLNTTPRFMHH6NVBF4GCVDF4/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "Morocco",
+   "gender": "male",
+   "score": 5,
+   "confidence": 0.91,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 0.0,
+    "selection": 0.0,
+    "n_sources": 3,
+    "detection_count": 7
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "sport.le360.ma",
+     "url": "https://sport.le360.ma/football/lions-atlas/mondial-u20-qui-est-mohamed-ouahbi-le-faiseur-de-reves-marocain_462QLNTTPRFMHH6NVBF4GCVDF4/",
+     "seen": "2026-09-01T11:56:15.018093"
+    },
+    {
+     "domain": "us.soccerway.com",
+     "url": "https://us.soccerway.com/player/ouahbi-mohamed/zovu3nQH/",
+     "seen": "2026-10-02T13:02:20.814188"
+    },
+    {
+     "domain": "soccerway.com",
+     "url": "https://www.soccerway.com/player/ouahbi-mohamed/zovu3nQH/",
+     "seen": "2026-12-11T15:36:42.823835"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-09-01T11:56:15.018093",
+   "last_seen": "2026-12-11T15:36:42.823835",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "3 domini distinti lo nominano",
+     "Segnale persistente: 7 rilevamenti"
+    ],
+    "cautions": [
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata",
+     "Club non identificato"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "3 distinct domains mention him",
+     "Persistent signal: 7 detections"
+    ],
+    "cautions_en": [
+     "The club appears in no source: re-verify before relying on it",
+     "No documented performance stats",
+     "Age not confirmed",
+     "Club not identified"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
    "id": 447,
    "name": "Tokihi Tahutini",
    "age": null,
@@ -80695,118 +81072,6 @@
      "Verify the current club",
      "Confirm the birth year with the club",
      "Find a second independent source (aggregators, local press)"
-    ]
-   }
-  },
-  {
-   "id": 354,
-   "name": "Mohamed Ouahbi",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Le360 Sport",
-     "tipo": "national_press",
-     "citazione": "Mondial U20: qui est Mohamed Ouahbi, le faiseur de rêves marocain?",
-     "url": "https://sport.le360.ma/football/lions-atlas/mondial-u20-qui-est-mohamed-ouahbi-le-faiseur-de-reves-marocain_462QLNTTPRFMHH6NVBF4GCVDF4/"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": null,
-   "region": "Morocco",
-   "gender": "male",
-   "score": 4,
-   "confidence": 0.73,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 0.0,
-    "selection": 0.0,
-    "n_sources": 2,
-    "detection_count": 6
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "sport.le360.ma",
-     "url": "https://sport.le360.ma/football/lions-atlas/mondial-u20-qui-est-mohamed-ouahbi-le-faiseur-de-reves-marocain_462QLNTTPRFMHH6NVBF4GCVDF4/",
-     "seen": "2026-09-01T11:56:15.018093"
-    },
-    {
-     "domain": "us.soccerway.com",
-     "url": "https://us.soccerway.com/player/ouahbi-mohamed/zovu3nQH/",
-     "seen": "2026-10-02T13:02:20.814188"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-01T11:56:15.018093",
-   "last_seen": "2026-11-09T07:02:09.987105",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "2 domini distinti lo nominano",
-     "Segnale persistente: 6 rilevamenti"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "2 distinct domains mention him",
-     "Persistent signal: 6 detections"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats",
-     "Age not confirmed",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Confirm the birth year with the club",
-     "Get performance stats (match reports)"
     ]
    }
   },
@@ -97400,9 +97665,9 @@
   {
    "id": 276,
    "name": "Endrick",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "il valore 20 non è scritto da nessuna fonte competente",
+   "age": 20,
+   "age_stato": "dedotto",
+   "age_nota": "nessuna fonte scrive l'età: ricavata dalla categoria del torneo (Sub-20)",
    "claims": {
     "nome": {
      "stato": "dichiarato",
@@ -97419,7 +97684,7 @@
      "url": ""
     },
     "eta": {
-     "stato": "assente",
+     "stato": "dedotto",
      "fonte": "",
      "tipo": "",
      "citazione": "",
@@ -97439,16 +97704,16 @@
    "region": "Brazil",
    "gender": "male",
    "score": 0,
-   "confidence": 0.91,
+   "confidence": 1.0,
    "breakdown": {
     "youth": 4.0,
     "production": 0.5,
     "asymmetry": -20.0,
     "selection": 0.0,
-    "n_sources": 3,
-    "detection_count": 3
+    "n_sources": 4,
+    "detection_count": 4
    },
-   "n_sources": 3,
+   "n_sources": 4,
    "sources": [
     {
      "domain": "gauchazh.clicrbs.com.br",
@@ -97464,9 +97729,14 @@
      "domain": "trivela.com.br",
      "url": "https://trivela.com.br/europa/champions-league/mourinho-endrick-real-madrid-recado-interessados/",
      "seen": "2026-10-14T17:29:52.338468"
+    },
+    {
+     "domain": "khelnow.com",
+     "url": "https://khelnow.com/football/world-football-all-u20-players-heading-fifa-world-cup-202606",
+     "seen": "2026-12-11T15:36:42.823835"
     }
    ],
-   "n_sources_registro": 3,
+   "n_sources_registro": 4,
    "stats": {
     "goals": 0,
     "assists": 0,
@@ -97474,41 +97744,39 @@
     "minutes": 10
    },
    "identity_complete": false,
-   "review_flags": "nome_singolo,eta_assente,club_assente,gia_coperto_da_tutti",
+   "review_flags": "nome_singolo,eta_dedotto,club_assente,gia_coperto_da_tutti",
    "coverage_tier": "standard",
    "first_detected": "2026-08-25T02:03:52.774865",
-   "last_seen": "2026-10-14T17:29:52.338468",
+   "last_seen": "2026-12-11T15:36:42.823835",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
    "assessment": {
     "pros": [
      "Continuità documentata: 1 presenze",
-     "3 domini distinti lo nominano"
+     "4 domini distinti lo nominano"
     ],
     "cautions": [
+     "L'età (20) non è scritta da nessuna fonte: è dedotta dalla categoria del torneo (Sub-20)",
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Età non confermata",
      "Identità debole: nome incompleto o soprannome",
      "Club/lega ad alta visibilità: poca asimmetria, concorrenza probabile"
     ],
     "next_steps": [
-     "Risolvere l'identità: serve un nome completo verificabile",
-     "Confermare l'anno di nascita con la società"
+     "Risolvere l'identità: serve un nome completo verificabile"
     ],
     "pros_en": [
      "Documented continuity: 1 appearances",
-     "3 distinct domains mention him"
+     "4 distinct domains mention him"
     ],
     "cautions_en": [
+     "The age (20) is not stated by any source: it is inferred from the tournament category (U-20)",
      "The club appears in no source: re-verify before relying on it",
-     "Age not confirmed",
      "Weak identity: incomplete name or nickname",
      "High-visibility club/league: low asymmetry, competition likely"
     ],
     "next_steps_en": [
-     "Resolve the identity: needs a verifiable full name",
-     "Confirm the birth year with the club"
+     "Resolve the identity: needs a verifiable full name"
     ]
    }
   },
