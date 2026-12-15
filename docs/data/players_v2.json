@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T15:05:51.971105+00:00",
+ "generated_at": "2026-12-15T14:52:01.454376+00:00",
  "version": "1.0.0",
- "build": "dd5f075",
- "total": 837,
+ "build": "80f06c1",
+ "total": 841,
  "publishable": 157,
- "tracking": 680,
- "shown": 837,
+ "tracking": 684,
+ "shown": 841,
  "tracking_capped": 0,
  "outcomes": {
   "checked": 9,
@@ -2090,6 +2090,155 @@
     ],
     "next_steps_en": [
      "Get performance stats (match reports)",
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
+   "id": 822,
+   "name": "Emiliano Muñoz",
+   "age": 16,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+     "tipo": "federation",
+     "citazione": "Emiliano Muñoz convirtió desde el punto penal al 75’",
+     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Emiliano Muñoz, 16 anni, Atlético de Madrid U17",
+     "url": "https://www.transfermarkt.us/emiliano-munoz/profil/spieler/1322324"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Emiliano Muñoz, 16 anni, Atlético de Madrid U17",
+     "url": "https://www.transfermarkt.us/emiliano-munoz/profil/spieler/1322324"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Attack",
+   "club": "Atlético de Madrid U17",
+   "league": null,
+   "region": "Mexico",
+   "gender": "male",
+   "score": 32,
+   "confidence": 0.73,
+   "breakdown": {
+    "youth": 18.0,
+    "production": 4.0,
+    "asymmetry": 8.0,
+    "selection": 14.0,
+    "n_sources": 2,
+    "detection_count": 3
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "miseleccion.mx",
+     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
+     "seen": "2026-12-13T04:48:49.311152"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/emiliano-munoz/profil/spieler/1322324",
+     "seen": "2026-12-13T22:05:55.296573"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-13T04:48:49.311152",
+   "last_seen": "2026-12-15T14:18:36.584057",
+   "selezione": {
+    "quante": 2,
+    "frase": "Convocato 2 volte da Mi Selección (Federación Mexicana de Fútbol), Sub-16.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-16"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-16",
+      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+      "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     },
+     {
+      "data": "",
+      "categoria": "sub-16",
+      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+      "url": "https://miseleccion.mx/noticia/6739-Sub-16-|-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     }
+    ],
+    "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+    "frase_en": "Called up 2 times by Mi Selección (Federación Mexicana de Fútbol), U16."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "2 convocazioni di Mi Selección (Federación Mexicana de Fútbol), e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "2 call-ups by Mi Selección (Federación Mexicana de Fútbol), and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
+      "https://miseleccion.mx/noticia/6739-Sub-16-|-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     ],
+     "dati": {
+      "convocazioni": 2,
+      "tipi_fonte": [
+       "aggregator",
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Molto giovane (16 anni): ampio margine di sviluppo",
+     "Produzione documentata: 1 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt"
+    ],
+    "cautions": [],
+    "next_steps": [
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Very young (16 yo): plenty of room to develop",
+     "Documented output: 1 goals",
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt"
+    ],
+    "cautions_en": [],
+    "next_steps_en": [
      "Request video or schedule a live viewing",
      "Call the club: confirm identity and contract status"
     ]
@@ -4645,6 +4794,155 @@
    }
   },
   {
+   "id": 821,
+   "name": "Joshua López",
+   "age": 18,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+     "tipo": "federation",
+     "citazione": "Joshua López marcó el tercero al 50’",
+     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Joshua Lopez, 18 anni, Inter Toronto FC Academy",
+     "url": "https://www.transfermarkt.us/joshua-lopez/profil/spieler/1318484"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Joshua Lopez, 18 anni, Inter Toronto FC Academy",
+     "url": "https://www.transfermarkt.us/joshua-lopez/profil/spieler/1318484"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Midfield",
+   "club": "Inter Toronto FC Academy",
+   "league": null,
+   "region": "Mexico",
+   "gender": "male",
+   "score": 27,
+   "confidence": 0.73,
+   "breakdown": {
+    "youth": 11.0,
+    "production": 4.0,
+    "asymmetry": 8.0,
+    "selection": 14.0,
+    "n_sources": 2,
+    "detection_count": 3
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "miseleccion.mx",
+     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
+     "seen": "2026-12-13T04:48:49.311152"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/joshua-lopez/profil/spieler/1318484",
+     "seen": "2026-12-13T22:05:55.296573"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-13T04:48:49.311152",
+   "last_seen": "2026-12-15T14:18:36.584057",
+   "selezione": {
+    "quante": 2,
+    "frase": "Convocato 2 volte da Mi Selección (Federación Mexicana de Fútbol), Sub-16.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-16"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-16",
+      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+      "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     },
+     {
+      "data": "",
+      "categoria": "sub-16",
+      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+      "url": "https://miseleccion.mx/noticia/6739-Sub-16-|-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     }
+    ],
+    "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+    "frase_en": "Called up 2 times by Mi Selección (Federación Mexicana de Fútbol), U16."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "2 convocazioni di Mi Selección (Federación Mexicana de Fútbol), e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "2 call-ups by Mi Selección (Federación Mexicana de Fútbol), and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
+      "https://miseleccion.mx/noticia/6739-Sub-16-|-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     ],
+     "dati": {
+      "convocazioni": 2,
+      "tipi_fonte": [
+       "aggregator",
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Giovane (18 anni)",
+     "Produzione documentata: 1 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt"
+    ],
+    "cautions": [],
+    "next_steps": [
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Young (18 yo)",
+     "Documented output: 1 goals",
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt"
+    ],
+    "cautions_en": [],
+    "next_steps_en": [
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
    "id": 583,
    "name": "Gilberto Mora",
    "age": 17,
@@ -5804,130 +6102,6 @@
     ],
     "next_steps_en": [
      "Get performance stats (match reports)",
-     "Request video or schedule a live viewing",
-     "Call the club: confirm identity and contract status"
-    ]
-   }
-  },
-  {
-   "id": 822,
-   "name": "Emiliano Muñoz",
-   "age": 16,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-     "tipo": "federation",
-     "citazione": "Emiliano Muñoz convirtió desde el punto penal al 75’",
-     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
-    },
-    "club": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Emiliano Muñoz, 16 anni, Atlético de Madrid U17",
-     "url": "https://www.transfermarkt.us/emiliano-munoz/profil/spieler/1322324"
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Emiliano Muñoz, 16 anni, Atlético de Madrid U17",
-     "url": "https://www.transfermarkt.us/emiliano-munoz/profil/spieler/1322324"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Attack",
-   "club": "Atlético de Madrid U17",
-   "league": null,
-   "region": "Mexico",
-   "gender": "male",
-   "score": 21,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 18.0,
-    "production": 4.0,
-    "asymmetry": 8.0,
-    "selection": 4.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "miseleccion.mx",
-     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
-     "seen": "2026-12-13T04:48:49.311152"
-    },
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/emiliano-munoz/profil/spieler/1322324",
-     "seen": "2026-12-13T22:05:55.296573"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 1,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": true,
-   "review_flags": "eta_dichiarato,club_dichiarato",
-   "coverage_tier": "standard",
-   "first_detected": "2026-12-13T04:48:49.311152",
-   "last_seen": "2026-12-13T22:05:55.296573",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Mi Selección (Federación Mexicana de Fútbol), Sub-16.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-16"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-16",
-      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-      "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
-     }
-    ],
-    "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-    "frase_en": "Called up 1 times by Mi Selección (Federación Mexicana de Fútbol), U16."
-   },
-   "anomalie": [],
-   "publishable": true,
-   "assessment": {
-    "pros": [
-     "Molto giovane (16 anni): ampio margine di sviluppo",
-     "Produzione documentata: 1 gol",
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "Nome e club scritti da Transfermarkt"
-    ],
-    "cautions": [],
-    "next_steps": [
-     "Richiedere video o programmare una visione diretta",
-     "Telefonata al club: conferma anagrafica e status contrattuale"
-    ],
-    "pros_en": [
-     "Very young (16 yo): plenty of room to develop",
-     "Documented output: 1 goals",
-     "Minor context: potentially underpriced",
-     "Name and club stated by Transfermarkt"
-    ],
-    "cautions_en": [],
-    "next_steps_en": [
      "Request video or schedule a live viewing",
      "Call the club: confirm identity and contract status"
     ]
@@ -8048,130 +8222,6 @@
     ],
     "next_steps_en": [
      "Get performance stats (match reports)",
-     "Request video or schedule a live viewing",
-     "Call the club: confirm identity and contract status"
-    ]
-   }
-  },
-  {
-   "id": 821,
-   "name": "Joshua López",
-   "age": 18,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-     "tipo": "federation",
-     "citazione": "Joshua López marcó el tercero al 50’",
-     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
-    },
-    "club": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Joshua Lopez, 18 anni, Inter Toronto FC Academy",
-     "url": "https://www.transfermarkt.us/joshua-lopez/profil/spieler/1318484"
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Joshua Lopez, 18 anni, Inter Toronto FC Academy",
-     "url": "https://www.transfermarkt.us/joshua-lopez/profil/spieler/1318484"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Midfield",
-   "club": "Inter Toronto FC Academy",
-   "league": null,
-   "region": "Mexico",
-   "gender": "male",
-   "score": 17,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 11.0,
-    "production": 4.0,
-    "asymmetry": 8.0,
-    "selection": 4.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "miseleccion.mx",
-     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
-     "seen": "2026-12-13T04:48:49.311152"
-    },
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/joshua-lopez/profil/spieler/1318484",
-     "seen": "2026-12-13T22:05:55.296573"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 1,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": true,
-   "review_flags": "eta_dichiarato,club_dichiarato",
-   "coverage_tier": "standard",
-   "first_detected": "2026-12-13T04:48:49.311152",
-   "last_seen": "2026-12-13T22:05:55.296573",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Mi Selección (Federación Mexicana de Fútbol), Sub-16.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-16"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-16",
-      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-      "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
-     }
-    ],
-    "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-    "frase_en": "Called up 1 times by Mi Selección (Federación Mexicana de Fútbol), U16."
-   },
-   "anomalie": [],
-   "publishable": true,
-   "assessment": {
-    "pros": [
-     "Giovane (18 anni)",
-     "Produzione documentata: 1 gol",
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "Nome e club scritti da Transfermarkt"
-    ],
-    "cautions": [],
-    "next_steps": [
-     "Richiedere video o programmare una visione diretta",
-     "Telefonata al club: conferma anagrafica e status contrattuale"
-    ],
-    "pros_en": [
-     "Young (18 yo)",
-     "Documented output: 1 goals",
-     "Minor context: potentially underpriced",
-     "Name and club stated by Transfermarkt"
-    ],
-    "cautions_en": [],
-    "next_steps_en": [
      "Request video or schedule a live viewing",
      "Call the club: confirm identity and contract status"
     ]
@@ -20528,6 +20578,118 @@
    }
   },
   {
+   "id": 366,
+   "name": "Jayroll Patty",
+   "age": 19,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "OFC — Oceania Football Confederation",
+     "tipo": "confederation",
+     "citazione": "a pinpoint pass in-behind the opposition defence from captain Jayroll Patty",
+     "url": "https://www.oceaniafootball.com/solomon-islands-and-new-caledonia-enter-winners-circle-on-first-day-at-ofc-u-19-mens-championship/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Jayroll Patty, 19 anni, Solomon Kings FC",
+     "url": "https://www.transfermarkt.us/jayroll-patty/profil/spieler/1284538"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Defender",
+   "club": "Solomon Islands U-19 national team",
+   "league": "OFC U-19 Men's Championship 2026",
+   "region": "Solomon Islands",
+   "gender": "male",
+   "score": 30,
+   "confidence": 1.0,
+   "breakdown": {
+    "youth": 7.0,
+    "production": 15.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 4,
+    "detection_count": 7
+   },
+   "n_sources": 4,
+   "sources": [
+    {
+     "domain": "oceaniafootball.com",
+     "url": "https://www.oceaniafootball.com/solomon-islands-and-new-caledonia-enter-winners-circle-on-first-day-at-ofc-u-19-mens-championship/",
+     "seen": "2026-09-01T16:50:33.171492"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/jayroll-patty/profil/spieler/1284538",
+     "seen": "2026-09-01T21:14:30.444821"
+    },
+    {
+     "domain": "us.soccerway.com",
+     "url": "https://us.soccerway.com/player/patty-jayroll/8xhYaAT6/",
+     "seen": "2026-09-04T20:57:00.044313"
+    },
+    {
+     "domain": "ru.soccerway.com",
+     "url": "https://ru.soccerway.com/player/patty-jayroll/8xhYaAT6/",
+     "seen": "2026-12-15T14:18:36.584057"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 3,
+    "assists": 1,
+    "apps": 1,
+    "minutes": 0
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-09-01T16:50:33.171492",
+   "last_seen": "2026-12-15T14:18:36.584057",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Giovane (19 anni)",
+     "Produzione documentata: 3 gol e 1 assist in 1 presenze",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "4 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo"
+    ],
+    "next_steps": [],
+    "pros_en": [
+     "Young (19 yo)",
+     "Documented output: 3 goals and 1 assists in 1 appearances",
+     "Minor context: potentially underpriced",
+     "4 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "The club appears in no source: re-verify before relying on it"
+    ],
+    "next_steps_en": []
+   }
+  },
+  {
    "id": 111,
    "name": "Óscar Yesid Gómez Hinestroza",
    "age": null,
@@ -21029,7 +21191,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 216
+    "detection_count": 217
    },
    "n_sources": 4,
    "sources": [
@@ -21074,7 +21236,7 @@
      "Giovane (19 anni)",
      "Produzione documentata: 12 gol e 9 assist in 33 presenze",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 216 rilevamenti"
+     "Segnale persistente: 217 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -21085,118 +21247,11 @@
      "Young (19 yo)",
      "Documented output: 12 goals and 9 assists in 33 appearances",
      "4 distinct domains mention him",
-     "Persistent signal: 216 detections"
+     "Persistent signal: 217 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
      "High-visibility club/league: low asymmetry, competition likely"
-    ],
-    "next_steps_en": []
-   }
-  },
-  {
-   "id": 366,
-   "name": "Jayroll Patty",
-   "age": 19,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "OFC — Oceania Football Confederation",
-     "tipo": "confederation",
-     "citazione": "a pinpoint pass in-behind the opposition defence from captain Jayroll Patty",
-     "url": "https://www.oceaniafootball.com/solomon-islands-and-new-caledonia-enter-winners-circle-on-first-day-at-ofc-u-19-mens-championship/"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Jayroll Patty, 19 anni, Solomon Kings FC",
-     "url": "https://www.transfermarkt.us/jayroll-patty/profil/spieler/1284538"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Defender",
-   "club": "Solomon Islands U-19 national team",
-   "league": "OFC U-19 Men's Championship 2026",
-   "region": "Solomon Islands",
-   "gender": "male",
-   "score": 27,
-   "confidence": 0.91,
-   "breakdown": {
-    "youth": 7.0,
-    "production": 15.0,
-    "asymmetry": 8.0,
-    "selection": 0.0,
-    "n_sources": 3,
-    "detection_count": 6
-   },
-   "n_sources": 3,
-   "sources": [
-    {
-     "domain": "oceaniafootball.com",
-     "url": "https://www.oceaniafootball.com/solomon-islands-and-new-caledonia-enter-winners-circle-on-first-day-at-ofc-u-19-mens-championship/",
-     "seen": "2026-09-01T16:50:33.171492"
-    },
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/jayroll-patty/profil/spieler/1284538",
-     "seen": "2026-09-01T21:14:30.444821"
-    },
-    {
-     "domain": "us.soccerway.com",
-     "url": "https://us.soccerway.com/player/patty-jayroll/8xhYaAT6/",
-     "seen": "2026-09-04T20:57:00.044313"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 3,
-    "assists": 1,
-    "apps": 1,
-    "minutes": 0
-   },
-   "identity_complete": true,
-   "review_flags": "eta_dichiarato,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-01T16:50:33.171492",
-   "last_seen": "2026-10-16T21:35:13.417397",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Giovane (19 anni)",
-     "Produzione documentata: 3 gol e 1 assist in 1 presenze",
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "3 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo"
-    ],
-    "next_steps": [],
-    "pros_en": [
-     "Young (19 yo)",
-     "Documented output: 3 goals and 1 assists in 1 appearances",
-     "Minor context: potentially underpriced",
-     "3 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it"
     ],
     "next_steps_en": []
    }
@@ -21357,7 +21412,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 224
+    "detection_count": 225
    },
    "n_sources": 4,
    "sources": [
@@ -21402,7 +21457,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 224 rilevamenti"
+     "Segnale persistente: 225 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -21417,7 +21472,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 224 detections"
+     "Persistent signal: 225 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -21746,7 +21801,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 219
+    "detection_count": 220
    },
    "n_sources": 3,
    "sources": [
@@ -21786,7 +21841,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 219 rilevamenti"
+     "Segnale persistente: 220 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -21801,7 +21856,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 219 detections"
+     "Persistent signal: 220 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -23563,7 +23618,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 214
+    "detection_count": 215
    },
    "n_sources": 4,
    "sources": [
@@ -23608,7 +23663,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 214 rilevamenti"
+     "Segnale persistente: 215 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -23623,7 +23678,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 214 detections"
+     "Persistent signal: 215 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -23922,7 +23977,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 220
+    "detection_count": 221
    },
    "n_sources": 3,
    "sources": [
@@ -23962,7 +24017,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 220 rilevamenti"
+     "Segnale persistente: 221 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -23977,7 +24032,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 220 detections"
+     "Persistent signal: 221 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -24632,7 +24687,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 211
+    "detection_count": 212
    },
    "n_sources": 2,
    "sources": [
@@ -24667,7 +24722,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 211 rilevamenti"
+     "Segnale persistente: 212 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -24680,7 +24735,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 211 detections"
+     "Persistent signal: 212 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -27522,7 +27577,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 213
+    "detection_count": 214
    },
    "n_sources": 4,
    "sources": [
@@ -27567,7 +27622,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 213 rilevamenti"
+     "Segnale persistente: 214 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -27582,7 +27637,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 213 detections"
+     "Persistent signal: 214 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -28100,7 +28155,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 214
+    "detection_count": 215
    },
    "n_sources": 2,
    "sources": [
@@ -28135,7 +28190,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 214 rilevamenti"
+     "Segnale persistente: 215 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -28148,7 +28203,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 214 detections"
+     "Persistent signal: 215 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -29728,7 +29783,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 227
+    "detection_count": 228
    },
    "n_sources": 4,
    "sources": [
@@ -29772,7 +29827,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 227 rilevamenti"
+     "Segnale persistente: 228 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -29784,7 +29839,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 227 detections"
+     "Persistent signal: 228 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -29844,7 +29899,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 222
+    "detection_count": 223
    },
    "n_sources": 3,
    "sources": [
@@ -29883,7 +29938,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 222 rilevamenti"
+     "Segnale persistente: 223 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -29895,7 +29950,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 222 detections"
+     "Persistent signal: 223 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -50520,6 +50575,160 @@
    }
   },
   {
+   "id": 841,
+   "name": "Samantha Hughes",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Philippine Football Federation",
+     "tipo": "federation",
+     "citazione": "Goalkeeper Samantha Hughes made three sensational saves in a nerve-wracking penalty shootout",
+     "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#breadcrumblist"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Goalkeeper",
+   "club": null,
+   "league": null,
+   "region": "Philippines",
+   "gender": "female",
+   "score": 14,
+   "confidence": 0.55,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 0.0,
+    "selection": 19.0,
+    "n_sources": 1,
+    "detection_count": 3
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "pff.org.ph",
+     "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#breadcrumblist",
+     "seen": "2026-12-15T14:18:36.584057"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-15T14:18:36.584057",
+   "last_seen": "2026-12-15T14:18:36.584057",
+   "selezione": {
+    "quante": 3,
+    "frase": "Convocato 3 volte da Philippine Football Federation, Sub-19.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-19",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#breadcrumblist"
+     },
+     {
+      "data": "",
+      "categoria": "sub-19",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#listItem"
+     },
+     {
+      "data": "",
+      "categoria": "sub-19",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#organizationLogo"
+     }
+    ],
+    "fonte": "Philippine Football Federation",
+    "frase_en": "Called up 3 times by Philippine Football Federation, U19."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "3 convocazioni di Philippine Football Federation, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "3 call-ups by Philippine Football Federation, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#breadcrumblist",
+      "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#listItem",
+      "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#organizationLogo"
+     ],
+     "dati": {
+      "convocazioni": 3,
+      "tipi_fonte": [
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
    "id": 35,
    "name": "Jhonatan Spiff",
    "age": null,
@@ -57040,7 +57249,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 8
+    "detection_count": 9
    },
    "n_sources": 2,
    "sources": [
@@ -57066,7 +57275,7 @@
    "review_flags": "eta_mancante,eta_assente,club_assente",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-09-01T16:50:33.171492",
-   "last_seen": "2026-11-24T22:40:59.504276",
+   "last_seen": "2026-12-15T14:18:36.584057",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -57075,7 +57284,7 @@
      "Continuità documentata: 1 presenze",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 8 rilevamenti"
+     "Segnale persistente: 9 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -57088,7 +57297,7 @@
      "Documented continuity: 1 appearances",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 8 detections"
+     "Persistent signal: 9 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -57963,6 +58172,308 @@
     ],
     "pros_en": [
      "Documented output: 1 goals in 1 appearances"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "Age not confirmed",
+     "Club not identified"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 819,
+   "name": "Diego Alverde",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+     "tipo": "federation",
+     "citazione": "Diego Alverde abrió el marcador al minuto 29",
+     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "Mexico",
+   "gender": "male",
+   "score": 11,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 4.0,
+    "asymmetry": 0.0,
+    "selection": 14.0,
+    "n_sources": 1,
+    "detection_count": 2
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "miseleccion.mx",
+     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
+     "seen": "2026-12-13T04:48:49.311152"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-13T04:48:49.311152",
+   "last_seen": "2026-12-15T14:18:36.584057",
+   "selezione": {
+    "quante": 2,
+    "frase": "Convocato 2 volte da Mi Selección (Federación Mexicana de Fútbol), Sub-16.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-16"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-16",
+      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+      "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     },
+     {
+      "data": "",
+      "categoria": "sub-16",
+      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+      "url": "https://miseleccion.mx/noticia/6739-Sub-16-|-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     }
+    ],
+    "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+    "frase_en": "Called up 2 times by Mi Selección (Federación Mexicana de Fútbol), U16."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "2 convocazioni di Mi Selección (Federación Mexicana de Fútbol), e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "2 call-ups by Mi Selección (Federación Mexicana de Fútbol), and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
+      "https://miseleccion.mx/noticia/6739-Sub-16-|-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     ],
+     "dati": {
+      "convocazioni": 2,
+      "tipi_fonte": [
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 1 gol"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Età non confermata",
+     "Club non identificato"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [
+     "Documented output: 1 goals"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "Age not confirmed",
+     "Club not identified"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 820,
+   "name": "Lucas Silva",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+     "tipo": "federation",
+     "citazione": "Lucas Silva amplió la ventaja al 45’",
+     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "Mexico",
+   "gender": "male",
+   "score": 11,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 4.0,
+    "asymmetry": 0.0,
+    "selection": 14.0,
+    "n_sources": 1,
+    "detection_count": 2
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "miseleccion.mx",
+     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
+     "seen": "2026-12-13T04:48:49.311152"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-13T04:48:49.311152",
+   "last_seen": "2026-12-15T14:18:36.584057",
+   "selezione": {
+    "quante": 2,
+    "frase": "Convocato 2 volte da Mi Selección (Federación Mexicana de Fútbol), Sub-16.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-16"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-16",
+      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+      "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     },
+     {
+      "data": "",
+      "categoria": "sub-16",
+      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+      "url": "https://miseleccion.mx/noticia/6739-Sub-16-|-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     }
+    ],
+    "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+    "frase_en": "Called up 2 times by Mi Selección (Federación Mexicana de Fútbol), U16."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "2 convocazioni di Mi Selección (Federación Mexicana de Fútbol), e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "2 call-ups by Mi Selección (Federación Mexicana de Fútbol), and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
+      "https://miseleccion.mx/noticia/6739-Sub-16-|-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     ],
+     "dati": {
+      "convocazioni": 2,
+      "tipi_fonte": [
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 1 gol"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Età non confermata",
+     "Club non identificato"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [
+     "Documented output: 1 goals"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -60574,6 +61085,375 @@
     ],
     "fonte": "Fédération Sénégalaise de Football",
     "frase_en": "Called up 1 times by Fédération Sénégalaise de Football."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 1 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [
+     "Documented output: 1 goals",
+     "Minor context: potentially underpriced"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 838,
+   "name": "Nelly Gamede",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "South African Football Association",
+     "tipo": "federation",
+     "citazione": "Newcastle’s Nelly Gamede struck a minute into the contest",
+     "url": "https://www.safa.net/hollywoodbets-super-league/wits-university-are-the-2026-safa-womens-provincial-league-champions/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Newcastle Chess Ladies",
+   "league": "SAFA Women’s Provincial League",
+   "region": "South Africa",
+   "gender": "female",
+   "score": 10,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 4.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "safa.net",
+     "url": "https://www.safa.net/hollywoodbets-super-league/wits-university-are-the-2026-safa-womens-provincial-league-champions/",
+     "seen": "2026-12-15T14:18:36.584057"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-15T14:18:36.584057",
+   "last_seen": "2026-12-15T14:18:36.584057",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da South African Football Association.",
+    "dal": "",
+    "al": "",
+    "categorie": [],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/hollywoodbets-super-league/wits-university-are-the-2026-safa-womens-provincial-league-champions/"
+     }
+    ],
+    "fonte": "South African Football Association",
+    "frase_en": "Called up 1 times by South African Football Association."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 1 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [
+     "Documented output: 1 goals",
+     "Minor context: potentially underpriced"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 839,
+   "name": "Asanda Khumalo",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "South African Football Association",
+     "tipo": "federation",
+     "citazione": "only for Asanda Khumalo to level matters in the 18 th minute",
+     "url": "https://www.safa.net/hollywoodbets-super-league/wits-university-are-the-2026-safa-womens-provincial-league-champions/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Wits University Ladies",
+   "league": "SAFA Women’s Provincial League",
+   "region": "South Africa",
+   "gender": "female",
+   "score": 10,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 4.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "safa.net",
+     "url": "https://www.safa.net/hollywoodbets-super-league/wits-university-are-the-2026-safa-womens-provincial-league-champions/",
+     "seen": "2026-12-15T14:18:36.584057"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-15T14:18:36.584057",
+   "last_seen": "2026-12-15T14:18:36.584057",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da South African Football Association.",
+    "dal": "",
+    "al": "",
+    "categorie": [],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/hollywoodbets-super-league/wits-university-are-the-2026-safa-womens-provincial-league-champions/"
+     }
+    ],
+    "fonte": "South African Football Association",
+    "frase_en": "Called up 1 times by South African Football Association."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 1 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [
+     "Documented output: 1 goals",
+     "Minor context: potentially underpriced"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 840,
+   "name": "Rhulani Nziyane",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "South African Football Association",
+     "tipo": "federation",
+     "citazione": "Rhulani Nziyane shot from long range, giving the Newcastle goalkeeper no chance, leaving Wits in the lead at the break",
+     "url": "https://www.safa.net/hollywoodbets-super-league/wits-university-are-the-2026-safa-womens-provincial-league-champions/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Newcastle Chess Ladies",
+   "league": "SAFA Women’s Provincial League",
+   "region": "South Africa",
+   "gender": "female",
+   "score": 10,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 4.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "safa.net",
+     "url": "https://www.safa.net/hollywoodbets-super-league/wits-university-are-the-2026-safa-womens-provincial-league-champions/",
+     "seen": "2026-12-15T14:18:36.584057"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-15T14:18:36.584057",
+   "last_seen": "2026-12-15T14:18:36.584057",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da South African Football Association.",
+    "dal": "",
+    "al": "",
+    "categorie": [],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/hollywoodbets-super-league/wits-university-are-the-2026-safa-womens-provincial-league-champions/"
+     }
+    ],
+    "fonte": "South African Football Association",
+    "frase_en": "Called up 1 times by South African Football Association."
    },
    "anomalie": [],
    "publishable": false,
@@ -81144,260 +82024,6 @@
      "Confirm the birth year with the club",
      "Find a second independent source (aggregators, local press)",
      "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 819,
-   "name": "Diego Alverde",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-     "tipo": "federation",
-     "citazione": "Diego Alverde abrió el marcador al minuto 29",
-     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": null,
-   "region": "Mexico",
-   "gender": "male",
-   "score": 6,
-   "confidence": 0.45,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 4.0,
-    "asymmetry": 0.0,
-    "selection": 4.0,
-    "n_sources": 1,
-    "detection_count": 1
-   },
-   "n_sources": 1,
-   "sources": [
-    {
-     "domain": "miseleccion.mx",
-     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
-     "seen": "2026-12-13T04:48:49.311152"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {
-    "goals": 1,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
-   "coverage_tier": "standard",
-   "first_detected": "2026-12-13T04:48:49.311152",
-   "last_seen": "2026-12-13T04:48:49.311152",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Mi Selección (Federación Mexicana de Fútbol), Sub-16.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-16"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-16",
-      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-      "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
-     }
-    ],
-    "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-    "frase_en": "Called up 1 times by Mi Selección (Federación Mexicana de Fútbol), U16."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Produzione documentata: 1 gol"
-    ],
-    "cautions": [
-     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Una sola fonte: non ancora corroborato",
-     "Età non confermata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società",
-     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
-    ],
-    "pros_en": [
-     "Documented output: 1 goals"
-    ],
-    "cautions_en": [
-     "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "The club appears in no source: re-verify before relying on it",
-     "Single source: not yet corroborated",
-     "Age not confirmed",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Confirm the birth year with the club",
-     "Find a second independent source (aggregators, local press)"
-    ]
-   }
-  },
-  {
-   "id": 820,
-   "name": "Lucas Silva",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-     "tipo": "federation",
-     "citazione": "Lucas Silva amplió la ventaja al 45’",
-     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": null,
-   "region": "Mexico",
-   "gender": "male",
-   "score": 6,
-   "confidence": 0.45,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 4.0,
-    "asymmetry": 0.0,
-    "selection": 4.0,
-    "n_sources": 1,
-    "detection_count": 1
-   },
-   "n_sources": 1,
-   "sources": [
-    {
-     "domain": "miseleccion.mx",
-     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
-     "seen": "2026-12-13T04:48:49.311152"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {
-    "goals": 1,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
-   "coverage_tier": "standard",
-   "first_detected": "2026-12-13T04:48:49.311152",
-   "last_seen": "2026-12-13T04:48:49.311152",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Mi Selección (Federación Mexicana de Fútbol), Sub-16.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-16"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-16",
-      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-      "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
-     }
-    ],
-    "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-    "frase_en": "Called up 1 times by Mi Selección (Federación Mexicana de Fútbol), U16."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Produzione documentata: 1 gol"
-    ],
-    "cautions": [
-     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Una sola fonte: non ancora corroborato",
-     "Età non confermata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società",
-     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
-    ],
-    "pros_en": [
-     "Documented output: 1 goals"
-    ],
-    "cautions_en": [
-     "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "The club appears in no source: re-verify before relying on it",
-     "Single source: not yet corroborated",
-     "Age not confirmed",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Confirm the birth year with the club",
-     "Find a second independent source (aggregators, local press)"
     ]
    }
   },
