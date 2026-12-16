@@ -1,16 +1,25 @@
 {
- "generated_at": "2026-12-16T09:16:18.816972+00:00",
+ "generated_at": "2026-12-16T21:50:21.956871+00:00",
  "version": "1.0.0",
- "build": "21af2b2",
- "total": 841,
+ "build": "bdb8446",
+ "total": 842,
  "publishable": 157,
- "tracking": 684,
- "shown": 841,
+ "tracking": 685,
+ "shown": 842,
  "tracking_capped": 0,
  "outcomes": {
-  "checked": 9,
-  "avg_lead_time_days": 40.2,
+  "checked": 10,
+  "avg_lead_time_days": 47.9,
   "casi": [
+   {
+    "player_id": 250,
+    "nome": "Andrey Fernandes",
+    "club": "Vasco",
+    "giorni": 117,
+    "url": "https://trivela.com.br/brasil/campeonato-brasileiro-sub-20-maiores-campeoes/",
+    "dominio": "trivela.com.br",
+    "quando": "2026-12-16T21:19:38.641718"
+   },
    {
     "player_id": 583,
     "nome": "Gilberto Mora",
@@ -7181,6 +7190,121 @@
    }
   },
   {
+   "id": 250,
+   "name": "Andrey Fernandes",
+   "age": 18,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "ge.globo (Globo Esporte)",
+     "tipo": "national_press",
+     "citazione": "Crias da Colina contam com atuação decisiva do artilheiro Andrey Fernandes no tempo normal",
+     "url": "https://ge.globo.com/futebol/brasileirao-sub-20/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Andrey Fernandes, 18 anni, CR Vasco da Gama U20",
+     "url": "https://www.transfermarkt.us/andrey-fernandes/profil/spieler/1364577"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Andrey Fernandes, 18 anni, CR Vasco da Gama U20",
+     "url": "https://www.transfermarkt.us/andrey-fernandes/profil/spieler/1364577"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Centre-Forward",
+   "club": "Vasco",
+   "league": "Brasileirão Sub-20",
+   "region": "Brazil",
+   "gender": "male",
+   "score": 17,
+   "confidence": 0.91,
+   "breakdown": {
+    "youth": 11.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 3,
+    "detection_count": 4
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "ge.globo.com",
+     "url": "https://ge.globo.com/futebol/brasileirao-sub-20/",
+     "seen": "2026-08-21T05:49:01.085919"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/andrey-fernandes/profil/spieler/1364577",
+     "seen": "2026-08-21T19:07:28.602721"
+    },
+    {
+     "domain": "trivela.com.br",
+     "url": "https://trivela.com.br/brasil/campeonato-brasileiro-sub-20-maiores-campeoes/",
+     "seen": "2026-12-16T21:19:38.641718"
+    }
+   ],
+   "n_sources_registro": 3,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-08-21T05:49:01.085919",
+   "last_seen": "2026-12-16T21:19:38.641718",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Giovane (18 anni)",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt",
+     "3 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata"
+    ],
+    "next_steps": [
+     "Recuperare statistiche di rendimento (referti gara)",
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Young (18 yo)",
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt",
+     "3 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats"
+    ],
+    "next_steps_en": [
+     "Get performance stats (match reports)",
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
    "id": 373,
    "name": "Harley Hill",
    "age": 18,
@@ -9236,116 +9360,6 @@
    "review_flags": "eta_dichiarato,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-08-22T07:10:10.145262",
-   "last_seen": null,
-   "selezione": {},
-   "anomalie": [],
-   "publishable": true,
-   "assessment": {
-    "pros": [
-     "Giovane (18 anni)",
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "Nome e club scritti da Transfermarkt",
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Nessuna statistica di rendimento documentata"
-    ],
-    "next_steps": [
-     "Recuperare statistiche di rendimento (referti gara)",
-     "Richiedere video o programmare una visione diretta",
-     "Telefonata al club: conferma anagrafica e status contrattuale"
-    ],
-    "pros_en": [
-     "Young (18 yo)",
-     "Minor context: potentially underpriced",
-     "Name and club stated by Transfermarkt",
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "No documented performance stats"
-    ],
-    "next_steps_en": [
-     "Get performance stats (match reports)",
-     "Request video or schedule a live viewing",
-     "Call the club: confirm identity and contract status"
-    ]
-   }
-  },
-  {
-   "id": 250,
-   "name": "Andrey Fernandes",
-   "age": 18,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "ge.globo (Globo Esporte)",
-     "tipo": "national_press",
-     "citazione": "Crias da Colina contam com atuação decisiva do artilheiro Andrey Fernandes no tempo normal",
-     "url": "https://ge.globo.com/futebol/brasileirao-sub-20/"
-    },
-    "club": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Andrey Fernandes, 18 anni, CR Vasco da Gama U20",
-     "url": "https://www.transfermarkt.us/andrey-fernandes/profil/spieler/1364577"
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Andrey Fernandes, 18 anni, CR Vasco da Gama U20",
-     "url": "https://www.transfermarkt.us/andrey-fernandes/profil/spieler/1364577"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Centre-Forward",
-   "club": "Vasco",
-   "league": "Brasileirão Sub-20",
-   "region": "Brazil",
-   "gender": "male",
-   "score": 14,
-   "confidence": 0.73,
-   "breakdown": {
-    "youth": 11.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 0.0,
-    "n_sources": 2,
-    "detection_count": 3
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "ge.globo.com",
-     "url": "https://ge.globo.com/futebol/brasileirao-sub-20/",
-     "seen": "2026-08-21T05:49:01.085919"
-    },
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/andrey-fernandes/profil/spieler/1364577",
-     "seen": "2026-08-21T19:07:28.602721"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": true,
-   "review_flags": "eta_dichiarato,club_dichiarato",
-   "coverage_tier": "standard",
-   "first_detected": "2026-08-21T05:49:01.085919",
    "last_seen": null,
    "selezione": {},
    "anomalie": [],
@@ -21191,7 +21205,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 218
+    "detection_count": 219
    },
    "n_sources": 4,
    "sources": [
@@ -21236,7 +21250,7 @@
      "Giovane (19 anni)",
      "Produzione documentata: 12 gol e 9 assist in 33 presenze",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 218 rilevamenti"
+     "Segnale persistente: 219 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -21247,7 +21261,7 @@
      "Young (19 yo)",
      "Documented output: 12 goals and 9 assists in 33 appearances",
      "4 distinct domains mention him",
-     "Persistent signal: 218 detections"
+     "Persistent signal: 219 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -21412,7 +21426,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 226
+    "detection_count": 227
    },
    "n_sources": 4,
    "sources": [
@@ -21457,7 +21471,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 226 rilevamenti"
+     "Segnale persistente: 227 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -21472,7 +21486,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 226 detections"
+     "Persistent signal: 227 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -21801,7 +21815,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 221
+    "detection_count": 222
    },
    "n_sources": 3,
    "sources": [
@@ -21841,7 +21855,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 221 rilevamenti"
+     "Segnale persistente: 222 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -21856,7 +21870,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 221 detections"
+     "Persistent signal: 222 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -23618,7 +23632,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 215
+    "detection_count": 217
    },
    "n_sources": 4,
    "sources": [
@@ -23663,7 +23677,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 215 rilevamenti"
+     "Segnale persistente: 217 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -23678,7 +23692,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 215 detections"
+     "Persistent signal: 217 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -23977,7 +23991,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 222
+    "detection_count": 223
    },
    "n_sources": 3,
    "sources": [
@@ -24017,7 +24031,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 222 rilevamenti"
+     "Segnale persistente: 223 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -24032,7 +24046,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 222 detections"
+     "Persistent signal: 223 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -24687,7 +24701,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 213
+    "detection_count": 214
    },
    "n_sources": 2,
    "sources": [
@@ -24722,7 +24736,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 213 rilevamenti"
+     "Segnale persistente: 214 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -24735,7 +24749,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 213 detections"
+     "Persistent signal: 214 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -27459,7 +27473,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 218
+    "detection_count": 220
    },
    "n_sources": 4,
    "sources": [
@@ -27504,7 +27518,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 218 rilevamenti"
+     "Segnale persistente: 220 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -27517,7 +27531,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 218 detections"
+     "Persistent signal: 220 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -27577,7 +27591,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 215
+    "detection_count": 216
    },
    "n_sources": 4,
    "sources": [
@@ -27622,7 +27636,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 215 rilevamenti"
+     "Segnale persistente: 216 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -27637,7 +27651,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 215 detections"
+     "Persistent signal: 216 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -28155,7 +28169,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 216
+    "detection_count": 217
    },
    "n_sources": 2,
    "sources": [
@@ -28190,7 +28204,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 216 rilevamenti"
+     "Segnale persistente: 217 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -28203,7 +28217,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 216 detections"
+     "Persistent signal: 217 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -29783,7 +29797,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 229
+    "detection_count": 230
    },
    "n_sources": 4,
    "sources": [
@@ -29827,7 +29841,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 229 rilevamenti"
+     "Segnale persistente: 230 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -29839,7 +29853,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 229 detections"
+     "Persistent signal: 230 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -29899,7 +29913,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 224
+    "detection_count": 225
    },
    "n_sources": 3,
    "sources": [
@@ -29938,7 +29952,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 224 rilevamenti"
+     "Segnale persistente: 225 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -29950,7 +29964,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 224 detections"
+     "Persistent signal: 225 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -31015,6 +31029,108 @@
      "No documented performance stats"
     ],
     "next_steps_en": [
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 842,
+   "name": "Kylian Mbappé",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "il valore 17 non è scritto da nessuna fonte competente",
+   "claims": {
+    "nome": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "attacker",
+   "club": "Monaco",
+   "league": null,
+   "region": "Brazil",
+   "gender": "male",
+   "score": 10,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 15.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "trivela.com.br",
+     "url": "https://trivela.com.br/europa/leonardo-jardim-mbappe-monaco-mae-sua-aposta-salvaram/",
+     "seen": "2026-12-16T21:19:38.641718"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": true,
+   "review_flags": "fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-16T21:19:38.641718",
+   "last_seen": "2026-12-16T21:19:38.641718",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
      "Get performance stats (match reports)"
     ]
    }
@@ -48590,6 +48706,173 @@
    }
   },
   {
+   "id": 841,
+   "name": "Samantha Hughes",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Philippine Football Federation",
+     "tipo": "federation",
+     "citazione": "Goalkeeper Samantha Hughes made three sensational saves in a nerve-wracking penalty shootout",
+     "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#breadcrumblist"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Goalkeeper",
+   "club": null,
+   "league": null,
+   "region": "Philippines",
+   "gender": "female",
+   "score": 16,
+   "confidence": 0.55,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 0.0,
+    "selection": 24.0,
+    "n_sources": 1,
+    "detection_count": 5
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "pff.org.ph",
+     "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#breadcrumblist",
+     "seen": "2026-12-15T14:18:36.584057"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-15T14:18:36.584057",
+   "last_seen": "2026-12-16T21:19:38.641718",
+   "selezione": {
+    "quante": 5,
+    "frase": "Convocato 5 volte da Philippine Football Federation, Sub-19.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-19",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#authorImage"
+     },
+     {
+      "data": "",
+      "categoria": "sub-19",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#breadcrumblist"
+     },
+     {
+      "data": "",
+      "categoria": "sub-19",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#listItem"
+     },
+     {
+      "data": "",
+      "categoria": "sub-19",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#mainImage"
+     },
+     {
+      "data": "",
+      "categoria": "sub-19",
+      "fonte": "Philippine Football Federation",
+      "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#organizationLogo"
+     }
+    ],
+    "fonte": "Philippine Football Federation",
+    "frase_en": "Called up 5 times by Philippine Football Federation, U19."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "5 convocazioni di Philippine Football Federation, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "5 call-ups by Philippine Football Federation, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#authorImage",
+      "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#breadcrumblist",
+      "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#listItem",
+      "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#mainImage"
+     ],
+     "dati": {
+      "convocazioni": 5,
+      "tipi_fonte": [
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
    "id": 424,
    "name": "Daniela Ocampo",
    "age": null,
@@ -49572,167 +49855,6 @@
      "Verify the current club",
      "Confirm the birth year with the club",
      "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 841,
-   "name": "Samantha Hughes",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Philippine Football Federation",
-     "tipo": "federation",
-     "citazione": "Goalkeeper Samantha Hughes made three sensational saves in a nerve-wracking penalty shootout",
-     "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#breadcrumblist"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Goalkeeper",
-   "club": null,
-   "league": null,
-   "region": "Philippines",
-   "gender": "female",
-   "score": 15,
-   "confidence": 0.55,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 0.0,
-    "selection": 22.0,
-    "n_sources": 1,
-    "detection_count": 4
-   },
-   "n_sources": 1,
-   "sources": [
-    {
-     "domain": "pff.org.ph",
-     "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#breadcrumblist",
-     "seen": "2026-12-15T14:18:36.584057"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-12-15T14:18:36.584057",
-   "last_seen": "2026-12-16T08:46:07.913760",
-   "selezione": {
-    "quante": 4,
-    "frase": "Convocato 4 volte da Philippine Football Federation, Sub-19.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-19"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-19",
-      "fonte": "Philippine Football Federation",
-      "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#authorImage"
-     },
-     {
-      "data": "",
-      "categoria": "sub-19",
-      "fonte": "Philippine Football Federation",
-      "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#breadcrumblist"
-     },
-     {
-      "data": "",
-      "categoria": "sub-19",
-      "fonte": "Philippine Football Federation",
-      "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#listItem"
-     },
-     {
-      "data": "",
-      "categoria": "sub-19",
-      "fonte": "Philippine Football Federation",
-      "url": "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#organizationLogo"
-     }
-    ],
-    "fonte": "Philippine Football Federation",
-    "frase_en": "Called up 4 times by Philippine Football Federation, U19."
-   },
-   "anomalie": [
-    {
-     "codice": "asimmetria_copertura",
-     "titolo": "Scelto dalla federazione, assente dalla stampa",
-     "frase": "4 convocazioni di Philippine Football Federation, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
-     "frase_en": "4 call-ups by Philippine Football Federation, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
-     "forza": "indicativa",
-     "prove": [
-      "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#authorImage",
-      "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#breadcrumblist",
-      "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#listItem",
-      "https://pff.org.ph/filipina5-clinch-asean-u19-bronze-in-shootout-win-vs-myanmar/#organizationLogo"
-     ],
-     "dati": {
-      "convocazioni": 4,
-      "tipi_fonte": [
-       "federation"
-      ]
-     }
-    }
-   ],
-   "publishable": false,
-   "assessment": {
-    "pros": [],
-    "cautions": [
-     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Una sola fonte: non ancora corroborato",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società",
-     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
-    ],
-    "pros_en": [],
-    "cautions_en": [
-     "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "The club appears in no source: re-verify before relying on it",
-     "Single source: not yet corroborated",
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Confirm the birth year with the club",
-     "Find a second independent source (aggregators, local press)"
     ]
    }
   },
@@ -51286,7 +51408,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 2,
-    "detection_count": 5
+    "detection_count": 6
    },
    "n_sources": 2,
    "sources": [
@@ -51312,7 +51434,7 @@
    "review_flags": "eta_mancante,eta_assente,club_assente",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T21:14:30.444821",
-   "last_seen": "2026-11-25T08:59:56.402530",
+   "last_seen": "2026-12-16T21:19:38.641718",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-20 (agosto 2026).",
@@ -51340,7 +51462,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 5 rilevamenti"
+     "Segnale persistente: 6 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -51354,7 +51476,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 5 detections"
+     "Persistent signal: 6 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
