@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T06:56:14.198849+00:00",
+ "generated_at": "2026-12-17T13:55:14.145097+00:00",
  "version": "1.0.0",
- "build": "1088e46",
- "total": 842,
- "publishable": 157,
+ "build": "d24df34",
+ "total": 843,
+ "publishable": 158,
  "tracking": 685,
- "shown": 842,
+ "shown": 843,
  "tracking_capped": 0,
  "outcomes": {
   "checked": 10,
@@ -1781,6 +1781,147 @@
     ],
     "cautions_en": [],
     "next_steps_en": [
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
+   "id": 783,
+   "name": "Cheikh Dieng",
+   "age": 17,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Wiwsport",
+     "tipo": "national_press",
+     "citazione": "Mondial U17 : « Nous considérons tous les matchs comme des finales », Cheikh Dieng",
+     "url": "https://wiwsport.com/2026/11/26/mondial-u17-nous-considerons-tous-les-matchs-comme-des-finales-cheikh-dieng/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Cheikh Dieng, 17 anni, Diambars FC",
+     "url": "https://www.transfermarkt.us/cheikh-dieng/profil/spieler/1392140"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Cheikh Dieng, 17 anni, Diambars FC",
+     "url": "https://www.transfermarkt.us/cheikh-dieng/profil/spieler/1392140"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Centre-Back",
+   "club": "Diambars FC",
+   "league": null,
+   "region": "Senegal",
+   "gender": "male",
+   "score": 34,
+   "confidence": 0.91,
+   "breakdown": {
+    "youth": 15.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 14.0,
+    "n_sources": 3,
+    "detection_count": 6
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "wiwsport.com",
+     "url": "https://wiwsport.com/2026/11/26/mondial-u17-nous-considerons-tous-les-matchs-comme-des-finales-cheikh-dieng/",
+     "seen": "2026-11-26T08:46:43.071280"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/cheikh-dieng/profil/spieler/1392140",
+     "seen": "2026-11-26T21:49:49.577421"
+    },
+    {
+     "domain": "fsfoot.sn",
+     "url": "https://fsfoot.sn/actualites/sa-remontee-fantastique-contre-le-mali-le-senegal-ne-loubliera-pas-de-sitot/",
+     "seen": "2026-12-08T18:57:01.810806"
+    }
+   ],
+   "n_sources_registro": 3,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-11-26T08:46:43.071280",
+   "last_seen": "2026-12-17T13:39:38.793651",
+   "selezione": {
+    "quante": 2,
+    "frase": "Convocato 2 volte da Fédération Sénégalaise de Football, Sub-17.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-17"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-17",
+      "fonte": "Fédération Sénégalaise de Football",
+      "url": "https://fsfoot.sn/actualites/coupe-du-monde-u17-le-senegal-renverse-le-mali-et-decroche-une-place-historique-en-demi-finale/"
+     },
+     {
+      "data": "",
+      "categoria": "",
+      "fonte": "Fédération Sénégalaise de Football",
+      "url": "https://fsfoot.sn/actualites/sa-remontee-fantastique-contre-le-mali-le-senegal-ne-loubliera-pas-de-sitot/"
+     }
+    ],
+    "fonte": "Fédération Sénégalaise de Football",
+    "frase_en": "Called up 2 times by Fédération Sénégalaise de Football, U17."
+   },
+   "anomalie": [],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Molto giovane (17 anni): ampio margine di sviluppo",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt",
+     "3 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata"
+    ],
+    "next_steps": [
+     "Recuperare statistiche di rendimento (referti gara)",
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Very young (17 yo): plenty of room to develop",
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt",
+     "3 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats"
+    ],
+    "next_steps_en": [
+     "Get performance stats (match reports)",
      "Request video or schedule a live viewing",
      "Call the club: confirm identity and contract status"
     ]
@@ -21205,7 +21346,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 219
+    "detection_count": 220
    },
    "n_sources": 4,
    "sources": [
@@ -21250,7 +21391,7 @@
      "Giovane (19 anni)",
      "Produzione documentata: 12 gol e 9 assist in 33 presenze",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 219 rilevamenti"
+     "Segnale persistente: 220 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -21261,7 +21402,7 @@
      "Young (19 yo)",
      "Documented output: 12 goals and 9 assists in 33 appearances",
      "4 distinct domains mention him",
-     "Persistent signal: 219 detections"
+     "Persistent signal: 220 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -21426,7 +21567,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 227
+    "detection_count": 228
    },
    "n_sources": 4,
    "sources": [
@@ -21471,7 +21612,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 227 rilevamenti"
+     "Segnale persistente: 228 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -21486,7 +21627,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 227 detections"
+     "Persistent signal: 228 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -21815,7 +21956,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 223
+    "detection_count": 224
    },
    "n_sources": 3,
    "sources": [
@@ -21855,7 +21996,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 223 rilevamenti"
+     "Segnale persistente: 224 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -21870,7 +22011,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 223 detections"
+     "Persistent signal: 224 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -23632,7 +23773,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 218
+    "detection_count": 219
    },
    "n_sources": 4,
    "sources": [
@@ -23677,7 +23818,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 218 rilevamenti"
+     "Segnale persistente: 219 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -23692,7 +23833,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 218 detections"
+     "Persistent signal: 219 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -23991,7 +24132,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 224
+    "detection_count": 225
    },
    "n_sources": 3,
    "sources": [
@@ -24031,7 +24172,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 224 rilevamenti"
+     "Segnale persistente: 225 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -24046,7 +24187,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 224 detections"
+     "Persistent signal: 225 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -24701,7 +24842,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 215
+    "detection_count": 216
    },
    "n_sources": 2,
    "sources": [
@@ -24736,7 +24877,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 215 rilevamenti"
+     "Segnale persistente: 216 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -24749,7 +24890,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 215 detections"
+     "Persistent signal: 216 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -27473,7 +27614,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 221
+    "detection_count": 222
    },
    "n_sources": 4,
    "sources": [
@@ -27518,7 +27659,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 221 rilevamenti"
+     "Segnale persistente: 222 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -27531,7 +27672,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 221 detections"
+     "Persistent signal: 222 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -27591,7 +27732,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 218
+    "detection_count": 219
    },
    "n_sources": 4,
    "sources": [
@@ -27636,7 +27777,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 218 rilevamenti"
+     "Segnale persistente: 219 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -27651,7 +27792,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 218 detections"
+     "Persistent signal: 219 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -28169,7 +28310,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 218
+    "detection_count": 219
    },
    "n_sources": 2,
    "sources": [
@@ -28204,7 +28345,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 218 rilevamenti"
+     "Segnale persistente: 219 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -28217,7 +28358,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 218 detections"
+     "Persistent signal: 219 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -29033,10 +29174,10 @@
     "production": 0.0,
     "asymmetry": 8.0,
     "selection": 4.0,
-    "n_sources": 3,
-    "detection_count": 10
+    "n_sources": 4,
+    "detection_count": 11
    },
-   "n_sources": 3,
+   "n_sources": 4,
    "sources": [
     {
      "domain": "auf.org.uy",
@@ -29052,9 +29193,14 @@
      "domain": "us.soccerway.com",
      "url": "https://us.soccerway.com/player/pintos-ignacio/d0Z0DiUf/",
      "seen": "2026-10-03T16:36:29.898535"
+    },
+    {
+     "domain": "soccerway.com",
+     "url": "https://www.soccerway.com/player/pintos-ignacio/d0Z0DiUf/",
+     "seen": "2026-12-17T13:39:38.793651"
     }
    ],
-   "n_sources_registro": 2,
+   "n_sources_registro": 3,
    "stats": {
     "goals": 0,
     "assists": 0,
@@ -29065,7 +29211,7 @@
    "review_flags": "eta_dichiarato,club_assente",
    "coverage_tier": "standard",
    "first_detected": "2026-10-03T16:36:29.898535",
-   "last_seen": "2026-11-26T21:49:49.577421",
+   "last_seen": "2026-12-17T13:39:38.793651",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol.",
@@ -29090,8 +29236,8 @@
    "assessment": {
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
-     "3 domini distinti lo nominano",
-     "Segnale persistente: 10 rilevamenti"
+     "4 domini distinti lo nominano",
+     "Segnale persistente: 11 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -29102,8 +29248,8 @@
     ],
     "pros_en": [
      "Minor context: potentially underpriced",
-     "3 distinct domains mention him",
-     "Persistent signal: 10 detections"
+     "4 distinct domains mention him",
+     "Persistent signal: 11 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -29797,7 +29943,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 230
+    "detection_count": 231
    },
    "n_sources": 4,
    "sources": [
@@ -29841,7 +29987,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 230 rilevamenti"
+     "Segnale persistente: 231 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -29853,7 +29999,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 230 detections"
+     "Persistent signal: 231 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -29913,7 +30059,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 227
+    "detection_count": 228
    },
    "n_sources": 3,
    "sources": [
@@ -29952,7 +30098,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 227 rilevamenti"
+     "Segnale persistente: 228 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -29964,7 +30110,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 227 detections"
+     "Persistent signal: 228 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -35895,7 +36041,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 7
+    "detection_count": 8
    },
    "n_sources": 4,
    "sources": [
@@ -35931,7 +36077,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,gia_coperto_da_tutti",
    "coverage_tier": "standard",
    "first_detected": "2026-10-10T21:56:03.133058",
-   "last_seen": "2026-11-26T08:46:43.071280",
+   "last_seen": "2026-12-17T13:39:38.793651",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -35940,7 +36086,7 @@
      "Giovane (18 anni)",
      "Nome e club scritti da Transfermarkt",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 7 rilevamenti"
+     "Segnale persistente: 8 rilevamenti"
     ],
     "cautions": [
      "Nessuna statistica di rendimento documentata",
@@ -35953,7 +36099,7 @@
      "Young (18 yo)",
      "Name and club stated by Transfermarkt",
      "4 distinct domains mention him",
-     "Persistent signal: 7 detections"
+     "Persistent signal: 8 detections"
     ],
     "cautions_en": [
      "No documented performance stats",
@@ -46737,147 +46883,6 @@
      "Age not confirmed"
     ],
     "next_steps_en": [
-     "Confirm the birth year with the club",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 783,
-   "name": "Cheikh Dieng",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Wiwsport",
-     "tipo": "national_press",
-     "citazione": "Mondial U17 : « Nous considérons tous les matchs comme des finales », Cheikh Dieng",
-     "url": "https://wiwsport.com/2026/11/26/mondial-u17-nous-considerons-tous-les-matchs-comme-des-finales-cheikh-dieng/"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": null,
-   "region": "Senegal",
-   "gender": "male",
-   "score": 18,
-   "confidence": 0.91,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 0.0,
-    "selection": 14.0,
-    "n_sources": 3,
-    "detection_count": 5
-   },
-   "n_sources": 3,
-   "sources": [
-    {
-     "domain": "wiwsport.com",
-     "url": "https://wiwsport.com/2026/11/26/mondial-u17-nous-considerons-tous-les-matchs-comme-des-finales-cheikh-dieng/",
-     "seen": "2026-11-26T08:46:43.071280"
-    },
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/cheikh-dieng/profil/spieler/1392140",
-     "seen": "2026-11-26T21:49:49.577421"
-    },
-    {
-     "domain": "fsfoot.sn",
-     "url": "https://fsfoot.sn/actualites/sa-remontee-fantastique-contre-le-mali-le-senegal-ne-loubliera-pas-de-sitot/",
-     "seen": "2026-12-08T18:57:01.810806"
-    }
-   ],
-   "n_sources_registro": 3,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-11-26T08:46:43.071280",
-   "last_seen": "2026-12-08T18:57:01.810806",
-   "selezione": {
-    "quante": 2,
-    "frase": "Convocato 2 volte da Fédération Sénégalaise de Football, Sub-17.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-17"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-17",
-      "fonte": "Fédération Sénégalaise de Football",
-      "url": "https://fsfoot.sn/actualites/coupe-du-monde-u17-le-senegal-renverse-le-mali-et-decroche-une-place-historique-en-demi-finale/"
-     },
-     {
-      "data": "",
-      "categoria": "",
-      "fonte": "Fédération Sénégalaise de Football",
-      "url": "https://fsfoot.sn/actualites/sa-remontee-fantastique-contre-le-mali-le-senegal-ne-loubliera-pas-de-sitot/"
-     }
-    ],
-    "fonte": "Fédération Sénégalaise de Football",
-    "frase_en": "Called up 2 times by Fédération Sénégalaise de Football, U17."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "3 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "3 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats",
-     "Age not confirmed",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
      "Confirm the birth year with the club",
      "Get performance stats (match reports)"
     ]
@@ -61608,6 +61613,111 @@
     ],
     "pros_en": [
      "Documented output: 1 goals",
+     "Minor context: potentially underpriced"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 843,
+   "name": "Trần Đình Sơn",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "PVF Football Academy",
+     "tipo": "academy",
+     "citazione": "Cả hai bàn thắng của đội bóng đều được ghi bởi Trần Đình Sơn từ những tình huống đá phạt.",
+     "url": "https://pvf.com.vn/u19-cong-an-nhan-dan-gianh-chien-thang-truoc-u19-hong-linh-ha-tinh-tran-dinh-son-lap-cu-dup-tu-nhung-tinh-huong-da-phat/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "U19 Công An Nhân Dân",
+   "league": "Giải bóng đá vô địch U19 Quốc gia 2026/27",
+   "region": "Vietnam",
+   "gender": "male",
+   "score": 10,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 8.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 2
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "pvf.com.vn",
+     "url": "https://pvf.com.vn/u19-cong-an-nhan-dan-gianh-chien-thang-truoc-u19-hong-linh-ha-tinh-tran-dinh-son-lap-cu-dup-tu-nhung-tinh-huong-da-phat/",
+     "seen": "2026-12-17T13:39:38.793651"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 2,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-17T13:39:38.793651",
+   "last_seen": "2026-12-17T13:39:38.793651",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 2 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [
+     "Documented output: 2 goals",
      "Minor context: potentially underpriced"
     ],
     "cautions_en": [
@@ -83831,7 +83941,7 @@
     "asymmetry": 0.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 8
+    "detection_count": 9
    },
    "n_sources": 3,
    "sources": [
@@ -83857,14 +83967,14 @@
    "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
    "coverage_tier": "standard",
    "first_detected": "2026-09-11T05:02:28.512947",
-   "last_seen": "2026-11-26T21:49:49.577421",
+   "last_seen": "2026-12-17T13:39:38.793651",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
    "assessment": {
     "pros": [
      "3 domini distinti lo nominano",
-     "Segnale persistente: 8 rilevamenti"
+     "Segnale persistente: 9 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -83879,7 +83989,7 @@
     ],
     "pros_en": [
      "3 distinct domains mention him",
-     "Persistent signal: 8 detections"
+     "Persistent signal: 9 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -85550,7 +85660,7 @@
     "asymmetry": 0.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 4
+    "detection_count": 5
    },
    "n_sources": 2,
    "sources": [
@@ -85571,13 +85681,14 @@
    "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
    "coverage_tier": "standard",
    "first_detected": "2026-09-11T05:02:28.512947",
-   "last_seen": "2026-11-01T18:02:10.237572",
+   "last_seen": "2026-12-17T13:39:38.793651",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
    "assessment": {
     "pros": [
-     "2 domini distinti lo nominano"
+     "2 domini distinti lo nominano",
+     "Segnale persistente: 5 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -85591,7 +85702,8 @@
      "Recuperare statistiche di rendimento (referti gara)"
     ],
     "pros_en": [
-     "2 distinct domains mention him"
+     "2 distinct domains mention him",
+     "Persistent signal: 5 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
