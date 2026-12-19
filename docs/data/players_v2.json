@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T06:05:01.227247+00:00",
+ "generated_at": "2026-12-19T13:16:46.770206+00:00",
  "version": "1.0.0",
- "build": "0736861",
+ "build": "acbcaf3",
  "total": 849,
- "publishable": 159,
- "tracking": 690,
+ "publishable": 162,
+ "tracking": 687,
  "shown": 849,
  "tracking_capped": 0,
  "outcomes": {
@@ -17085,6 +17085,222 @@
    }
   },
   {
+   "id": 227,
+   "name": "Meshaal Barsham",
+   "age": 28,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Promiedos",
+     "tipo": "results_stats",
+     "citazione": "Meshaal Barsham Arquero 28",
+     "url": "https://origin.app.promiedos.com.ar/team/qatar/fahj"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Meshaal Barsham, 28 anni, Al-Sadd SC",
+     "url": "https://www.transfermarkt.us/meshaal-barsham/profil/spieler/560423"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Promiedos",
+     "tipo": "results_stats",
+     "citazione": "Meshaal Barsham Arquero 28",
+     "url": "https://origin.app.promiedos.com.ar/team/qatar/fahj"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Arquero",
+   "club": "Al-Sadd SC",
+   "league": null,
+   "region": "Argentina",
+   "gender": "male",
+   "score": 7,
+   "confidence": 0.73,
+   "breakdown": {
+    "youth": 1.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 2,
+    "detection_count": 3
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "origin.app.promiedos.com.ar",
+     "url": "https://origin.app.promiedos.com.ar/team/qatar/fahj",
+     "seen": "2026-08-06T14:55:12.859969"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/meshaal-barsham/profil/spieler/560423",
+     "seen": "2026-08-26T07:26:47.780016"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-08-26T07:26:47.780016",
+   "last_seen": "2026-12-19T12:39:51.958005",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt",
+     "2 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata"
+    ],
+    "next_steps": [
+     "Recuperare statistiche di rendimento (referti gara)",
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt",
+     "2 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats"
+    ],
+    "next_steps_en": [
+     "Get performance stats (match reports)",
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
+   "id": 228,
+   "name": "Pedro Miguel",
+   "age": 36,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Promiedos",
+     "tipo": "results_stats",
+     "citazione": "Pedro Miguel Defensa Central 36",
+     "url": "https://origin.app.promiedos.com.ar/team/qatar/fahj"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Pedro Miguel, 36 anni, Al-Sadd SC",
+     "url": "https://www.transfermarkt.us/pedro-miguel/profil/spieler/228727"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Promiedos",
+     "tipo": "results_stats",
+     "citazione": "Pedro Miguel Defensa Central 36",
+     "url": "https://origin.app.promiedos.com.ar/team/qatar/fahj"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Defensa Central",
+   "club": "Al-Sadd SC",
+   "league": null,
+   "region": "Argentina",
+   "gender": "male",
+   "score": 7,
+   "confidence": 0.73,
+   "breakdown": {
+    "youth": 1.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 2,
+    "detection_count": 3
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "origin.app.promiedos.com.ar",
+     "url": "https://origin.app.promiedos.com.ar/team/qatar/fahj",
+     "seen": "2026-08-06T14:55:12.859969"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/pedro-miguel/profil/spieler/228727",
+     "seen": "2026-08-26T12:03:31.516103"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-08-26T12:03:31.516103",
+   "last_seen": "2026-12-19T12:39:51.958005",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt",
+     "2 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata"
+    ],
+    "next_steps": [
+     "Recuperare statistiche di rendimento (referti gara)",
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt",
+     "2 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats"
+    ],
+    "next_steps_en": [
+     "Get performance stats (match reports)",
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
    "id": 230,
    "name": "Issa Laye",
    "age": 28,
@@ -17803,6 +18019,109 @@
    "coverage_tier": "standard",
    "first_detected": "2026-08-21T07:24:39.977541",
    "last_seen": null,
+   "selezione": {},
+   "anomalie": [],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt",
+     "2 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata"
+    ],
+    "next_steps": [
+     "Recuperare statistiche di rendimento (referti gara)",
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt",
+     "2 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats"
+    ],
+    "next_steps_en": [
+     "Get performance stats (match reports)",
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
+   "id": 254,
+   "name": "Fran González",
+   "age": 21,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Promiedos",
+     "tipo": "results_stats",
+     "citazione": "Fran González\nArquero 21 24/06/2005",
+     "url": "https://www.promiedos.com.ar/team/spain-u20/bcffb"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Fran González, 21 anni, Sevilla FC",
+     "url": "https://www.transfermarkt.us/fran-gonzalez/profil/spieler/1055220"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Promiedos",
+     "tipo": "results_stats",
+     "citazione": "Fran González\nArquero 21 24/06/2005",
+     "url": "https://www.promiedos.com.ar/team/spain-u20/bcffb"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Arquero",
+   "club": "Sevilla FC",
+   "league": null,
+   "region": "Argentina",
+   "gender": "male",
+   "score": 7,
+   "confidence": 0.73,
+   "breakdown": {
+    "youth": 1.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 2,
+    "detection_count": 3
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "promiedos.com.ar",
+     "url": "https://www.promiedos.com.ar/team/spain-u20/bcffb",
+     "seen": "2026-08-21T13:26:54.585139"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/fran-gonzalez/profil/spieler/1055220",
+     "seen": "2026-08-25T13:29:20.133485"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {},
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-08-21T13:26:54.585139",
+   "last_seen": "2026-12-19T12:39:51.958005",
    "selezione": {},
    "anomalie": [],
    "publishable": true,
@@ -21590,7 +21909,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 225
+    "detection_count": 226
    },
    "n_sources": 4,
    "sources": [
@@ -21635,7 +21954,7 @@
      "Giovane (19 anni)",
      "Produzione documentata: 12 gol e 9 assist in 33 presenze",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 225 rilevamenti"
+     "Segnale persistente: 226 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -21646,7 +21965,7 @@
      "Young (19 yo)",
      "Documented output: 12 goals and 9 assists in 33 appearances",
      "4 distinct domains mention him",
-     "Persistent signal: 225 detections"
+     "Persistent signal: 226 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -21704,7 +22023,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 233
+    "detection_count": 234
    },
    "n_sources": 4,
    "sources": [
@@ -21749,7 +22068,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 233 rilevamenti"
+     "Segnale persistente: 234 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -21764,7 +22083,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 233 detections"
+     "Persistent signal: 234 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -22201,7 +22520,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 229
+    "detection_count": 230
    },
    "n_sources": 3,
    "sources": [
@@ -22241,7 +22560,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 229 rilevamenti"
+     "Segnale persistente: 230 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -22256,7 +22575,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 229 detections"
+     "Persistent signal: 230 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -24018,7 +24337,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 224
+    "detection_count": 225
    },
    "n_sources": 4,
    "sources": [
@@ -24063,7 +24382,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 224 rilevamenti"
+     "Segnale persistente: 225 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -24078,7 +24397,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 224 detections"
+     "Persistent signal: 225 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -24377,7 +24696,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 230
+    "detection_count": 231
    },
    "n_sources": 3,
    "sources": [
@@ -24417,7 +24736,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 230 rilevamenti"
+     "Segnale persistente: 231 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -24432,7 +24751,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 230 detections"
+     "Persistent signal: 231 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -25087,7 +25406,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 221
+    "detection_count": 222
    },
    "n_sources": 2,
    "sources": [
@@ -25122,7 +25441,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 221 rilevamenti"
+     "Segnale persistente: 222 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -25135,7 +25454,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 221 detections"
+     "Persistent signal: 222 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -27977,7 +28296,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 222
+    "detection_count": 223
    },
    "n_sources": 4,
    "sources": [
@@ -28022,7 +28341,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 222 rilevamenti"
+     "Segnale persistente: 223 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -28037,7 +28356,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 222 detections"
+     "Persistent signal: 223 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -28555,7 +28874,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 223
+    "detection_count": 224
    },
    "n_sources": 2,
    "sources": [
@@ -28590,7 +28909,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 223 rilevamenti"
+     "Segnale persistente: 224 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -28603,7 +28922,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 223 detections"
+     "Persistent signal: 224 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -30188,7 +30507,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 234
+    "detection_count": 235
    },
    "n_sources": 4,
    "sources": [
@@ -30232,7 +30551,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 234 rilevamenti"
+     "Segnale persistente: 235 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -30244,7 +30563,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 234 detections"
+     "Persistent signal: 235 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -32239,7 +32558,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 10
+    "detection_count": 11
    },
    "n_sources": 4,
    "sources": [
@@ -32275,7 +32594,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,fonte_lo_dichiara_gia_affermato",
    "coverage_tier": "standard",
    "first_detected": "2026-08-23T13:11:41.317748",
-   "last_seen": "2026-11-29T20:48:01.780367",
+   "last_seen": "2026-12-19T12:39:51.958005",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -32284,7 +32603,7 @@
      "Contesto minore: valore potenzialmente sottoprezzato",
      "Nome e club scritti da Transfermarkt",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 10 rilevamenti"
+     "Segnale persistente: 11 rilevamenti"
     ],
     "cautions": [
      "Nessuna statistica di rendimento documentata"
@@ -32296,7 +32615,7 @@
      "Minor context: potentially underpriced",
      "Name and club stated by Transfermarkt",
      "4 distinct domains mention him",
-     "Persistent signal: 10 detections"
+     "Persistent signal: 11 detections"
     ],
     "cautions_en": [
      "No documented performance stats"
@@ -32784,7 +33103,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 9
+    "detection_count": 10
    },
    "n_sources": 4,
    "sources": [
@@ -32820,7 +33139,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,gia_coperto_da_tutti",
    "coverage_tier": "standard",
    "first_detected": "2026-09-28T23:26:49.044127",
-   "last_seen": "2026-11-29T20:48:01.780367",
+   "last_seen": "2026-12-19T12:39:51.958005",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -34414,7 +34733,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 17
+    "detection_count": 18
    },
    "n_sources": 3,
    "sources": [
@@ -34440,7 +34759,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,gia_coperto_da_tutti",
    "coverage_tier": "standard",
    "first_detected": "2026-08-21T13:26:54.585139",
-   "last_seen": "2026-11-30T08:53:19.991638",
+   "last_seen": "2026-12-19T12:39:51.958005",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -34448,7 +34767,7 @@
     "pros": [
      "Nome e club scritti da Soccerway",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 17 rilevamenti"
+     "Segnale persistente: 18 rilevamenti"
     ],
     "cautions": [
      "Nessuna statistica di rendimento documentata",
@@ -34460,7 +34779,7 @@
     "pros_en": [
      "Name and club stated by Soccerway",
      "3 distinct domains mention him",
-     "Persistent signal: 17 detections"
+     "Persistent signal: 18 detections"
     ],
     "cautions_en": [
      "No documented performance stats",
@@ -44756,7 +45075,7 @@
     "asymmetry": 0.0,
     "selection": 4.0,
     "n_sources": 3,
-    "detection_count": 17
+    "detection_count": 18
    },
    "n_sources": 3,
    "sources": [
@@ -44787,7 +45106,7 @@
    "review_flags": "club_mancante,eta_dedotto,club_assente",
    "coverage_tier": "standard",
    "first_detected": "2026-08-24T02:08:37.281942",
-   "last_seen": "2026-11-29T20:48:01.780367",
+   "last_seen": "2026-12-19T12:39:51.958005",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-17 (giugno 2026).",
@@ -44816,7 +45135,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Continuità documentata: 1 presenze",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 17 rilevamenti"
+     "Segnale persistente: 18 rilevamenti"
     ],
     "cautions": [
      "L'età (17) non è scritta da nessuna fonte: è dedotta dalla categoria del torneo (Sub-17)",
@@ -44830,7 +45149,142 @@
      "Very young (17 yo): plenty of room to develop",
      "Documented continuity: 1 appearances",
      "3 distinct domains mention him",
-     "Persistent signal: 17 detections"
+     "Persistent signal: 18 detections"
+    ],
+    "cautions_en": [
+     "The age (17) is not stated by any source: it is inferred from the tournament category (U-17)",
+     "The club appears in no source: re-verify before relying on it",
+     "Club not identified"
+    ],
+    "next_steps_en": [
+     "Verify the current club"
+    ]
+   }
+  },
+  {
+   "id": 157,
+   "name": "Joy Palacios",
+   "age": 17,
+   "age_stato": "dedotto",
+   "age_nota": "nessuna fonte scrive l'età: ricavata dalla categoria del torneo (Sub-17)",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Joy Palacios",
+     "url": "https://fcf.com.co/2026/06/17/seleccion-colombia-femenina-sub-17-conmebol-sub-17-2026/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "dedotto",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Midfielder",
+   "club": null,
+   "league": null,
+   "region": "Colombia",
+   "gender": "female",
+   "score": 20,
+   "confidence": 1.0,
+   "breakdown": {
+    "youth": 15.0,
+    "production": 0.5,
+    "asymmetry": 0.0,
+    "selection": 4.0,
+    "n_sources": 3,
+    "detection_count": 10
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "fcf.com.co",
+     "url": "https://fcf.com.co/2026/06/17/seleccion-colombia-femenina-sub-17-conmebol-sub-17-2026/",
+     "seen": "2026-07-20T04:23:18.085592"
+    },
+    {
+     "domain": "soccerway.com",
+     "url": "https://www.soccerway.com/player/palacios-joy/W0br10r3/",
+     "seen": "2026-08-24T07:39:07.373183"
+    },
+    {
+     "domain": "us.soccerway.com",
+     "url": "https://us.soccerway.com/player/palacios-joy/W0br10r3/",
+     "seen": "2026-09-11T21:10:53.214663"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 1,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_dedotto,club_assente",
+   "coverage_tier": "standard",
+   "first_detected": "2026-08-24T07:39:07.373183",
+   "last_seen": "2026-12-19T12:39:51.958005",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-17 (giugno 2026).",
+    "dal": "2026-06-17",
+    "al": "2026-06-17",
+    "categorie": [
+     "sub-17"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "2026-06-17",
+      "categoria": "sub-17",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/06/17/seleccion-colombia-femenina-sub-17-conmebol-sub-17-2026/"
+     }
+    ],
+    "fonte": "Federación Colombiana de Fútbol",
+    "frase_en": "Called up 1 times by Federación Colombiana de Fútbol, U17."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Molto giovane (17 anni): ampio margine di sviluppo",
+     "Continuità documentata: 1 presenze",
+     "3 domini distinti lo nominano",
+     "Segnale persistente: 10 rilevamenti"
+    ],
+    "cautions": [
+     "L'età (17) non è scritta da nessuna fonte: è dedotta dalla categoria del torneo (Sub-17)",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Club non identificato"
+    ],
+    "next_steps": [
+     "Verificare il club attuale"
+    ],
+    "pros_en": [
+     "Very young (17 yo): plenty of room to develop",
+     "Documented continuity: 1 appearances",
+     "3 distinct domains mention him",
+     "Persistent signal: 10 detections"
     ],
     "cautions_en": [
      "The age (17) is not stated by any source: it is inferred from the tournament category (U-17)",
@@ -46697,141 +47151,6 @@
     ],
     "next_steps_en": [
      "Confirm the birth year with the club"
-    ]
-   }
-  },
-  {
-   "id": 157,
-   "name": "Joy Palacios",
-   "age": 17,
-   "age_stato": "dedotto",
-   "age_nota": "nessuna fonte scrive l'età: ricavata dalla categoria del torneo (Sub-17)",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Joy Palacios",
-     "url": "https://fcf.com.co/2026/06/17/seleccion-colombia-femenina-sub-17-conmebol-sub-17-2026/"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "dedotto",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Midfielder",
-   "club": null,
-   "league": null,
-   "region": "Colombia",
-   "gender": "female",
-   "score": 18,
-   "confidence": 0.91,
-   "breakdown": {
-    "youth": 15.0,
-    "production": 0.5,
-    "asymmetry": 0.0,
-    "selection": 4.0,
-    "n_sources": 3,
-    "detection_count": 9
-   },
-   "n_sources": 3,
-   "sources": [
-    {
-     "domain": "fcf.com.co",
-     "url": "https://fcf.com.co/2026/06/17/seleccion-colombia-femenina-sub-17-conmebol-sub-17-2026/",
-     "seen": "2026-07-20T04:23:18.085592"
-    },
-    {
-     "domain": "soccerway.com",
-     "url": "https://www.soccerway.com/player/palacios-joy/W0br10r3/",
-     "seen": "2026-08-24T07:39:07.373183"
-    },
-    {
-     "domain": "us.soccerway.com",
-     "url": "https://us.soccerway.com/player/palacios-joy/W0br10r3/",
-     "seen": "2026-09-11T21:10:53.214663"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 1,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_dedotto,club_assente",
-   "coverage_tier": "standard",
-   "first_detected": "2026-08-24T07:39:07.373183",
-   "last_seen": "2026-11-30T08:53:19.991638",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-17 (giugno 2026).",
-    "dal": "2026-06-17",
-    "al": "2026-06-17",
-    "categorie": [
-     "sub-17"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "2026-06-17",
-      "categoria": "sub-17",
-      "fonte": "Federación Colombiana de Fútbol",
-      "url": "https://fcf.com.co/2026/06/17/seleccion-colombia-femenina-sub-17-conmebol-sub-17-2026/"
-     }
-    ],
-    "fonte": "Federación Colombiana de Fútbol",
-    "frase_en": "Called up 1 times by Federación Colombiana de Fútbol, U17."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Molto giovane (17 anni): ampio margine di sviluppo",
-     "Continuità documentata: 1 presenze",
-     "3 domini distinti lo nominano",
-     "Segnale persistente: 9 rilevamenti"
-    ],
-    "cautions": [
-     "L'età (17) non è scritta da nessuna fonte: è dedotta dalla categoria del torneo (Sub-17)",
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale"
-    ],
-    "pros_en": [
-     "Very young (17 yo): plenty of room to develop",
-     "Documented continuity: 1 appearances",
-     "3 distinct domains mention him",
-     "Persistent signal: 9 detections"
-    ],
-    "cautions_en": [
-     "The age (17) is not stated by any source: it is inferred from the tournament category (U-17)",
-     "The club appears in no source: re-verify before relying on it",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club"
     ]
    }
   },
@@ -96870,218 +97189,6 @@
    }
   },
   {
-   "id": 227,
-   "name": "Meshaal Barsham",
-   "age": 28,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Promiedos",
-     "tipo": "results_stats",
-     "citazione": "Meshaal Barsham Arquero 28",
-     "url": "https://origin.app.promiedos.com.ar/team/qatar/fahj"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Promiedos",
-     "tipo": "results_stats",
-     "citazione": "Meshaal Barsham Arquero 28",
-     "url": "https://origin.app.promiedos.com.ar/team/qatar/fahj"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Arquero",
-   "club": null,
-   "league": null,
-   "region": "Argentina",
-   "gender": "male",
-   "score": 1,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 1.0,
-    "production": 0.0,
-    "asymmetry": 0.0,
-    "selection": 0.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "origin.app.promiedos.com.ar",
-     "url": "https://origin.app.promiedos.com.ar/team/qatar/fahj",
-     "seen": "2026-08-06T14:55:12.859969"
-    },
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/meshaal-barsham/profil/spieler/560423",
-     "seen": "2026-08-26T07:26:47.780016"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_dichiarato,club_assente",
-   "coverage_tier": "standard",
-   "first_detected": "2026-08-26T07:26:47.780016",
-   "last_seen": "2026-08-26T07:26:47.780016",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 228,
-   "name": "Pedro Miguel",
-   "age": 36,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Promiedos",
-     "tipo": "results_stats",
-     "citazione": "Pedro Miguel Defensa Central 36",
-     "url": "https://origin.app.promiedos.com.ar/team/qatar/fahj"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Promiedos",
-     "tipo": "results_stats",
-     "citazione": "Pedro Miguel Defensa Central 36",
-     "url": "https://origin.app.promiedos.com.ar/team/qatar/fahj"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Defensa Central",
-   "club": null,
-   "league": null,
-   "region": "Argentina",
-   "gender": "male",
-   "score": 1,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 1.0,
-    "production": 0.0,
-    "asymmetry": 0.0,
-    "selection": 0.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "origin.app.promiedos.com.ar",
-     "url": "https://origin.app.promiedos.com.ar/team/qatar/fahj",
-     "seen": "2026-08-06T14:55:12.859969"
-    },
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/pedro-miguel/profil/spieler/228727",
-     "seen": "2026-08-26T12:03:31.516103"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_dichiarato,club_assente",
-   "coverage_tier": "standard",
-   "first_detected": "2026-08-26T12:03:31.516103",
-   "last_seen": "2026-08-26T12:03:31.516103",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
    "id": 229,
    "name": "Lucas Mendes",
    "age": 36,
@@ -97157,107 +97264,6 @@
    "coverage_tier": "standard",
    "first_detected": "2026-08-26T12:03:31.516103",
    "last_seen": "2026-08-26T12:03:31.516103",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 254,
-   "name": "Fran González",
-   "age": 21,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Promiedos",
-     "tipo": "results_stats",
-     "citazione": "Fran González\nArquero 21 24/06/2005",
-     "url": "https://www.promiedos.com.ar/team/spain-u20/bcffb"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Promiedos",
-     "tipo": "results_stats",
-     "citazione": "Fran González\nArquero 21 24/06/2005",
-     "url": "https://www.promiedos.com.ar/team/spain-u20/bcffb"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Arquero",
-   "club": null,
-   "league": null,
-   "region": "Argentina",
-   "gender": "male",
-   "score": 1,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 1.0,
-    "production": 0.0,
-    "asymmetry": 0.0,
-    "selection": 0.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "promiedos.com.ar",
-     "url": "https://www.promiedos.com.ar/team/spain-u20/bcffb",
-     "seen": "2026-08-21T13:26:54.585139"
-    },
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/fran-gonzalez/profil/spieler/1055220",
-     "seen": "2026-08-25T13:29:20.133485"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {},
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_dichiarato,club_assente",
-   "coverage_tier": "standard",
-   "first_detected": "2026-08-21T13:26:54.585139",
-   "last_seen": "2026-08-25T13:29:20.133485",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
