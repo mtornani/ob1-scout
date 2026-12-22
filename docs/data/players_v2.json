@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T01:52:39.631003+00:00",
+ "generated_at": "2026-12-22T15:10:43.325128+00:00",
  "version": "1.0.0",
- "build": "9fc05ac",
+ "build": "359a549",
  "total": 850,
- "publishable": 164,
- "tracking": 686,
+ "publishable": 165,
+ "tracking": 685,
  "shown": 850,
  "tracking_capped": 0,
  "outcomes": {
@@ -6254,6 +6254,121 @@
      "Very young (17 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "Name and club stated by Soccerway",
+     "3 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats"
+    ],
+    "next_steps_en": [
+     "Get performance stats (match reports)",
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
+   "id": 807,
+   "name": "Baba Camara",
+   "age": 17,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Wiwsport",
+     "tipo": "national_press",
+     "citazione": "Baba Camara n’a rien pu faire face à cette frappe.",
+     "url": "https://wiwsport.com/2026/12/07/mondial-u17-heroiques-les-lionceaux-eliminent-le-mali-aux-tirs-au-but-6-5-apres-un-nul-spectaculaire-2-2/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Baba Camara, 17 anni, Gambinos Stars",
+     "url": "https://www.transfermarkt.us/baba-camara/profil/spieler/1626891"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Baba Camara, 17 anni, Gambinos Stars",
+     "url": "https://www.transfermarkt.us/baba-camara/profil/spieler/1626891"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Goalkeeper",
+   "club": "Gambinos Stars",
+   "league": null,
+   "region": "Senegal",
+   "gender": "male",
+   "score": 21,
+   "confidence": 0.91,
+   "breakdown": {
+    "youth": 15.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 3,
+    "detection_count": 3
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "wiwsport.com",
+     "url": "https://wiwsport.com/2026/12/07/mondial-u17-heroiques-les-lionceaux-eliminent-le-mali-aux-tirs-au-but-6-5-apres-un-nul-spectaculaire-2-2/",
+     "seen": "2026-12-08T02:28:32.064714"
+    },
+    {
+     "domain": "transfermarkt.com",
+     "url": "https://www.transfermarkt.com/baba-camara/profil/spieler/1167021",
+     "seen": "2026-12-08T18:57:01.810806"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/baba-camara/profil/spieler/1626891",
+     "seen": "2026-12-22T14:29:36.482204"
+    }
+   ],
+   "n_sources_registro": 3,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-08T02:28:32.064714",
+   "last_seen": "2026-12-22T14:29:36.482204",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Molto giovane (17 anni): ampio margine di sviluppo",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt",
+     "3 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata"
+    ],
+    "next_steps": [
+     "Recuperare statistiche di rendimento (referti gara)",
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Very young (17 yo): plenty of room to develop",
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt",
      "3 distinct domains mention him"
     ],
     "cautions_en": [
@@ -22125,7 +22240,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 232
+    "detection_count": 233
    },
    "n_sources": 4,
    "sources": [
@@ -22170,7 +22285,7 @@
      "Giovane (19 anni)",
      "Produzione documentata: 12 gol e 9 assist in 33 presenze",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 232 rilevamenti"
+     "Segnale persistente: 233 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -22181,7 +22296,7 @@
      "Young (19 yo)",
      "Documented output: 12 goals and 9 assists in 33 appearances",
      "4 distinct domains mention him",
-     "Persistent signal: 232 detections"
+     "Persistent signal: 233 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -22239,7 +22354,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 239
+    "detection_count": 240
    },
    "n_sources": 4,
    "sources": [
@@ -22284,7 +22399,7 @@
      "Molto giovane (16 anni): ampio margine di sviluppo",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 239 rilevamenti"
+     "Segnale persistente: 240 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -22299,7 +22414,7 @@
      "Very young (16 yo): plenty of room to develop",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 239 detections"
+     "Persistent signal: 240 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -24553,7 +24668,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 229
+    "detection_count": 230
    },
    "n_sources": 4,
    "sources": [
@@ -24598,7 +24713,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 229 rilevamenti"
+     "Segnale persistente: 230 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -24613,7 +24728,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 229 detections"
+     "Persistent signal: 230 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -24912,7 +25027,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 238
+    "detection_count": 239
    },
    "n_sources": 3,
    "sources": [
@@ -24952,7 +25067,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 238 rilevamenti"
+     "Segnale persistente: 239 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -24967,7 +25082,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 238 detections"
+     "Persistent signal: 239 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -25622,7 +25737,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 228
+    "detection_count": 229
    },
    "n_sources": 2,
    "sources": [
@@ -25657,7 +25772,7 @@
      "Giovane (18 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 228 rilevamenti"
+     "Segnale persistente: 229 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -25670,7 +25785,7 @@
      "Young (18 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 228 detections"
+     "Persistent signal: 229 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -28394,7 +28509,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 231
+    "detection_count": 232
    },
    "n_sources": 4,
    "sources": [
@@ -28439,7 +28554,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 231 rilevamenti"
+     "Segnale persistente: 232 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -28452,7 +28567,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 231 detections"
+     "Persistent signal: 232 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -28512,7 +28627,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 229
+    "detection_count": 230
    },
    "n_sources": 4,
    "sources": [
@@ -28557,7 +28672,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 229 rilevamenti"
+     "Segnale persistente: 230 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -28572,7 +28687,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 229 detections"
+     "Persistent signal: 230 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -29090,7 +29205,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 2,
-    "detection_count": 231
+    "detection_count": 232
    },
    "n_sources": 2,
    "sources": [
@@ -29125,7 +29240,7 @@
      "Giovane (19 anni)",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 231 rilevamenti"
+     "Segnale persistente: 232 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -29138,7 +29253,7 @@
      "Young (19 yo)",
      "Minor context: potentially underpriced",
      "2 distinct domains mention him",
-     "Persistent signal: 231 detections"
+     "Persistent signal: 232 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -30723,7 +30838,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 241
+    "detection_count": 242
    },
    "n_sources": 4,
    "sources": [
@@ -30767,7 +30882,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 241 rilevamenti"
+     "Segnale persistente: 242 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -30779,7 +30894,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 241 detections"
+     "Persistent signal: 242 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -35738,7 +35853,7 @@
     "asymmetry": -20.0,
     "selection": 4.0,
     "n_sources": 2,
-    "detection_count": 40
+    "detection_count": 41
    },
    "n_sources": 2,
    "sources": [
@@ -35759,7 +35874,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,gia_coperto_da_tutti",
    "coverage_tier": "standard",
    "first_detected": "2026-09-01T08:32:38.659540",
-   "last_seen": "2026-12-11T15:36:42.823835",
+   "last_seen": "2026-12-22T14:29:36.482204",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol, Sub-17.",
@@ -35788,7 +35903,7 @@
      "Molto giovane (17 anni): ampio margine di sviluppo",
      "Nome e club scritti da AUF — Asociación Uruguaya de Fútbol",
      "2 domini distinti lo nominano",
-     "Segnale persistente: 40 rilevamenti"
+     "Segnale persistente: 41 rilevamenti"
     ],
     "cautions": [
      "Nessuna statistica di rendimento documentata",
@@ -35801,7 +35916,7 @@
      "Very young (17 yo): plenty of room to develop",
      "Name and club stated by AUF — Asociación Uruguaya de Fútbol",
      "2 distinct domains mention him",
-     "Persistent signal: 40 detections"
+     "Persistent signal: 41 detections"
     ],
     "cautions_en": [
      "No documented performance stats",
@@ -36523,7 +36638,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 10
+    "detection_count": 11
    },
    "n_sources": 3,
    "sources": [
@@ -36554,7 +36669,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,gia_coperto_da_tutti",
    "coverage_tier": "standard",
    "first_detected": "2026-09-17T11:58:50.570866",
-   "last_seen": "2026-12-09T11:52:52.599938",
+   "last_seen": "2026-12-22T14:29:36.482204",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -36562,7 +36677,7 @@
     "pros": [
      "Nome e club scritti da Transfermarkt",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 10 rilevamenti"
+     "Segnale persistente: 11 rilevamenti"
     ],
     "cautions": [
      "Nessuna statistica di rendimento documentata",
@@ -36574,7 +36689,7 @@
     "pros_en": [
      "Name and club stated by Transfermarkt",
      "3 distinct domains mention him",
-     "Persistent signal: 10 detections"
+     "Persistent signal: 11 detections"
     ],
     "cautions_en": [
      "No documented performance stats",
@@ -39081,6 +39196,178 @@
    }
   },
   {
+   "id": 570,
+   "name": "Duncan Musialela",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "South African Football Association",
+     "tipo": "federation",
+     "citazione": "Amajita found themselves a goal down from a Duncan Musialela header as early as the 28th minute.",
+     "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "South Africa",
+   "gender": "male",
+   "score": 32,
+   "confidence": 1.0,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 4.0,
+    "asymmetry": 0.0,
+    "selection": 22.0,
+    "n_sources": 3,
+    "detection_count": 10
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "safa.net",
+     "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/",
+     "seen": "2026-09-25T21:45:40.789129"
+    },
+    {
+     "domain": "besoccer.com",
+     "url": "https://www.besoccer.com/player/duncan-musialela-3882265",
+     "seen": "2026-10-08T06:31:45.040268"
+    },
+    {
+     "domain": "bg.soccerway.com",
+     "url": "https://bg.soccerway.com/player/musialela-duncan/jRKjby1E/",
+     "seen": "2026-12-08T02:28:32.064714"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-09-25T21:45:40.789129",
+   "last_seen": "2026-12-22T14:29:36.482204",
+   "selezione": {
+    "quante": 4,
+    "frase": "Convocato 4 volte da South African Football Association, Sub-20.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-20"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-20",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/"
+     },
+     {
+      "data": "",
+      "categoria": "sub-20",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#article"
+     },
+     {
+      "data": "",
+      "categoria": "sub-20",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#breadcrumb"
+     },
+     {
+      "data": "",
+      "categoria": "sub-20",
+      "fonte": "South African Football Association",
+      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#primaryimage"
+     }
+    ],
+    "fonte": "South African Football Association",
+    "frase_en": "Called up 4 times by South African Football Association, U20."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "4 convocazioni di South African Football Association, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "4 call-ups by South African Football Association, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/",
+      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#article",
+      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#breadcrumb",
+      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#primaryimage"
+     ],
+     "dati": {
+      "convocazioni": 4,
+      "tipi_fonte": [
+       "aggregator",
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 1 gol",
+     "3 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Età non confermata",
+     "Club non identificato"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società"
+    ],
+    "pros_en": [
+     "Documented output: 1 goals",
+     "3 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "The club appears in no source: re-verify before relying on it",
+     "Age not confirmed",
+     "Club not identified"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club"
+    ]
+   }
+  },
+  {
    "id": 721,
    "name": "Camden Schaper",
    "age": null,
@@ -39684,7 +39971,7 @@
     "asymmetry": 0.0,
     "selection": 24.0,
     "n_sources": 3,
-    "detection_count": 10
+    "detection_count": 11
    },
    "n_sources": 3,
    "sources": [
@@ -39715,7 +40002,7 @@
    "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-10-28T13:24:37.898261",
-   "last_seen": "2026-12-08T02:28:32.064714",
+   "last_seen": "2026-12-22T14:29:36.482204",
    "selezione": {
     "quante": 6,
     "frase": "Convocato 6 volte da Philippine Football Federation, Sub-15.",
@@ -40129,178 +40416,6 @@
     ],
     "next_steps_en": [
      "Look for a primary press/federation source to bring it to the full standard",
-     "Confirm the birth year with the club"
-    ]
-   }
-  },
-  {
-   "id": 570,
-   "name": "Duncan Musialela",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "South African Football Association",
-     "tipo": "federation",
-     "citazione": "Amajita found themselves a goal down from a Duncan Musialela header as early as the 28th minute.",
-     "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": null,
-   "region": "South Africa",
-   "gender": "male",
-   "score": 29,
-   "confidence": 0.91,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 4.0,
-    "asymmetry": 0.0,
-    "selection": 22.0,
-    "n_sources": 3,
-    "detection_count": 9
-   },
-   "n_sources": 3,
-   "sources": [
-    {
-     "domain": "safa.net",
-     "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/",
-     "seen": "2026-09-25T21:45:40.789129"
-    },
-    {
-     "domain": "besoccer.com",
-     "url": "https://www.besoccer.com/player/duncan-musialela-3882265",
-     "seen": "2026-10-08T06:31:45.040268"
-    },
-    {
-     "domain": "bg.soccerway.com",
-     "url": "https://bg.soccerway.com/player/musialela-duncan/jRKjby1E/",
-     "seen": "2026-12-08T02:28:32.064714"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 1,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-25T21:45:40.789129",
-   "last_seen": "2026-12-08T02:28:32.064714",
-   "selezione": {
-    "quante": 4,
-    "frase": "Convocato 4 volte da South African Football Association, Sub-20.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-20"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-20",
-      "fonte": "South African Football Association",
-      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/"
-     },
-     {
-      "data": "",
-      "categoria": "sub-20",
-      "fonte": "South African Football Association",
-      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#article"
-     },
-     {
-      "data": "",
-      "categoria": "sub-20",
-      "fonte": "South African Football Association",
-      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#breadcrumb"
-     },
-     {
-      "data": "",
-      "categoria": "sub-20",
-      "fonte": "South African Football Association",
-      "url": "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#primaryimage"
-     }
-    ],
-    "fonte": "South African Football Association",
-    "frase_en": "Called up 4 times by South African Football Association, U20."
-   },
-   "anomalie": [
-    {
-     "codice": "asimmetria_copertura",
-     "titolo": "Scelto dalla federazione, assente dalla stampa",
-     "frase": "4 convocazioni di South African Football Association, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
-     "frase_en": "4 call-ups by South African Football Association, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
-     "forza": "indicativa",
-     "prove": [
-      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/",
-      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#article",
-      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#breadcrumb",
-      "https://www.safa.net/amajita/amajita-secure-u20-afcon-ticket-will-face-hosts-mozambique-in-the-2026-cosafa-cup-final/#primaryimage"
-     ],
-     "dati": {
-      "convocazioni": 4,
-      "tipi_fonte": [
-       "aggregator",
-       "federation"
-      ]
-     }
-    }
-   ],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Produzione documentata: 1 gol",
-     "3 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Età non confermata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società"
-    ],
-    "pros_en": [
-     "Documented output: 1 goals",
-     "3 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "Age not confirmed",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
      "Confirm the birth year with the club"
     ]
    }
@@ -76257,7 +76372,7 @@
     "asymmetry": 0.0,
     "selection": 4.0,
     "n_sources": 2,
-    "detection_count": 4
+    "detection_count": 5
    },
    "n_sources": 2,
    "sources": [
@@ -76283,7 +76398,7 @@
    "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-11-07T22:13:01.552863",
-   "last_seen": "2026-12-08T02:28:32.064714",
+   "last_seen": "2026-12-22T14:29:36.482204",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da Nigeria Football Federation, Sub-17.",
@@ -76309,7 +76424,8 @@
    "publishable": false,
    "assessment": {
     "pros": [
-     "2 domini distinti lo nominano"
+     "2 domini distinti lo nominano",
+     "Segnale persistente: 5 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -76323,7 +76439,8 @@
      "Recuperare statistiche di rendimento (referti gara)"
     ],
     "pros_en": [
-     "2 distinct domains mention him"
+     "2 distinct domains mention him",
+     "Persistent signal: 5 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -90907,116 +91024,6 @@
      "Verify the current club",
      "Confirm the birth year with the club",
      "Find a second independent source (aggregators, local press)"
-    ]
-   }
-  },
-  {
-   "id": 807,
-   "name": "Baba Camara",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Wiwsport",
-     "tipo": "national_press",
-     "citazione": "Baba Camara n’a rien pu faire face à cette frappe.",
-     "url": "https://wiwsport.com/2026/12/07/mondial-u17-heroiques-les-lionceaux-eliminent-le-mali-aux-tirs-au-but-6-5-apres-un-nul-spectaculaire-2-2/"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": null,
-   "region": "Senegal",
-   "gender": "male",
-   "score": 4,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 0.0,
-    "selection": 0.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "wiwsport.com",
-     "url": "https://wiwsport.com/2026/12/07/mondial-u17-heroiques-les-lionceaux-eliminent-le-mali-aux-tirs-au-but-6-5-apres-un-nul-spectaculaire-2-2/",
-     "seen": "2026-12-08T02:28:32.064714"
-    },
-    {
-     "domain": "transfermarkt.com",
-     "url": "https://www.transfermarkt.com/baba-camara/profil/spieler/1167021",
-     "seen": "2026-12-08T18:57:01.810806"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-12-08T02:28:32.064714",
-   "last_seen": "2026-12-08T18:57:01.810806",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats",
-     "Age not confirmed",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Confirm the birth year with the club",
-     "Get performance stats (match reports)"
     ]
    }
   },
