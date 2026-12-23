@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T07:13:46.134038+00:00",
+ "generated_at": "2026-12-23T14:56:42.948176+00:00",
  "version": "1.0.0",
- "build": "5ec7bfb",
- "total": 850,
+ "build": "013f8ea",
+ "total": 851,
  "publishable": 165,
- "tracking": 685,
- "shown": 850,
+ "tracking": 686,
+ "shown": 851,
  "tracking_capped": 0,
  "outcomes": {
   "checked": 11,
@@ -51563,7 +51563,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 10
+    "detection_count": 11
    },
    "n_sources": 4,
    "sources": [
@@ -51599,7 +51599,7 @@
    "review_flags": "eta_mancante,eta_assente,club_assente",
    "coverage_tier": "standard",
    "first_detected": "2026-09-07T05:05:59.266107",
-   "last_seen": "2026-12-11T15:36:42.823835",
+   "last_seen": "2026-12-23T14:13:03.949780",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -51607,7 +51607,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 10 rilevamenti"
+     "Segnale persistente: 11 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -51621,7 +51621,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 10 detections"
+     "Persistent signal: 11 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -83419,6 +83419,113 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "Name and club stated by ge.globo (Globo Esporte)"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 851,
+   "name": "Rafa Levis",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "GZH — Grupo RBS (Rio Grande do Sul)",
+     "tipo": "local_press",
+     "citazione": "Rafa Levis, meia do Grêmio que defenderá o Brasil na Copa do Mundo sub-20",
+     "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2022/08/gurias-na-selecao-quem-e-rafa-levis-meia-do-gremio-que-defendera-o-brasil-na-copa-do-mundo-sub-20-cl6lb0p5y0081017prkz5a2kc.html"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "GZH — Grupo RBS (Rio Grande do Sul)",
+     "tipo": "local_press",
+     "citazione": "Rafa Levis, meia do Grêmio que defenderá o Brasil na Copa do Mundo sub-20",
+     "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2022/08/gurias-na-selecao-quem-e-rafa-levis-meia-do-gremio-que-defendera-o-brasil-na-copa-do-mundo-sub-20-cl6lb0p5y0081017prkz5a2kc.html"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "midfielder",
+   "club": "Grêmio",
+   "league": null,
+   "region": "Brazil",
+   "gender": "male",
+   "score": 6,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "gauchazh.clicrbs.com.br",
+     "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2022/08/gurias-na-selecao-quem-e-rafa-levis-meia-do-gremio-que-defendera-o-brasil-na-copa-do-mundo-sub-20-cl6lb0p5y0081017prkz5a2kc.html",
+     "seen": "2026-12-23T14:13:03.949780"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-23T14:13:03.949780",
+   "last_seen": "2026-12-23T14:13:03.949780",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da GZH — Grupo RBS (Rio Grande do Sul)"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by GZH — Grupo RBS (Rio Grande do Sul)"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
