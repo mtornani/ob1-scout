@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-23T23:47:30.815633+00:00",
+ "generated_at": "2026-12-24T07:20:03.260312+00:00",
  "version": "1.0.0",
- "build": "7a26ad7",
- "total": 851,
+ "build": "b3d8e1d",
+ "total": 852,
  "publishable": 165,
- "tracking": 686,
- "shown": 851,
+ "tracking": 687,
+ "shown": 852,
  "tracking_capped": 0,
  "outcomes": {
-  "checked": 11,
-  "avg_lead_time_days": 54.4,
+  "checked": 12,
+  "avg_lead_time_days": 59.2,
   "casi": [
    {
     "player_id": 250,
@@ -28,6 +28,15 @@
     "url": "https://trivela.com.br/brasil/campeonato-brasileiro-sub-20-maiores-campeoes/",
     "dominio": "trivela.com.br",
     "quando": "2026-12-16T21:19:38.641718"
+   },
+   {
+    "player_id": 353,
+    "nome": "Abdelhamid Maali",
+    "club": "Ittihad de Tanger",
+    "giorni": 113,
+    "url": "https://sport.le360.ma/football/botola/exclusif-malgre-la-tragedie-abdelhamid-maalivoit-lavenir-avec-ambition_GCDEU3B4KRFI3MODW7RYKVSOIM",
+    "dominio": "sport.le360.ma",
+    "quando": "2026-12-24T06:35:50.852740"
    },
    {
     "player_id": 583,
@@ -14058,6 +14067,109 @@
    }
   },
   {
+   "id": 353,
+   "name": "Abdelhamid Maali",
+   "age": 20,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Le360 Sport",
+     "tipo": "national_press",
+     "citazione": "Abdelhamid Maali, jeune international U23 et milieu de terrain de l’Ittihad de Tanger",
+     "url": "https://sport.le360.ma/football/botola/exclusif-malgre-la-tragedie-abdelhamid-maalivoit-lavenir-avec-ambition_GCDEU3B4KRFI3MODW7RYKVSOIM/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Abdelhamid Maali, 20 anni, Ittihad Tanger",
+     "url": "https://www.transfermarkt.us/abdelhamid-maali/profil/spieler/1134280"
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Abdelhamid Maali, 20 anni, Ittihad Tanger",
+     "url": "https://www.transfermarkt.us/abdelhamid-maali/profil/spieler/1134280"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "midfielder",
+   "club": "Ittihad de Tanger",
+   "league": "Botola Pro Inwi",
+   "region": "Morocco",
+   "gender": "male",
+   "score": 9,
+   "confidence": 0.73,
+   "breakdown": {
+    "youth": 4.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 2,
+    "detection_count": 3
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "sport.le360.ma",
+     "url": "https://sport.le360.ma/football/botola/exclusif-malgre-la-tragedie-abdelhamid-maalivoit-lavenir-avec-ambition_GCDEU3B4KRFI3MODW7RYKVSOIM/",
+     "seen": "2026-09-01T11:56:15.018093"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/abdelhamid-maali/profil/spieler/1134280",
+     "seen": "2026-12-11T15:36:42.823835"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {},
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_dichiarato",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-09-01T11:56:15.018093",
+   "last_seen": "2026-12-24T06:35:50.852740",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": true,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Transfermarkt",
+     "2 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata"
+    ],
+    "next_steps": [
+     "Recuperare statistiche di rendimento (referti gara)",
+     "Richiedere video o programmare una visione diretta",
+     "Telefonata al club: conferma anagrafica e status contrattuale"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Transfermarkt",
+     "2 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats"
+    ],
+    "next_steps_en": [
+     "Get performance stats (match reports)",
+     "Request video or schedule a live viewing",
+     "Call the club: confirm identity and contract status"
+    ]
+   }
+  },
+  {
    "id": 383,
    "name": "Adam Abbas",
    "age": 19,
@@ -15673,109 +15785,6 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "Name and club stated by AS Chile",
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "No documented performance stats"
-    ],
-    "next_steps_en": [
-     "Get performance stats (match reports)",
-     "Request video or schedule a live viewing",
-     "Call the club: confirm identity and contract status"
-    ]
-   }
-  },
-  {
-   "id": 353,
-   "name": "Abdelhamid Maali",
-   "age": 20,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Le360 Sport",
-     "tipo": "national_press",
-     "citazione": "Abdelhamid Maali, jeune international U23 et milieu de terrain de l’Ittihad de Tanger",
-     "url": "https://sport.le360.ma/football/botola/exclusif-malgre-la-tragedie-abdelhamid-maalivoit-lavenir-avec-ambition_GCDEU3B4KRFI3MODW7RYKVSOIM/"
-    },
-    "club": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Abdelhamid Maali, 20 anni, Ittihad Tanger",
-     "url": "https://www.transfermarkt.us/abdelhamid-maali/profil/spieler/1134280"
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Abdelhamid Maali, 20 anni, Ittihad Tanger",
-     "url": "https://www.transfermarkt.us/abdelhamid-maali/profil/spieler/1134280"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "midfielder",
-   "club": "Ittihad de Tanger",
-   "league": "Botola Pro Inwi",
-   "region": "Morocco",
-   "gender": "male",
-   "score": 8,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 4.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 0.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "sport.le360.ma",
-     "url": "https://sport.le360.ma/football/botola/exclusif-malgre-la-tragedie-abdelhamid-maalivoit-lavenir-avec-ambition_GCDEU3B4KRFI3MODW7RYKVSOIM/",
-     "seen": "2026-09-01T11:56:15.018093"
-    },
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/abdelhamid-maali/profil/spieler/1134280",
-     "seen": "2026-12-11T15:36:42.823835"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {},
-   "identity_complete": true,
-   "review_flags": "eta_dichiarato,club_dichiarato",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-01T11:56:15.018093",
-   "last_seen": "2026-12-11T15:36:42.823835",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": true,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "Nome e club scritti da Transfermarkt",
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Nessuna statistica di rendimento documentata"
-    ],
-    "next_steps": [
-     "Recuperare statistiche di rendimento (referti gara)",
-     "Richiedere video o programmare una visione diretta",
-     "Telefonata al club: conferma anagrafica e status contrattuale"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced",
-     "Name and club stated by Transfermarkt",
      "2 distinct domains mention him"
     ],
     "cautions_en": [
@@ -20263,7 +20272,7 @@
     "asymmetry": 8.0,
     "selection": 24.0,
     "n_sources": 4,
-    "detection_count": 11
+    "detection_count": 12
    },
    "n_sources": 4,
    "sources": [
@@ -20299,7 +20308,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,club_e_una_descrizione_non_un_nome",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-10-30T13:23:23.989372",
-   "last_seen": "2026-12-13T04:48:49.311152",
+   "last_seen": "2026-12-24T06:35:50.852740",
    "selezione": {
     "quante": 7,
     "frase": "Convocato 7 volte da Philippine Football Federation, Sub-15.",
@@ -32279,6 +32288,108 @@
     ],
     "next_steps_en": [
      "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 852,
+   "name": "Breno Sales",
+   "age": 17,
+   "age_stato": "dedotto",
+   "age_nota": "nessuna fonte scrive l'età: ricavata dalla categoria del torneo (Sub-17)",
+   "claims": {
+    "nome": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "dedotto",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "zagueiro",
+   "club": "Vasco",
+   "league": null,
+   "region": "Brazil",
+   "gender": "male",
+   "score": 10,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 15.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "trivela.com.br",
+     "url": "https://trivela.com.br/inglaterra/arsenal-artilheiro-base-brasil-apos-ter-proposta-de-10-milhoes-euros-recusada-zagueiro/](https://trivela.com.br/inglaterra/arsenal-artilheiro-base-brasil-apos-ter-proposta-de-10-milhoes-euros-recusada-zagueiro/",
+     "seen": "2026-12-24T06:35:50.852740"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": true,
+   "review_flags": "fonte_singola,eta_dedotto,club_assente",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-24T06:35:50.852740",
+   "last_seen": "2026-12-24T06:35:50.852740",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Molto giovane (17 anni): ampio margine di sviluppo",
+     "Contesto minore: valore potenzialmente sottoprezzato"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "L'età (17) non è scritta da nessuna fonte: è dedotta dalla categoria del torneo (Sub-17)",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata"
+    ],
+    "next_steps": [
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Very young (17 yo): plenty of room to develop",
+     "Minor context: potentially underpriced"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The age (17) is not stated by any source: it is inferred from the tournament category (U-17)",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "No documented performance stats"
+    ],
+    "next_steps_en": [
      "Find a second independent source (aggregators, local press)",
      "Get performance stats (match reports)"
     ]
@@ -46500,7 +46611,7 @@
     "asymmetry": 0.0,
     "selection": 22.0,
     "n_sources": 2,
-    "detection_count": 8
+    "detection_count": 9
    },
    "n_sources": 2,
    "sources": [
@@ -46521,7 +46632,7 @@
    "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-10-30T13:23:23.989372",
-   "last_seen": "2026-12-13T04:48:49.311152",
+   "last_seen": "2026-12-24T06:35:50.852740",
    "selezione": {
     "quante": 4,
     "frase": "Convocato 4 volte da Nigeria Football Federation, Sub-17.",
