@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T07:20:03.260312+00:00",
+ "generated_at": "2026-12-24T19:47:30.822576+00:00",
  "version": "1.0.0",
- "build": "b3d8e1d",
+ "build": "cf57493",
  "total": 852,
  "publishable": 165,
  "tracking": 687,
@@ -24799,7 +24799,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 16
+    "detection_count": 17
    },
    "n_sources": 3,
    "sources": [
@@ -24830,7 +24830,7 @@
    "review_flags": "senza_fonte_primary,eta_assente,club_assente",
    "coverage_tier": "standard",
    "first_detected": "2026-03-03T12:58:52.925498",
-   "last_seen": "2026-12-13T22:05:55.296573",
+   "last_seen": "2026-12-24T19:07:38.708518",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -24838,7 +24838,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 16 rilevamenti"
+     "Segnale persistente: 17 rilevamenti"
     ],
     "cautions": [
      "2+ fonti ma nessuna di stampa primaria: non basta ancora per il gate standard",
@@ -24854,7 +24854,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 16 detections"
+     "Persistent signal: 17 detections"
     ],
     "cautions_en": [
      "2+ sources but none is a primary press outlet: not enough yet for the standard gate",
@@ -43857,6 +43857,157 @@
    }
   },
   {
+   "id": 819,
+   "name": "Diego Alverde",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+     "tipo": "federation",
+     "citazione": "Diego Alverde abrió el marcador al minuto 29",
+     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "BeSoccer",
+     "tipo": "aggregator",
+     "citazione": "Profile Diego Alverde today, América U17",
+     "url": "https://www.besoccer.com/player/diego-alverde-3761505"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "América U17",
+   "league": null,
+   "region": "Mexico",
+   "gender": "male",
+   "score": 23,
+   "confidence": 0.73,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 4.0,
+    "asymmetry": 8.0,
+    "selection": 14.0,
+    "n_sources": 2,
+    "detection_count": 3
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "miseleccion.mx",
+     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
+     "seen": "2026-12-13T04:48:49.311152"
+    },
+    {
+     "domain": "besoccer.com",
+     "url": "https://www.besoccer.com/player/diego-alverde-3761505",
+     "seen": "2026-12-24T19:07:38.708518"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "eta_mancante,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-13T04:48:49.311152",
+   "last_seen": "2026-12-24T19:07:38.708518",
+   "selezione": {
+    "quante": 2,
+    "frase": "Convocato 2 volte da Mi Selección (Federación Mexicana de Fútbol), Sub-16.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-16"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-16",
+      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+      "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     },
+     {
+      "data": "",
+      "categoria": "sub-16",
+      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+      "url": "https://miseleccion.mx/noticia/6739-Sub-16-|-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     }
+    ],
+    "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
+    "frase_en": "Called up 2 times by Mi Selección (Federación Mexicana de Fútbol), U16."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "2 convocazioni di Mi Selección (Federación Mexicana de Fútbol), e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "2 call-ups by Mi Selección (Federación Mexicana de Fútbol), and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
+      "https://miseleccion.mx/noticia/6739-Sub-16-|-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
+     ],
+     "dati": {
+      "convocazioni": 2,
+      "tipi_fonte": [
+       "aggregator",
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 1 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da BeSoccer",
+     "2 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società"
+    ],
+    "pros_en": [
+     "Documented output: 1 goals",
+     "Minor context: potentially underpriced",
+     "Name and club stated by BeSoccer",
+     "2 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club"
+    ]
+   }
+  },
+  {
    "id": 836,
    "name": "Ushin Valencia",
    "age": null,
@@ -52860,6 +53011,133 @@
    }
   },
   {
+   "id": 398,
+   "name": "Issah Seidu",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Ghana Football Association",
+     "tipo": "federation",
+     "citazione": "Issah Seidu, who proved to be a constant threat",
+     "url": "https://www.ghanafa.org/ashanti-region-crowned-2026-mtn-elite-u-19-champions-after-epic-seven-goal-final"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": "MTN Elite U-19 Championship",
+   "region": "Ghana",
+   "gender": "male",
+   "score": 13,
+   "confidence": 0.73,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 2,
+    "detection_count": 3
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "ghanafa.org",
+     "url": "https://www.ghanafa.org/ashanti-region-crowned-2026-mtn-elite-u-19-champions-after-epic-seven-goal-final",
+     "seen": "2026-09-04T16:32:47.368821"
+    },
+    {
+     "domain": "besoccer.com",
+     "url": "https://www.besoccer.com/player/issah-seidu-3915187",
+     "seen": "2026-12-13T22:05:55.296573"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-09-04T16:32:47.368821",
+   "last_seen": "2026-12-24T19:07:38.708518",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da Ghana Football Association, Sub-19.",
+    "dal": "",
+    "al": "",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "sub-19",
+      "fonte": "Ghana Football Association",
+      "url": "https://www.ghanafa.org/ashanti-region-crowned-2026-mtn-elite-u-19-champions-after-epic-seven-goal-final"
+     }
+    ],
+    "fonte": "Ghana Football Association",
+    "frase_en": "Called up 1 times by Ghana Football Association, U19."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "2 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata",
+     "Club non identificato"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "2 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "The club appears in no source: re-verify before relying on it",
+     "No documented performance stats",
+     "Age not confirmed",
+     "Club not identified"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
    "id": 404,
    "name": "Jessica Ellis",
    "age": null,
@@ -58797,133 +59075,6 @@
    }
   },
   {
-   "id": 398,
-   "name": "Issah Seidu",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Ghana Football Association",
-     "tipo": "federation",
-     "citazione": "Issah Seidu, who proved to be a constant threat",
-     "url": "https://www.ghanafa.org/ashanti-region-crowned-2026-mtn-elite-u-19-champions-after-epic-seven-goal-final"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": "MTN Elite U-19 Championship",
-   "region": "Ghana",
-   "gender": "male",
-   "score": 11,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 4.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "ghanafa.org",
-     "url": "https://www.ghanafa.org/ashanti-region-crowned-2026-mtn-elite-u-19-champions-after-epic-seven-goal-final",
-     "seen": "2026-09-04T16:32:47.368821"
-    },
-    {
-     "domain": "besoccer.com",
-     "url": "https://www.besoccer.com/player/issah-seidu-3915187",
-     "seen": "2026-12-13T22:05:55.296573"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {},
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-04T16:32:47.368821",
-   "last_seen": "2026-12-13T22:05:55.296573",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Ghana Football Association, Sub-19.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-19"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-19",
-      "fonte": "Ghana Football Association",
-      "url": "https://www.ghanafa.org/ashanti-region-crowned-2026-mtn-elite-u-19-champions-after-epic-seven-goal-final"
-     }
-    ],
-    "fonte": "Ghana Football Association",
-    "frase_en": "Called up 1 times by Ghana Football Association, U19."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced",
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats",
-     "Age not confirmed",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Confirm the birth year with the club",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
    "id": 402,
    "name": "Brenda Cardona",
    "age": null,
@@ -59945,157 +60096,6 @@
     "next_steps_en": [
      "Verify the current club",
      "Confirm the birth year with the club"
-    ]
-   }
-  },
-  {
-   "id": 819,
-   "name": "Diego Alverde",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-     "tipo": "federation",
-     "citazione": "Diego Alverde abrió el marcador al minuto 29",
-     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": null,
-   "region": "Mexico",
-   "gender": "male",
-   "score": 11,
-   "confidence": 0.45,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 4.0,
-    "asymmetry": 0.0,
-    "selection": 14.0,
-    "n_sources": 1,
-    "detection_count": 2
-   },
-   "n_sources": 1,
-   "sources": [
-    {
-     "domain": "miseleccion.mx",
-     "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
-     "seen": "2026-12-13T04:48:49.311152"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {
-    "goals": 1,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
-   "coverage_tier": "standard",
-   "first_detected": "2026-12-13T04:48:49.311152",
-   "last_seen": "2026-12-15T14:18:36.584057",
-   "selezione": {
-    "quante": 2,
-    "frase": "Convocato 2 volte da Mi Selección (Federación Mexicana de Fútbol), Sub-16.",
-    "dal": "",
-    "al": "",
-    "categorie": [
-     "sub-16"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "sub-16",
-      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-      "url": "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
-     },
-     {
-      "data": "",
-      "categoria": "sub-16",
-      "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-      "url": "https://miseleccion.mx/noticia/6739-Sub-16-|-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
-     }
-    ],
-    "fonte": "Mi Selección (Federación Mexicana de Fútbol)",
-    "frase_en": "Called up 2 times by Mi Selección (Federación Mexicana de Fútbol), U16."
-   },
-   "anomalie": [
-    {
-     "codice": "asimmetria_copertura",
-     "titolo": "Scelto dalla federazione, assente dalla stampa",
-     "frase": "2 convocazioni di Mi Selección (Federación Mexicana de Fútbol), e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
-     "frase_en": "2 call-ups by Mi Selección (Federación Mexicana de Fútbol), and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
-     "forza": "indicativa",
-     "prove": [
-      "https://miseleccion.mx/noticia/6739-Sub-16-%7C-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto",
-      "https://miseleccion.mx/noticia/6739-Sub-16-|-M%C3%A9xico-conquista-el-Torneo-4-Naciones-con-paso-perfecto"
-     ],
-     "dati": {
-      "convocazioni": 2,
-      "tipi_fonte": [
-       "federation"
-      ]
-     }
-    }
-   ],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Produzione documentata: 1 gol"
-    ],
-    "cautions": [
-     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Una sola fonte: non ancora corroborato",
-     "Età non confermata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società",
-     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
-    ],
-    "pros_en": [
-     "Documented output: 1 goals"
-    ],
-    "cautions_en": [
-     "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "The club appears in no source: re-verify before relying on it",
-     "Single source: not yet corroborated",
-     "Age not confirmed",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Confirm the birth year with the club",
-     "Find a second independent source (aggregators, local press)"
     ]
    }
   },
