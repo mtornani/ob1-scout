@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T19:47:30.822576+00:00",
+ "generated_at": "2026-12-25T07:31:00.466755+00:00",
  "version": "1.0.0",
- "build": "cf57493",
- "total": 852,
+ "build": "ed91afa",
+ "total": 853,
  "publishable": 165,
- "tracking": 687,
- "shown": 852,
+ "tracking": 688,
+ "shown": 853,
  "tracking_capped": 0,
  "outcomes": {
   "checked": 12,
@@ -75960,7 +75960,7 @@
     "asymmetry": 0.0,
     "selection": 4.0,
     "n_sources": 2,
-    "detection_count": 6
+    "detection_count": 7
    },
    "n_sources": 2,
    "sources": [
@@ -75986,7 +75986,7 @@
    "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-10-09T22:50:41.270287",
-   "last_seen": "2026-12-14T14:44:44.709625",
+   "last_seen": "2026-12-25T06:48:17.718261",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da Nigeria Football Federation, maggiore.",
@@ -76013,7 +76013,7 @@
    "assessment": {
     "pros": [
      "2 domini distinti lo nominano",
-     "Segnale persistente: 6 rilevamenti"
+     "Segnale persistente: 7 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -76028,7 +76028,7 @@
     ],
     "pros_en": [
      "2 distinct domains mention him",
-     "Persistent signal: 6 detections"
+     "Persistent signal: 7 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -97103,6 +97103,104 @@
    }
   },
   {
+   "id": 853,
+   "name": "Idrissa Gana Gueye",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Diambars FC",
+     "tipo": "academy",
+     "citazione": "RÉUSSITES\nIdrissa Gana Gueye",
+     "url": "https://www.diambars.org/WeAreChampion.html"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "Senegal",
+   "gender": "unknown",
+   "score": 3,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 0.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "diambars.org",
+     "url": "https://www.diambars.org/WeAreChampion.html",
+     "seen": "2026-12-25T06:48:17.718261"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-12-25T06:48:17.718261",
+   "last_seen": "2026-12-25T06:48:17.718261",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
    "id": 162,
    "name": "Dominik Kotarski",
    "age": null,
@@ -98083,7 +98181,7 @@
     "asymmetry": -20.0,
     "selection": 4.0,
     "n_sources": 3,
-    "detection_count": 6
+    "detection_count": 7
    },
    "n_sources": 3,
    "sources": [
@@ -98109,7 +98207,7 @@
    "review_flags": "eta_mancante,eta_assente,club_assente,gia_coperto_da_tutti",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-10-09T22:50:41.270287",
-   "last_seen": "2026-12-14T14:44:44.709625",
+   "last_seen": "2026-12-25T06:48:17.718261",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da Nigeria Football Federation.",
@@ -98134,7 +98232,7 @@
    "assessment": {
     "pros": [
      "3 domini distinti lo nominano",
-     "Segnale persistente: 6 rilevamenti"
+     "Segnale persistente: 7 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -98148,7 +98246,7 @@
     ],
     "pros_en": [
      "3 distinct domains mention him",
-     "Persistent signal: 6 detections"
+     "Persistent signal: 7 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
