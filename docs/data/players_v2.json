@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T07:21:49.295752+00:00",
+ "generated_at": "2026-12-26T14:13:31.100469+00:00",
  "version": "1.0.0",
- "build": "b93df01",
- "total": 853,
+ "build": "0905137",
+ "total": 859,
  "publishable": 165,
- "tracking": 688,
- "shown": 853,
+ "tracking": 694,
+ "shown": 859,
  "tracking_capped": 0,
  "outcomes": {
   "checked": 12,
@@ -21748,6 +21748,110 @@
    }
   },
   {
+   "id": 562,
+   "name": "Nguyễn Ngọc Anh Hào",
+   "age": 16,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "PVF Football Academy",
+     "tipo": "academy",
+     "citazione": "cùng 9 cầu thủ: Lý Xuân Hòa, Nguyễn Việt Dũng, Nguyễn Ngọc Anh Hào, Bùi Trung Hiếu, Nguyễn Huỳnh Đăng Khoa, Nguyễn Văn Dương, Lê Sỹ Bách, Nguyễn Trọng Phong và Trương Nguyễn Duy Khang.",
+     "url": "https://pvf.com.vn/12-thanh-vien-pvf-hoi-quan-cung-u17-viet-nam-huong-toi-u17-world-cup-2026/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Nguyễn Ngọc Anh Hào, 16 anni, PVF Football Academy",
+     "url": "https://www.transfermarkt.us/anh-hao-nguyen-ngoc/profil/spieler/1415353"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Right-Back",
+   "club": "PVF",
+   "league": "U16 quốc gia 2026",
+   "region": "Vietnam",
+   "gender": "male",
+   "score": 30,
+   "confidence": 1.0,
+   "breakdown": {
+    "youth": 18.0,
+    "production": 4.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 3,
+    "detection_count": 18
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "pvf.com.vn",
+     "url": "https://pvf.com.vn/12-thanh-vien-pvf-hoi-quan-cung-u17-viet-nam-huong-toi-u17-world-cup-2026/",
+     "seen": "2026-09-23T11:59:53.215187"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/anh-hao-nguyen-ngoc/profil/spieler/1415353",
+     "seen": "2026-09-23T11:59:53.215187"
+    },
+    {
+     "domain": "besoccer.com",
+     "url": "https://www.besoccer.com/player/anh-hao-nguyen-ngoc-3695733",
+     "seen": "2026-09-28T05:44:27.066725"
+    }
+   ],
+   "n_sources_registro": 3,
+   "stats": {
+    "goals": 1
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-09-23T11:59:53.215187",
+   "last_seen": "2026-12-26T13:39:03.991647",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Molto giovane (16 anni): ampio margine di sviluppo",
+     "Produzione documentata: 1 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "3 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo"
+    ],
+    "next_steps": [],
+    "pros_en": [
+     "Very young (16 yo): plenty of room to develop",
+     "Documented output: 1 goals",
+     "Minor context: potentially underpriced",
+     "3 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "The club appears in no source: re-verify before relying on it"
+    ],
+    "next_steps_en": []
+   }
+  },
+  {
    "id": 111,
    "name": "Óscar Yesid Gómez Hinestroza",
    "age": null,
@@ -22315,6 +22419,113 @@
    }
   },
   {
+   "id": 568,
+   "name": "Trương Nguyễn Duy Khang",
+   "age": 17,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "PVF Football Academy",
+     "tipo": "academy",
+     "citazione": "cùng 9 cầu thủ: Lý Xuân Hòa, Nguyễn Việt Dũng, Nguyễn Ngọc Anh Hào, Bùi Trung Hiếu, Nguyễn Huỳnh Đăng Khoa, Nguyễn Văn Dương, Lê Sỹ Bách, Nguyễn Trọng Phong và Trương Nguyễn Duy Khang.",
+     "url": "https://pvf.com.vn/12-thanh-vien-pvf-hoi-quan-cung-u17-viet-nam-huong-toi-u17-world-cup-2026/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Trương Nguyễn Duy Khang, 17 anni, PVF Football Academy",
+     "url": "https://www.transfermarkt.com/duy-khang-truong-nguyen/profil/spieler/1415712"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Central Midfield",
+   "club": "PVF",
+   "league": "U16 quốc gia 2026",
+   "region": "Vietnam",
+   "gender": "male",
+   "score": 27,
+   "confidence": 1.0,
+   "breakdown": {
+    "youth": 15.0,
+    "production": 4.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 3,
+    "detection_count": 16
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "pvf.com.vn",
+     "url": "https://pvf.com.vn/12-thanh-vien-pvf-hoi-quan-cung-u17-viet-nam-huong-toi-u17-world-cup-2026/",
+     "seen": "2026-09-23T11:59:53.215187"
+    },
+    {
+     "domain": "transfermarkt.com",
+     "url": "https://www.transfermarkt.com/duy-khang-truong-nguyen/profil/spieler/1415712",
+     "seen": "2026-09-23T17:23:12.775965"
+    },
+    {
+     "domain": "besoccer.com",
+     "url": "https://www.besoccer.com/player/achievements/duy-khang-truong-nguyen-3695736",
+     "seen": "2026-09-28T05:44:27.066725"
+    }
+   ],
+   "n_sources_registro": 3,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-09-23T11:59:53.215187",
+   "last_seen": "2026-12-26T13:39:03.991647",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Molto giovane (17 anni): ampio margine di sviluppo",
+     "Produzione documentata: 1 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "3 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo"
+    ],
+    "next_steps": [],
+    "pros_en": [
+     "Very young (17 yo): plenty of room to develop",
+     "Documented output: 1 goals",
+     "Minor context: potentially underpriced",
+     "3 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "The club appears in no source: re-verify before relying on it"
+    ],
+    "next_steps_en": []
+   }
+  },
+  {
    "id": 63,
    "name": "Tiago Camargo",
    "age": 16,
@@ -22596,9 +22807,9 @@
    }
   },
   {
-   "id": 562,
-   "name": "Nguyễn Ngọc Anh Hào",
-   "age": 16,
+   "id": 518,
+   "name": "Nguyễn Trần Trọng Hiệp",
+   "age": 17,
    "age_stato": "dichiarato",
    "age_nota": "",
    "claims": {
@@ -22606,8 +22817,8 @@
      "stato": "dichiarato",
      "fonte": "PVF Football Academy",
      "tipo": "academy",
-     "citazione": "cùng 9 cầu thủ: Lý Xuân Hòa, Nguyễn Việt Dũng, Nguyễn Ngọc Anh Hào, Bùi Trung Hiếu, Nguyễn Huỳnh Đăng Khoa, Nguyễn Văn Dương, Lê Sỹ Bách, Nguyễn Trọng Phong và Trương Nguyễn Duy Khang.",
-     "url": "https://pvf.com.vn/12-thanh-vien-pvf-hoi-quan-cung-u17-viet-nam-huong-toi-u17-world-cup-2026/"
+     "citazione": "Lê Hoàng Gia Bảo, Nguyễn Phúc Gia Huy, Vương Đình Minh Quang, Phạm Tuấn Kiệt, Đặng Cao Duy, Nguyễn Trần Trọng Hiệp, Hoàng Trung Anh và Nguyễn Xuân Thành",
+     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond"
     },
     "club": {
      "stato": "assente",
@@ -22620,8 +22831,8 @@
      "stato": "dichiarato",
      "fonte": "Transfermarkt",
      "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Nguyễn Ngọc Anh Hào, 16 anni, PVF Football Academy",
-     "url": "https://www.transfermarkt.us/anh-hao-nguyen-ngoc/profil/spieler/1415353"
+     "citazione": "Scheda Transfermarkt: Trong Phong Nguyen, 17 anni, PVF Football Academy",
+     "url": "https://www.transfermarkt.com/trong-phong-nguyen/profil/spieler/1415710"
     },
     "stats": {
      "stato": "assente",
@@ -22631,76 +22842,72 @@
      "url": ""
     }
    },
-   "position": "Right-Back",
+   "position": "Midfield",
    "club": "PVF",
-   "league": null,
+   "league": "U16 quốc gia 2026",
    "region": "Vietnam",
    "gender": "male",
-   "score": 26,
-   "confidence": 1.0,
+   "score": 25,
+   "confidence": 0.91,
    "breakdown": {
-    "youth": 18.0,
-    "production": 0.0,
+    "youth": 15.0,
+    "production": 4.0,
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 14
+    "detection_count": 9
    },
    "n_sources": 3,
    "sources": [
     {
      "domain": "pvf.com.vn",
-     "url": "https://pvf.com.vn/12-thanh-vien-pvf-hoi-quan-cung-u17-viet-nam-huong-toi-u17-world-cup-2026/",
-     "seen": "2026-09-23T11:59:53.215187"
+     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond",
+     "seen": "2026-09-17T17:12:41.594570"
     },
     {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/anh-hao-nguyen-ngoc/profil/spieler/1415353",
-     "seen": "2026-09-23T11:59:53.215187"
+     "domain": "transfermarkt.com",
+     "url": "https://www.transfermarkt.com/trong-phong-nguyen/profil/spieler/1415710",
+     "seen": "2026-09-23T17:23:12.775965"
     },
     {
      "domain": "besoccer.com",
-     "url": "https://www.besoccer.com/player/anh-hao-nguyen-ngoc-3695733",
-     "seen": "2026-09-28T05:44:27.066725"
+     "url": "https://www.besoccer.com/player/anh-hiep-nguyen-698838",
+     "seen": "2026-10-08T18:58:07.616964"
     }
    ],
    "n_sources_registro": 3,
-   "stats": {},
+   "stats": {
+    "goals": 1
+   },
    "identity_complete": true,
    "review_flags": "eta_dichiarato,club_assente",
    "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-23T11:59:53.215187",
-   "last_seen": "2026-12-05T08:16:01.977297",
+   "first_detected": "2026-09-17T17:12:41.594570",
+   "last_seen": "2026-12-26T13:39:03.991647",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
    "assessment": {
     "pros": [
-     "Molto giovane (16 anni): ampio margine di sviluppo",
+     "Molto giovane (17 anni): ampio margine di sviluppo",
+     "Produzione documentata: 1 gol",
      "Contesto minore: valore potenzialmente sottoprezzato",
-     "3 domini distinti lo nominano",
-     "Segnale persistente: 14 rilevamenti"
+     "3 domini distinti lo nominano"
     ],
     "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata"
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo"
     ],
-    "next_steps": [
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
+    "next_steps": [],
     "pros_en": [
-     "Very young (16 yo): plenty of room to develop",
+     "Very young (17 yo): plenty of room to develop",
+     "Documented output: 1 goals",
      "Minor context: potentially underpriced",
-     "3 distinct domains mention him",
-     "Persistent signal: 14 detections"
+     "3 distinct domains mention him"
     ],
     "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats"
+     "The club appears in no source: re-verify before relying on it"
     ],
-    "next_steps_en": [
-     "Get performance stats (match reports)"
-    ]
+    "next_steps_en": []
    }
   },
   {
@@ -23548,119 +23755,6 @@
    }
   },
   {
-   "id": 568,
-   "name": "Trương Nguyễn Duy Khang",
-   "age": 17,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "PVF Football Academy",
-     "tipo": "academy",
-     "citazione": "cùng 9 cầu thủ: Lý Xuân Hòa, Nguyễn Việt Dũng, Nguyễn Ngọc Anh Hào, Bùi Trung Hiếu, Nguyễn Huỳnh Đăng Khoa, Nguyễn Văn Dương, Lê Sỹ Bách, Nguyễn Trọng Phong và Trương Nguyễn Duy Khang.",
-     "url": "https://pvf.com.vn/12-thanh-vien-pvf-hoi-quan-cung-u17-viet-nam-huong-toi-u17-world-cup-2026/"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Trương Nguyễn Duy Khang, 17 anni, PVF Football Academy",
-     "url": "https://www.transfermarkt.com/duy-khang-truong-nguyen/profil/spieler/1415712"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Central Midfield",
-   "club": "PVF",
-   "league": null,
-   "region": "Vietnam",
-   "gender": "male",
-   "score": 23,
-   "confidence": 1.0,
-   "breakdown": {
-    "youth": 15.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 0.0,
-    "n_sources": 3,
-    "detection_count": 12
-   },
-   "n_sources": 3,
-   "sources": [
-    {
-     "domain": "pvf.com.vn",
-     "url": "https://pvf.com.vn/12-thanh-vien-pvf-hoi-quan-cung-u17-viet-nam-huong-toi-u17-world-cup-2026/",
-     "seen": "2026-09-23T11:59:53.215187"
-    },
-    {
-     "domain": "transfermarkt.com",
-     "url": "https://www.transfermarkt.com/duy-khang-truong-nguyen/profil/spieler/1415712",
-     "seen": "2026-09-23T17:23:12.775965"
-    },
-    {
-     "domain": "besoccer.com",
-     "url": "https://www.besoccer.com/player/achievements/duy-khang-truong-nguyen-3695736",
-     "seen": "2026-09-28T05:44:27.066725"
-    }
-   ],
-   "n_sources_registro": 3,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": true,
-   "review_flags": "eta_dichiarato,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-23T11:59:53.215187",
-   "last_seen": "2026-12-05T08:16:01.977297",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Molto giovane (17 anni): ampio margine di sviluppo",
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "3 domini distinti lo nominano",
-     "Segnale persistente: 12 rilevamenti"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata"
-    ],
-    "next_steps": [
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Very young (17 yo): plenty of room to develop",
-     "Minor context: potentially underpriced",
-     "3 distinct domains mention him",
-     "Persistent signal: 12 detections"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats"
-    ],
-    "next_steps_en": [
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
    "id": 529,
    "name": "Elizabeth Adesuyi",
    "age": null,
@@ -23784,114 +23878,6 @@
     ],
     "next_steps_en": [
      "Confirm the birth year with the club",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 518,
-   "name": "Nguyễn Trần Trọng Hiệp",
-   "age": 17,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "PVF Football Academy",
-     "tipo": "academy",
-     "citazione": "Lê Hoàng Gia Bảo, Nguyễn Phúc Gia Huy, Vương Đình Minh Quang, Phạm Tuấn Kiệt, Đặng Cao Duy, Nguyễn Trần Trọng Hiệp, Hoàng Trung Anh và Nguyễn Xuân Thành",
-     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Trong Phong Nguyen, 17 anni, PVF Football Academy",
-     "url": "https://www.transfermarkt.com/trong-phong-nguyen/profil/spieler/1415710"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Midfield",
-   "club": "PVF",
-   "league": null,
-   "region": "Vietnam",
-   "gender": "male",
-   "score": 21,
-   "confidence": 0.91,
-   "breakdown": {
-    "youth": 15.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 0.0,
-    "n_sources": 3,
-    "detection_count": 5
-   },
-   "n_sources": 3,
-   "sources": [
-    {
-     "domain": "pvf.com.vn",
-     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond",
-     "seen": "2026-09-17T17:12:41.594570"
-    },
-    {
-     "domain": "transfermarkt.com",
-     "url": "https://www.transfermarkt.com/trong-phong-nguyen/profil/spieler/1415710",
-     "seen": "2026-09-23T17:23:12.775965"
-    },
-    {
-     "domain": "besoccer.com",
-     "url": "https://www.besoccer.com/player/anh-hiep-nguyen-698838",
-     "seen": "2026-10-08T18:58:07.616964"
-    }
-   ],
-   "n_sources_registro": 3,
-   "stats": {},
-   "identity_complete": true,
-   "review_flags": "eta_dichiarato,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-17T17:12:41.594570",
-   "last_seen": "2026-10-08T18:58:07.616964",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Molto giovane (17 anni): ampio margine di sviluppo",
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "3 domini distinti lo nominano",
-     "Segnale persistente: 5 rilevamenti"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata"
-    ],
-    "next_steps": [
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Very young (17 yo): plenty of room to develop",
-     "Minor context: potentially underpriced",
-     "3 distinct domains mention him",
-     "Persistent signal: 5 detections"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats"
-    ],
-    "next_steps_en": [
      "Get performance stats (match reports)"
     ]
    }
@@ -30165,6 +30151,110 @@
    }
   },
   {
+   "id": 519,
+   "name": "Hoàng Trung Anh",
+   "age": 22,
+   "age_stato": "dichiarato",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "PVF Football Academy",
+     "tipo": "academy",
+     "citazione": "Lê Hoàng Gia Bảo, Nguyễn Phúc Gia Huy, Vương Đình Minh Quang, Phạm Tuấn Kiệt, Đặng Cao Duy, Nguyễn Trần Trọng Hiệp, Hoàng Trung Anh và Nguyễn Xuân Thành",
+     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "dichiarato",
+     "fonte": "Transfermarkt",
+     "tipo": "aggregator",
+     "citazione": "Scheda Transfermarkt: Hoàng Trung Anh, 22 anni, Hung Yen FC",
+     "url": "https://www.transfermarkt.us/trung-anh-hoang/profil/spieler/1314238"
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "Left-Back",
+   "club": "PVF",
+   "league": "U16 quốc gia 2026",
+   "region": "Vietnam",
+   "gender": "male",
+   "score": 13,
+   "confidence": 1.0,
+   "breakdown": {
+    "youth": 1.0,
+    "production": 4.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 3,
+    "detection_count": 12
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "pvf.com.vn",
+     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond",
+     "seen": "2026-09-17T17:12:41.594570"
+    },
+    {
+     "domain": "transfermarkt.us",
+     "url": "https://www.transfermarkt.us/trung-anh-hoang/profil/spieler/1314238",
+     "seen": "2026-09-21T22:08:09.181084"
+    },
+    {
+     "domain": "besoccer.com",
+     "url": "https://www.besoccer.com/player/hoang-trung-anh-3884113",
+     "seen": "2026-10-15T11:57:16.114130"
+    }
+   ],
+   "n_sources_registro": 3,
+   "stats": {
+    "goals": 1
+   },
+   "identity_complete": true,
+   "review_flags": "eta_dichiarato,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-09-17T17:12:41.594570",
+   "last_seen": "2026-12-26T13:39:03.991647",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 1 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "3 domini distinti lo nominano",
+     "Segnale persistente: 12 rilevamenti"
+    ],
+    "cautions": [
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo"
+    ],
+    "next_steps": [],
+    "pros_en": [
+     "Documented output: 1 goals",
+     "Minor context: potentially underpriced",
+     "3 distinct domains mention him",
+     "Persistent signal: 12 detections"
+    ],
+    "cautions_en": [
+     "The club appears in no source: re-verify before relying on it"
+    ],
+    "next_steps_en": []
+   }
+  },
+  {
    "id": 561,
    "name": "Nguyễn Việt Dũng",
    "age": 17,
@@ -33060,112 +33150,6 @@
      "Persistent signal: 11 detections"
     ],
     "cautions_en": [
-     "No documented performance stats"
-    ],
-    "next_steps_en": [
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 519,
-   "name": "Hoàng Trung Anh",
-   "age": 22,
-   "age_stato": "dichiarato",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "PVF Football Academy",
-     "tipo": "academy",
-     "citazione": "Lê Hoàng Gia Bảo, Nguyễn Phúc Gia Huy, Vương Đình Minh Quang, Phạm Tuấn Kiệt, Đặng Cao Duy, Nguyễn Trần Trọng Hiệp, Hoàng Trung Anh và Nguyễn Xuân Thành",
-     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "dichiarato",
-     "fonte": "Transfermarkt",
-     "tipo": "aggregator",
-     "citazione": "Scheda Transfermarkt: Hoàng Trung Anh, 22 anni, Hung Yen FC",
-     "url": "https://www.transfermarkt.us/trung-anh-hoang/profil/spieler/1314238"
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "Left-Back",
-   "club": "PVF",
-   "league": null,
-   "region": "Vietnam",
-   "gender": "male",
-   "score": 9,
-   "confidence": 1.0,
-   "breakdown": {
-    "youth": 1.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 0.0,
-    "n_sources": 3,
-    "detection_count": 10
-   },
-   "n_sources": 3,
-   "sources": [
-    {
-     "domain": "pvf.com.vn",
-     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond",
-     "seen": "2026-09-17T17:12:41.594570"
-    },
-    {
-     "domain": "transfermarkt.us",
-     "url": "https://www.transfermarkt.us/trung-anh-hoang/profil/spieler/1314238",
-     "seen": "2026-09-21T22:08:09.181084"
-    },
-    {
-     "domain": "besoccer.com",
-     "url": "https://www.besoccer.com/player/hoang-trung-anh-3884113",
-     "seen": "2026-10-15T11:57:16.114130"
-    }
-   ],
-   "n_sources_registro": 3,
-   "stats": {},
-   "identity_complete": true,
-   "review_flags": "eta_dichiarato,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-17T17:12:41.594570",
-   "last_seen": "2026-12-09T11:52:52.599938",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "3 domini distinti lo nominano",
-     "Segnale persistente: 10 rilevamenti"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata"
-    ],
-    "next_steps": [
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced",
-     "3 distinct domains mention him",
-     "Persistent signal: 10 detections"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
      "No documented performance stats"
     ],
     "next_steps_en": [
@@ -48752,6 +48736,129 @@
    }
   },
   {
+   "id": 515,
+   "name": "Vương Đình Minh Quang",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "PVF Football Academy",
+     "tipo": "academy",
+     "citazione": "Lê Hoàng Gia Bảo, Nguyễn Phúc Gia Huy, Vương Đình Minh Quang, Phạm Tuấn Kiệt, Đặng Cao Duy, Nguyễn Trần Trọng Hiệp, Hoàng Trung Anh và Nguyễn Xuân Thành",
+     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "goalkeeper",
+   "club": "PVF",
+   "league": "U16 quốc gia 2026",
+   "region": "Vietnam",
+   "gender": "male",
+   "score": 16,
+   "confidence": 0.73,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 4.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 2,
+    "detection_count": 8
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "pvf.com.vn",
+     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond",
+     "seen": "2026-09-17T17:12:41.594570"
+    },
+    {
+     "domain": "en.vff.org.vn",
+     "url": "http://en.vff.org.vn/vietnam-futsal-team-begin-preparations-for-aimag-2026-with-several-new-faces/",
+     "seen": "2026-10-21T12:13:31.645781"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 1
+   },
+   "identity_complete": false,
+   "review_flags": "eta_mancante,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-09-17T17:12:41.594570",
+   "last_seen": "2026-12-26T13:39:03.991647",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da Vietnam Football Federation.",
+    "dal": "",
+    "al": "",
+    "categorie": [],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "",
+      "categoria": "",
+      "fonte": "Vietnam Football Federation",
+      "url": "http://en.vff.org.vn/vietnam-futsal-team-begin-preparations-for-aimag-2026-with-several-new-faces/"
+     }
+    ],
+    "fonte": "Vietnam Football Federation",
+    "frase_en": "Called up 1 times by Vietnam Football Federation."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 1 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "2 domini distinti lo nominano",
+     "Segnale persistente: 8 rilevamenti"
+    ],
+    "cautions": [
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società"
+    ],
+    "pros_en": [
+     "Documented output: 1 goals",
+     "Minor context: potentially underpriced",
+     "2 distinct domains mention him",
+     "Persistent signal: 8 detections"
+    ],
+    "cautions_en": [
+     "The club appears in no source: re-verify before relying on it",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club"
+    ]
+   }
+  },
+  {
    "id": 617,
    "name": "Thandamoni Baskey",
    "age": null,
@@ -50488,7 +50595,7 @@
     "asymmetry": 0.0,
     "selection": 4.0,
     "n_sources": 4,
-    "detection_count": 10
+    "detection_count": 11
    },
    "n_sources": 4,
    "sources": [
@@ -50524,7 +50631,7 @@
    "review_flags": "club_mancante,eta_assente,club_assente",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-09-07T21:43:15.578513",
-   "last_seen": "2026-11-25T08:59:56.402530",
+   "last_seen": "2026-12-26T13:39:03.991647",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-20 (settembre 2026).",
@@ -50551,7 +50658,7 @@
    "assessment": {
     "pros": [
      "4 domini distinti lo nominano",
-     "Segnale persistente: 10 rilevamenti"
+     "Segnale persistente: 11 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -50566,7 +50673,7 @@
     ],
     "pros_en": [
      "4 distinct domains mention him",
-     "Persistent signal: 10 detections"
+     "Persistent signal: 11 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -54109,127 +54216,6 @@
     "next_steps_en": [
      "Confirm the birth year with the club",
      "Find a second independent source (aggregators, local press)",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 515,
-   "name": "Vương Đình Minh Quang",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "PVF Football Academy",
-     "tipo": "academy",
-     "citazione": "Lê Hoàng Gia Bảo, Nguyễn Phúc Gia Huy, Vương Đình Minh Quang, Phạm Tuấn Kiệt, Đặng Cao Duy, Nguyễn Trần Trọng Hiệp, Hoàng Trung Anh và Nguyễn Xuân Thành",
-     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "goalkeeper",
-   "club": "PVF",
-   "league": null,
-   "region": "Vietnam",
-   "gender": "male",
-   "score": 13,
-   "confidence": 0.73,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 4.0,
-    "n_sources": 2,
-    "detection_count": 4
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "pvf.com.vn",
-     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond",
-     "seen": "2026-09-17T17:12:41.594570"
-    },
-    {
-     "domain": "en.vff.org.vn",
-     "url": "http://en.vff.org.vn/vietnam-futsal-team-begin-preparations-for-aimag-2026-with-several-new-faces/",
-     "seen": "2026-10-21T12:13:31.645781"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {},
-   "identity_complete": false,
-   "review_flags": "eta_mancante,eta_assente,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-17T17:12:41.594570",
-   "last_seen": "2026-10-21T12:13:31.645781",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Vietnam Football Federation.",
-    "dal": "",
-    "al": "",
-    "categorie": [],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "",
-      "categoria": "",
-      "fonte": "Vietnam Football Federation",
-      "url": "http://en.vff.org.vn/vietnam-futsal-team-begin-preparations-for-aimag-2026-with-several-new-faces/"
-     }
-    ],
-    "fonte": "Vietnam Football Federation",
-    "frase_en": "Called up 1 times by Vietnam Football Federation."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Confermare l'anno di nascita con la società",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced",
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Confirm the birth year with the club",
      "Get performance stats (match reports)"
     ]
    }
@@ -61448,6 +61434,113 @@
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
+   "id": 516,
+   "name": "Phạm Tuấn Kiệt",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "PVF Football Academy",
+     "tipo": "academy",
+     "citazione": "Lê Hoàng Gia Bảo, Nguyễn Phúc Gia Huy, Vương Đình Minh Quang, Phạm Tuấn Kiệt, Đặng Cao Duy, Nguyễn Trần Trọng Hiệp, Hoàng Trung Anh và Nguyễn Xuân Thành",
+     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "PVF",
+   "league": "U16 quốc gia 2026",
+   "region": "Vietnam",
+   "gender": "male",
+   "score": 10,
+   "confidence": 0.55,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 4.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 5
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "pvf.com.vn",
+     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond",
+     "seen": "2026-09-17T17:12:41.594570"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 1,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "low_coverage",
+   "first_detected": "2026-09-17T17:12:41.594570",
+   "last_seen": "2026-12-26T13:39:03.991647",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Produzione documentata: 1 gol",
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Segnale persistente: 5 rilevamenti"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [
+     "Documented output: 1 goals",
+     "Minor context: potentially underpriced",
+     "Persistent signal: 5 detections"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
      "Single source: not yet corroborated",
      "Age not confirmed"
     ],
@@ -70930,113 +71023,6 @@
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "Single source: not yet corroborated",
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Confirm the birth year with the club",
-     "Find a second independent source (aggregators, local press)",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 516,
-   "name": "Phạm Tuấn Kiệt",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "PVF Football Academy",
-     "tipo": "academy",
-     "citazione": "Lê Hoàng Gia Bảo, Nguyễn Phúc Gia Huy, Vương Đình Minh Quang, Phạm Tuấn Kiệt, Đặng Cao Duy, Nguyễn Trần Trọng Hiệp, Hoàng Trung Anh và Nguyễn Xuân Thành",
-     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": "PVF",
-   "league": null,
-   "region": "Vietnam",
-   "gender": "male",
-   "score": 8,
-   "confidence": 0.55,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 0.0,
-    "n_sources": 1,
-    "detection_count": 4
-   },
-   "n_sources": 1,
-   "sources": [
-    {
-     "domain": "pvf.com.vn",
-     "url": "https://pvf.com.vn/pvf-dong-gop-9-thanh-vien-cho-u16-viet-nam-trong-dot-hoi-quan-thang-9-2026/#respond",
-     "seen": "2026-09-17T17:12:41.594570"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_assente",
-   "coverage_tier": "low_coverage",
-   "first_detected": "2026-09-17T17:12:41.594570",
-   "last_seen": "2026-09-24T12:05:44.306392",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato"
-    ],
-    "cautions": [
-     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Una sola fonte: non ancora corroborato",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Confermare l'anno di nascita con la società",
-     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced"
-    ],
-    "cautions_en": [
-     "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "The club appears in no source: re-verify before relying on it",
      "Single source: not yet corroborated",
      "No documented performance stats",
      "Age not confirmed"
@@ -83638,6 +83624,414 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "Name and club stated by GZH — Grupo RBS (Rio Grande do Sul)"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 855,
+   "name": "Pablo Lara",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Récord",
+     "tipo": "national_press",
+     "citazione": "Pablo Lara, de Pumas, aporta seguridad bajo los tres palos",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Récord",
+     "tipo": "national_press",
+     "citazione": "Pablo Lara, de Pumas, aporta seguridad bajo los tres palos",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "goalkeeper",
+   "club": "Pumas",
+   "league": null,
+   "region": "Mexico",
+   "gender": "male",
+   "score": 6,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "record.com.mx",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619",
+     "seen": "2026-12-26T13:39:03.991647"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-26T13:39:03.991647",
+   "last_seen": "2026-12-26T13:39:03.991647",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Récord"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Récord"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 856,
+   "name": "Emmanuel Ochoa",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Récord",
+     "tipo": "national_press",
+     "citazione": "Emmanuel Ochoa, portero de Cruz Azul, ha tenido varias titularidades en su club",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Récord",
+     "tipo": "national_press",
+     "citazione": "Emmanuel Ochoa, portero de Cruz Azul, ha tenido varias titularidades en su club",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "goalkeeper",
+   "club": "Cruz Azul",
+   "league": null,
+   "region": "Mexico",
+   "gender": "male",
+   "score": 6,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "record.com.mx",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619",
+     "seen": "2026-12-26T13:39:03.991647"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-26T13:39:03.991647",
+   "last_seen": "2026-12-26T13:39:03.991647",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Récord"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Récord"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 857,
+   "name": "Everardo López",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Récord",
+     "tipo": "national_press",
+     "citazione": "Everardo López (Toluca)",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Récord",
+     "tipo": "national_press",
+     "citazione": "Everardo López (Toluca)",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "defender",
+   "club": "Toluca",
+   "league": null,
+   "region": "Mexico",
+   "gender": "male",
+   "score": 6,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "record.com.mx",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619",
+     "seen": "2026-12-26T13:39:03.991647"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-26T13:39:03.991647",
+   "last_seen": "2026-12-26T13:39:03.991647",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Récord"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Récord"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 858,
+   "name": "Jaziel Mendoza",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Récord",
+     "tipo": "national_press",
+     "citazione": "Jaziel Mendoza (Cruz Azul)",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Récord",
+     "tipo": "national_press",
+     "citazione": "Jaziel Mendoza (Cruz Azul)",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "defender",
+   "club": "Cruz Azul",
+   "league": null,
+   "region": "Mexico",
+   "gender": "male",
+   "score": 6,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "record.com.mx",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619",
+     "seen": "2026-12-26T13:39:03.991647"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-26T13:39:03.991647",
+   "last_seen": "2026-12-26T13:39:03.991647",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Récord"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Récord"
     ],
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
@@ -97202,6 +97596,104 @@
    }
   },
   {
+   "id": 859,
+   "name": "Diego Ochoa",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Récord",
+     "tipo": "national_press",
+     "citazione": "Diego Ochoa (FC",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "defender",
+   "club": null,
+   "league": null,
+   "region": "Mexico",
+   "gender": "male",
+   "score": 3,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 0.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "record.com.mx",
+     "url": "https://www.record.com.mx/historia/todo-lo-que-debes-saber-de-la-seleccion-mexicana-en-el-2025101313062345619",
+     "seen": "2026-12-26T13:39:03.991647"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,fonte_singola,eta_assente,club_assente",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-26T13:39:03.991647",
+   "last_seen": "2026-12-26T13:39:03.991647",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)"
+    ],
+    "pros_en": [],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)"
+    ]
+   }
+  },
+  {
    "id": 162,
    "name": "Dominik Kotarski",
    "age": null,
@@ -99377,6 +99869,108 @@
     ],
     "next_steps_en": [
      "Confirm the birth year with the club",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 854,
+   "name": "Seamus Coleman",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Trivela",
+     "tipo": "local_press",
+     "citazione": "Seamus Coleman (Sligo Rovers para o Everton, 2009)",
+     "url": "https://trivela.com.br/inglaterra/premier-league/melhores-contratacoes-mercado-janeiro-dois-brasileiros/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Trivela",
+     "tipo": "local_press",
+     "citazione": "Seamus Coleman (Sligo Rovers para o Everton, 2009)",
+     "url": "https://trivela.com.br/inglaterra/premier-league/melhores-contratacoes-mercado-janeiro-dois-brasileiros/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Everton",
+   "league": "Premier League",
+   "region": "Brazil",
+   "gender": "male",
+   "score": 0,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": -20.0,
+    "selection": 0.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "trivela.com.br",
+     "url": "https://trivela.com.br/inglaterra/premier-league/melhores-contratacoes-mercado-janeiro-dois-brasileiros/",
+     "seen": "2026-12-26T13:39:03.991647"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-26T13:39:03.991647",
+   "last_seen": "2026-12-26T13:39:03.991647",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Nome e club scritti da Trivela"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata",
+     "Club/lega ad alta visibilità: poca asimmetria, concorrenza probabile"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Name and club stated by Trivela"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed",
+     "High-visibility club/league: low asymmetry, competition likely"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
      "Get performance stats (match reports)"
     ]
    }
