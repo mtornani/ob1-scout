@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T22:37:53.680530+00:00",
+ "generated_at": "2026-12-27T07:00:36.284263+00:00",
  "version": "1.0.0",
- "build": "bd7b5ac",
- "total": 859,
+ "build": "d6721d5",
+ "total": 863,
  "publishable": 165,
- "tracking": 694,
- "shown": 859,
+ "tracking": 698,
+ "shown": 863,
  "tracking_capped": 0,
  "outcomes": {
   "checked": 12,
@@ -22175,7 +22175,7 @@
     "asymmetry": 8.0,
     "selection": 27.0,
     "n_sources": 1,
-    "detection_count": 6
+    "detection_count": 7
    },
    "n_sources": 1,
    "sources": [
@@ -22196,18 +22196,18 @@
    "review_flags": "fonte_singola,eta_dedotto,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-06T15:40:50.095365",
-   "last_seen": "2026-11-04T19:58:13.553833",
+   "last_seen": "2026-12-27T06:20:11.698754",
    "selezione": {
-    "quante": 6,
-    "frase": "Convocato 6 volte da Federación Colombiana de Fútbol tra settembre 2024 e novembre 2026, dal Sub-17 al Sub-19.",
+    "quante": 7,
+    "frase": "Convocato 7 volte da Federación Colombiana de Fútbol tra settembre 2024 e dicembre 2026, dal Sub-17 al Sub-19.",
     "dal": "2024-09-17",
-    "al": "2026-11-04",
+    "al": "2026-12-26",
     "categorie": [
      "sub-17",
      "sub-19"
     ],
     "progressione": true,
-    "mesi_di_arco": 26,
+    "mesi_di_arco": 27,
     "eventi": [
      {
       "data": "2024-09-17",
@@ -22244,17 +22244,23 @@
       "categoria": "sub-19",
       "fonte": "Federación Colombiana de Fútbol",
       "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+     },
+     {
+      "data": "2026-12-26",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
      }
     ],
     "fonte": "Federación Colombiana de Fútbol",
-    "frase_en": "Called up 6 times by Federación Colombiana de Fútbol between September 2024 and November 2026, from U17 to U19."
+    "frase_en": "Called up 7 times by Federación Colombiana de Fútbol between September 2024 and December 2026, from U17 to U19."
    },
    "anomalie": [
     {
      "codice": "asimmetria_copertura",
      "titolo": "Scelto dalla federazione, assente dalla stampa",
-     "frase": "6 convocazioni di Federación Colombiana de Fútbol, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
-     "frase_en": "6 call-ups by Federación Colombiana de Fútbol, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "frase": "7 convocazioni di Federación Colombiana de Fútbol, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "7 call-ups by Federación Colombiana de Fútbol, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
      "forza": "indicativa",
      "prove": [
       "https://fcf.com.co/2024/09/17/convocatoria-seleccion-colombia-masculina-sub-17-para-el-conmebol-sudamericano-2024/",
@@ -22263,7 +22269,7 @@
       "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
      ],
      "dati": {
-      "convocazioni": 6,
+      "convocazioni": 7,
       "tipi_fonte": [
        "federation"
       ]
@@ -29075,7 +29081,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 3,
-    "detection_count": 5
+    "detection_count": 6
    },
    "n_sources": 3,
    "sources": [
@@ -29106,7 +29112,7 @@
    "review_flags": "eta_dichiarato,club_assente",
    "coverage_tier": "low_coverage",
    "first_detected": "2026-10-24T04:55:35.776867",
-   "last_seen": "2026-11-26T08:46:43.071280",
+   "last_seen": "2026-12-27T06:20:11.698754",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da Fédération Sénégalaise de Football.",
@@ -29133,7 +29139,7 @@
      "Produzione documentata: 1 gol",
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 5 rilevamenti"
+     "Segnale persistente: 6 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo"
@@ -29143,7 +29149,7 @@
      "Documented output: 1 goals",
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 5 detections"
+     "Persistent signal: 6 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it"
@@ -30065,7 +30071,7 @@
     "asymmetry": 8.0,
     "selection": 4.0,
     "n_sources": 4,
-    "detection_count": 11
+    "detection_count": 12
    },
    "n_sources": 4,
    "sources": [
@@ -30101,7 +30107,7 @@
    "review_flags": "eta_dichiarato,club_assente",
    "coverage_tier": "standard",
    "first_detected": "2026-10-03T16:36:29.898535",
-   "last_seen": "2026-12-17T13:39:38.793651",
+   "last_seen": "2026-12-27T06:20:11.698754",
    "selezione": {
     "quante": 1,
     "frase": "Convocato una volta da AUF — Asociación Uruguaya de Fútbol.",
@@ -30127,7 +30133,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 11 rilevamenti"
+     "Segnale persistente: 12 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -30139,7 +30145,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "4 distinct domains mention him",
-     "Persistent signal: 11 detections"
+     "Persistent signal: 12 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -31053,7 +31059,7 @@
     "asymmetry": 8.0,
     "selection": 0.0,
     "n_sources": 3,
-    "detection_count": 233
+    "detection_count": 234
    },
    "n_sources": 3,
    "sources": [
@@ -31084,7 +31090,7 @@
    "review_flags": "eta_dichiarato,club_assente",
    "coverage_tier": "standard",
    "first_detected": "2026-03-01T19:00:00.487652",
-   "last_seen": null,
+   "last_seen": "2026-12-27T06:20:11.698754",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -31092,7 +31098,7 @@
     "pros": [
      "Contesto minore: valore potenzialmente sottoprezzato",
      "3 domini distinti lo nominano",
-     "Segnale persistente: 233 rilevamenti"
+     "Segnale persistente: 234 rilevamenti"
     ],
     "cautions": [
      "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
@@ -31104,7 +31110,7 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "3 distinct domains mention him",
-     "Persistent signal: 233 detections"
+     "Persistent signal: 234 detections"
     ],
     "cautions_en": [
      "The club appears in no source: re-verify before relying on it",
@@ -37049,7 +37055,7 @@
     "asymmetry": -20.0,
     "selection": 0.0,
     "n_sources": 4,
-    "detection_count": 8
+    "detection_count": 9
    },
    "n_sources": 4,
    "sources": [
@@ -37085,7 +37091,7 @@
    "review_flags": "eta_dichiarato,club_dichiarato,gia_coperto_da_tutti",
    "coverage_tier": "standard",
    "first_detected": "2026-10-10T21:56:03.133058",
-   "last_seen": "2026-12-17T13:39:38.793651",
+   "last_seen": "2026-12-27T06:20:11.698754",
    "selezione": {},
    "anomalie": [],
    "publishable": false,
@@ -37094,7 +37100,7 @@
      "Giovane (18 anni)",
      "Nome e club scritti da Transfermarkt",
      "4 domini distinti lo nominano",
-     "Segnale persistente: 8 rilevamenti"
+     "Segnale persistente: 9 rilevamenti"
     ],
     "cautions": [
      "Nessuna statistica di rendimento documentata",
@@ -37107,7 +37113,7 @@
      "Young (18 yo)",
      "Name and club stated by Transfermarkt",
      "4 distinct domains mention him",
-     "Persistent signal: 8 detections"
+     "Persistent signal: 9 detections"
     ],
     "cautions_en": [
      "No documented performance stats",
@@ -40796,6 +40802,179 @@
    }
   },
   {
+   "id": 204,
+   "name": "Camilo Amú",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Camilo Amú – América de Cali",
+     "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Camilo Amú – América de Cali",
+     "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "América de Cali",
+   "league": "Selección Colombia Masculina Sub-19",
+   "region": "Colombia",
+   "gender": "male",
+   "score": 28,
+   "confidence": 0.73,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 24.0,
+    "n_sources": 2,
+    "detection_count": 6
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "fcf.com.co",
+     "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/",
+     "seen": "2026-07-31T04:02:04.097438"
+    },
+    {
+     "domain": "transfermarkt.com",
+     "url": "https://www.transfermarkt.com/camilo-amu/profil/spieler/1420781",
+     "seen": "2026-08-03T04:07:20.536590"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "eta_mancante,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-09-06T15:40:50.095365",
+   "last_seen": "2026-12-27T06:20:11.698754",
+   "selezione": {
+    "quante": 5,
+    "frase": "Convocato 5 volte da Federación Colombiana de Fútbol tra luglio 2026 e dicembre 2026, Sub-19.",
+    "dal": "2026-07-27",
+    "al": "2026-12-26",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 5,
+    "eventi": [
+     {
+      "data": "2026-07-27",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
+     },
+     {
+      "data": "2026-09-06",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/"
+     },
+     {
+      "data": "2026-10-03",
+      "categoria": "",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/10/03/resolucion-super-copa-juvenil-no-028de-2026-2-de-octubre-2026/"
+     },
+     {
+      "data": "2026-11-04",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+     },
+     {
+      "data": "2026-12-26",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     }
+    ],
+    "fonte": "Federación Colombiana de Fútbol",
+    "frase_en": "Called up 5 times by Federación Colombiana de Fútbol between July 2026 and December 2026, U19."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "5 convocazioni di Federación Colombiana de Fútbol, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "5 call-ups by Federación Colombiana de Fútbol, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/",
+      "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/",
+      "https://fcf.com.co/2026/10/03/resolucion-super-copa-juvenil-no-028de-2026-2-de-octubre-2026/",
+      "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+     ],
+     "dati": {
+      "convocazioni": 5,
+      "tipi_fonte": [
+       "aggregator",
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Federación Colombiana de Fútbol",
+     "2 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Federación Colombiana de Fútbol",
+     "2 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
    "id": 582,
    "name": "Martinho Começar",
    "age": null,
@@ -41929,8 +42108,8 @@
    }
   },
   {
-   "id": 204,
-   "name": "Camilo Amú",
+   "id": 202,
+   "name": "Daniel David Socarras Villamil",
    "age": null,
    "age_stato": "assente",
    "age_nota": "",
@@ -41939,14 +42118,14 @@
      "stato": "dichiarato",
      "fonte": "Federación Colombiana de Fútbol",
      "tipo": "federation",
-     "citazione": "Camilo Amú – América de Cali",
+     "citazione": "Daniel David Socarras Villamil – Junior F.C",
      "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
     },
     "club": {
      "stato": "dichiarato",
      "fonte": "Federación Colombiana de Fútbol",
      "tipo": "federation",
-     "citazione": "Camilo Amú – América de Cali",
+     "citazione": "Daniel David Socarras Villamil – Junior F.C",
      "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
     },
     "eta": {
@@ -41965,7 +42144,7 @@
     }
    },
    "position": null,
-   "club": "América de Cali",
+   "club": "Junior F.C",
    "league": "Selección Colombia Masculina Sub-19",
    "region": "Colombia",
    "gender": "male",
@@ -41988,8 +42167,8 @@
     },
     {
      "domain": "transfermarkt.com",
-     "url": "https://www.transfermarkt.com/camilo-amu/profil/spieler/1420781",
-     "seen": "2026-08-03T04:07:20.536590"
+     "url": "https://www.transfermarkt.com/daniel-socarras/profil/spieler/1408636",
+     "seen": "2026-08-01T08:41:41.920525"
     }
    ],
    "n_sources_registro": 2,
@@ -42003,17 +42182,17 @@
    "review_flags": "eta_mancante,eta_assente,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-09-06T15:40:50.095365",
-   "last_seen": "2026-11-04T19:58:13.553833",
+   "last_seen": "2026-12-27T06:20:11.698754",
    "selezione": {
     "quante": 4,
-    "frase": "Convocato 4 volte da Federación Colombiana de Fútbol tra luglio 2026 e novembre 2026, Sub-19.",
+    "frase": "Convocato 4 volte da Federación Colombiana de Fútbol tra luglio 2026 e dicembre 2026, Sub-19.",
     "dal": "2026-07-27",
-    "al": "2026-11-04",
+    "al": "2026-12-26",
     "categorie": [
      "sub-19"
     ],
     "progressione": false,
-    "mesi_di_arco": 4,
+    "mesi_di_arco": 5,
     "eventi": [
      {
       "data": "2026-07-27",
@@ -42028,20 +42207,20 @@
       "url": "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/"
      },
      {
-      "data": "2026-10-03",
-      "categoria": "",
-      "fonte": "Federación Colombiana de Fútbol",
-      "url": "https://fcf.com.co/2026/10/03/resolucion-super-copa-juvenil-no-028de-2026-2-de-octubre-2026/"
-     },
-     {
       "data": "2026-11-04",
       "categoria": "sub-19",
       "fonte": "Federación Colombiana de Fútbol",
       "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+     },
+     {
+      "data": "2026-12-26",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
      }
     ],
     "fonte": "Federación Colombiana de Fútbol",
-    "frase_en": "Called up 4 times by Federación Colombiana de Fútbol between July 2026 and November 2026, U19."
+    "frase_en": "Called up 4 times by Federación Colombiana de Fútbol between July 2026 and December 2026, U19."
    },
    "anomalie": [
     {
@@ -42053,8 +42232,8 @@
      "prove": [
       "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/",
       "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/",
-      "https://fcf.com.co/2026/10/03/resolucion-super-copa-juvenil-no-028de-2026-2-de-octubre-2026/",
-      "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+      "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/",
+      "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
      ],
      "dati": {
       "convocazioni": 4,
@@ -43053,8 +43232,8 @@
    }
   },
   {
-   "id": 202,
-   "name": "Daniel David Socarras Villamil",
+   "id": 200,
+   "name": "Carlos Mario Pérez Cueto",
    "age": null,
    "age_stato": "assente",
    "age_nota": "",
@@ -43063,14 +43242,14 @@
      "stato": "dichiarato",
      "fonte": "Federación Colombiana de Fútbol",
      "tipo": "federation",
-     "citazione": "Daniel David Socarras Villamil – Junior F.C",
+     "citazione": "Carlos Mario Pérez Cueto – Junior F.C",
      "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
     },
     "club": {
      "stato": "dichiarato",
      "fonte": "Federación Colombiana de Fútbol",
      "tipo": "federation",
-     "citazione": "Daniel David Socarras Villamil – Junior F.C",
+     "citazione": "Carlos Mario Pérez Cueto – Junior F.C",
      "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
     },
     "eta": {
@@ -43111,9 +43290,9 @@
      "seen": "2026-07-31T04:02:04.097438"
     },
     {
-     "domain": "transfermarkt.com",
-     "url": "https://www.transfermarkt.com/daniel-socarras/profil/spieler/1408636",
-     "seen": "2026-08-01T08:41:41.920525"
+     "domain": "transfermarkt.co.uk",
+     "url": "https://www.transfermarkt.co.uk/carlos-perez/profil/spieler/1377973",
+     "seen": "2026-08-22T01:58:37.132698"
     }
    ],
    "n_sources_registro": 2,
@@ -43126,18 +43305,18 @@
    "identity_complete": false,
    "review_flags": "eta_mancante,eta_assente,club_dichiarato",
    "coverage_tier": "standard",
-   "first_detected": "2026-09-06T15:40:50.095365",
-   "last_seen": "2026-11-04T19:58:13.553833",
+   "first_detected": "2026-08-22T01:58:37.132698",
+   "last_seen": "2026-12-27T06:20:11.698754",
    "selezione": {
     "quante": 3,
-    "frase": "Convocato 3 volte da Federación Colombiana de Fútbol tra luglio 2026 e novembre 2026, Sub-19.",
+    "frase": "Convocato 3 volte da Federación Colombiana de Fútbol tra luglio 2026 e dicembre 2026, Sub-19.",
     "dal": "2026-07-27",
-    "al": "2026-11-04",
+    "al": "2026-12-26",
     "categorie": [
      "sub-19"
     ],
     "progressione": false,
-    "mesi_di_arco": 4,
+    "mesi_di_arco": 5,
     "eventi": [
      {
       "data": "2026-07-27",
@@ -43152,14 +43331,14 @@
       "url": "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/"
      },
      {
-      "data": "2026-11-04",
+      "data": "2026-12-26",
       "categoria": "sub-19",
       "fonte": "Federación Colombiana de Fútbol",
-      "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
      }
     ],
     "fonte": "Federación Colombiana de Fútbol",
-    "frase_en": "Called up 3 times by Federación Colombiana de Fútbol between July 2026 and November 2026, U19."
+    "frase_en": "Called up 3 times by Federación Colombiana de Fútbol between July 2026 and December 2026, U19."
    },
    "anomalie": [
     {
@@ -43171,7 +43350,7 @@
      "prove": [
       "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/",
       "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/",
-      "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+      "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
      ],
      "dati": {
       "convocazioni": 3,
@@ -45705,6 +45884,171 @@
    }
   },
   {
+   "id": 98,
+   "name": "Deimer Estiven Longas Riva",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Deimer Estiven Longas Riva",
+     "url": "https://fcf.com.co/2026/07/13/convocatoria-de-la-seleccion-colombia-masculina-sub-19-microciclo-previo-a-a-los-juegos-suramericanos-y-centroamericanos-y-del-caribe-2026/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Solicitud de habilitación provisional del jugador DEIMER ESTIVEN LONGAS realizada por el Club EL EQUIPO DEL PUEBLO S.A., para actuar en el partido de fecha 11 de la Supercopa Juvenil FCF 2026",
+     "url": "https://fcf.com.co/2026/06/12/resolucion-super-copa-juvenil-no-013-de-2026-12-de-junio-2026/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": "jugador",
+   "club": "EL EQUIPO DEL PUEBLO S.A.",
+   "league": "Supercopa Juvenil FCF 2026",
+   "region": "Colombia",
+   "gender": "male",
+   "score": 20,
+   "confidence": 0.55,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 22.0,
+    "n_sources": 1,
+    "detection_count": 4
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "fcf.com.co",
+     "url": "https://fcf.com.co/2026/07/13/convocatoria-de-la-seleccion-colombia-masculina-sub-19-microciclo-previo-a-a-los-juegos-suramericanos-y-centroamericanos-y-del-caribe-2026/",
+     "seen": "2026-07-18T08:21:52.280337"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-11-04T19:58:13.553833",
+   "last_seen": "2026-12-27T06:20:11.698754",
+   "selezione": {
+    "quante": 4,
+    "frase": "Convocato 4 volte da Federación Colombiana de Fútbol tra giugno 2026 e dicembre 2026, Sub-19.",
+    "dal": "2026-06-12",
+    "al": "2026-12-26",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 6,
+    "eventi": [
+     {
+      "data": "2026-06-12",
+      "categoria": "",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/06/12/resolucion-super-copa-juvenil-no-013-de-2026-12-de-junio-2026/"
+     },
+     {
+      "data": "2026-07-13",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/07/13/convocatoria-de-la-seleccion-colombia-masculina-sub-19-microciclo-previo-a-a-los-juegos-suramericanos-y-centroamericanos-y-del-caribe-2026/"
+     },
+     {
+      "data": "2026-11-04",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+     },
+     {
+      "data": "2026-12-26",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     }
+    ],
+    "fonte": "Federación Colombiana de Fútbol",
+    "frase_en": "Called up 4 times by Federación Colombiana de Fútbol between June 2026 and December 2026, U19."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "4 convocazioni di Federación Colombiana de Fútbol, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "4 call-ups by Federación Colombiana de Fútbol, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://fcf.com.co/2026/06/12/resolucion-super-copa-juvenil-no-013-de-2026-12-de-junio-2026/",
+      "https://fcf.com.co/2026/07/13/convocatoria-de-la-seleccion-colombia-masculina-sub-19-microciclo-previo-a-a-los-juegos-suramericanos-y-centroamericanos-y-del-caribe-2026/",
+      "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/",
+      "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     ],
+     "dati": {
+      "convocazioni": 4,
+      "tipi_fonte": [
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Federación Colombiana de Fútbol"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Federación Colombiana de Fútbol"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
    "id": 153,
    "name": "Vanessa Puerta",
    "age": 17,
@@ -45975,8 +46319,8 @@
    }
   },
   {
-   "id": 200,
-   "name": "Carlos Mario Pérez Cueto",
+   "id": 201,
+   "name": "Cristian Enrique Uribe Caro",
    "age": null,
    "age_stato": "assente",
    "age_nota": "",
@@ -45985,14 +46329,14 @@
      "stato": "dichiarato",
      "fonte": "Federación Colombiana de Fútbol",
      "tipo": "federation",
-     "citazione": "Carlos Mario Pérez Cueto – Junior F.C",
+     "citazione": "Cristian Enrique Uribe Caro – Atlético Nacional",
      "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
     },
     "club": {
      "stato": "dichiarato",
      "fonte": "Federación Colombiana de Fútbol",
      "tipo": "federation",
-     "citazione": "Carlos Mario Pérez Cueto – Junior F.C",
+     "citazione": "Cristian Enrique Uribe Caro – Atlético Nacional",
      "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
     },
     "eta": {
@@ -46011,8 +46355,8 @@
     }
    },
    "position": null,
-   "club": "Junior F.C",
-   "league": "Selección Colombia Masculina Sub-19",
+   "club": "Atlético Nacional",
+   "league": null,
    "region": "Colombia",
    "gender": "male",
    "score": 20,
@@ -46033,8 +46377,8 @@
      "seen": "2026-07-31T04:02:04.097438"
     },
     {
-     "domain": "transfermarkt.co.uk",
-     "url": "https://www.transfermarkt.co.uk/carlos-perez/profil/spieler/1377973",
+     "domain": "soccerway.com",
+     "url": "https://www.soccerway.com/player/uribe-cristian/dErefj3U/",
      "seen": "2026-08-22T01:58:37.132698"
     }
    ],
@@ -46049,17 +46393,17 @@
    "review_flags": "eta_mancante,eta_assente,club_dichiarato",
    "coverage_tier": "standard",
    "first_detected": "2026-08-22T01:58:37.132698",
-   "last_seen": "2026-09-06T15:40:50.095365",
+   "last_seen": "2026-12-27T06:20:11.698754",
    "selezione": {
     "quante": 2,
-    "frase": "Convocato 2 volte da Federación Colombiana de Fútbol tra luglio 2026 e settembre 2026, Sub-19.",
+    "frase": "Convocato 2 volte da Federación Colombiana de Fútbol tra luglio 2026 e dicembre 2026, Sub-19.",
     "dal": "2026-07-27",
-    "al": "2026-09-06",
+    "al": "2026-12-26",
     "categorie": [
      "sub-19"
     ],
     "progressione": false,
-    "mesi_di_arco": 2,
+    "mesi_di_arco": 5,
     "eventi": [
      {
       "data": "2026-07-27",
@@ -46068,14 +46412,14 @@
       "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
      },
      {
-      "data": "2026-09-06",
+      "data": "2026-12-26",
       "categoria": "sub-19",
       "fonte": "Federación Colombiana de Fútbol",
-      "url": "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/"
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
      }
     ],
     "fonte": "Federación Colombiana de Fútbol",
-    "frase_en": "Called up 2 times by Federación Colombiana de Fútbol between July 2026 and September 2026, U19."
+    "frase_en": "Called up 2 times by Federación Colombiana de Fútbol between July 2026 and December 2026, U19."
    },
    "anomalie": [
     {
@@ -46086,7 +46430,160 @@
      "forza": "indicativa",
      "prove": [
       "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/",
-      "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/"
+      "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     ],
+     "dati": {
+      "convocazioni": 2,
+      "tipi_fonte": [
+       "aggregator",
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Federación Colombiana de Fútbol",
+     "2 domini distinti lo nominano"
+    ],
+    "cautions": [
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Federación Colombiana de Fútbol",
+     "2 distinct domains mention him"
+    ],
+    "cautions_en": [
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 203,
+   "name": "Jaidinson Córdoba Urrutia",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Jaidinson Córdoba Urrutia – Deportivo Independiente Medellín",
+     "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Jaidinson Córdoba Urrutia – Deportivo Independiente Medellín",
+     "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Deportivo Independiente Medellín",
+   "league": null,
+   "region": "Colombia",
+   "gender": "male",
+   "score": 20,
+   "confidence": 0.73,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 14.0,
+    "n_sources": 2,
+    "detection_count": 3
+   },
+   "n_sources": 2,
+   "sources": [
+    {
+     "domain": "fcf.com.co",
+     "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/",
+     "seen": "2026-07-31T04:02:04.097438"
+    },
+    {
+     "domain": "transfermarkt.com",
+     "url": "https://www.transfermarkt.com/jaidinson-cordoba/profil/spieler/1517659",
+     "seen": "2026-08-01T08:41:41.920525"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "eta_mancante,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-27T06:20:11.698754",
+   "last_seen": "2026-12-27T06:20:11.698754",
+   "selezione": {
+    "quante": 2,
+    "frase": "Convocato 2 volte da Federación Colombiana de Fútbol tra luglio 2026 e dicembre 2026, Sub-19.",
+    "dal": "2026-07-27",
+    "al": "2026-12-26",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 5,
+    "eventi": [
+     {
+      "data": "2026-07-27",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
+     },
+     {
+      "data": "2026-12-26",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     }
+    ],
+    "fonte": "Federación Colombiana de Fútbol",
+    "frase_en": "Called up 2 times by Federación Colombiana de Fútbol between July 2026 and December 2026, U19."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "2 convocazioni di Federación Colombiana de Fútbol, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "2 call-ups by Federación Colombiana de Fútbol, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/",
+      "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
      ],
      "dati": {
       "convocazioni": 2,
@@ -47537,164 +48034,6 @@
    }
   },
   {
-   "id": 98,
-   "name": "Deimer Estiven Longas Riva",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Deimer Estiven Longas Riva",
-     "url": "https://fcf.com.co/2026/07/13/convocatoria-de-la-seleccion-colombia-masculina-sub-19-microciclo-previo-a-a-los-juegos-suramericanos-y-centroamericanos-y-del-caribe-2026/"
-    },
-    "club": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Solicitud de habilitación provisional del jugador DEIMER ESTIVEN LONGAS realizada por el Club EL EQUIPO DEL PUEBLO S.A., para actuar en el partido de fecha 11 de la Supercopa Juvenil FCF 2026",
-     "url": "https://fcf.com.co/2026/06/12/resolucion-super-copa-juvenil-no-013-de-2026-12-de-junio-2026/"
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": "jugador",
-   "club": "EL EQUIPO DEL PUEBLO S.A.",
-   "league": "Supercopa Juvenil FCF 2026",
-   "region": "Colombia",
-   "gender": "male",
-   "score": 18,
-   "confidence": 0.55,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 19.0,
-    "n_sources": 1,
-    "detection_count": 3
-   },
-   "n_sources": 1,
-   "sources": [
-    {
-     "domain": "fcf.com.co",
-     "url": "https://fcf.com.co/2026/07/13/convocatoria-de-la-seleccion-colombia-masculina-sub-19-microciclo-previo-a-a-los-juegos-suramericanos-y-centroamericanos-y-del-caribe-2026/",
-     "seen": "2026-07-18T08:21:52.280337"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
-   "coverage_tier": "standard",
-   "first_detected": "2026-11-04T19:58:13.553833",
-   "last_seen": "2026-11-04T19:58:13.553833",
-   "selezione": {
-    "quante": 3,
-    "frase": "Convocato 3 volte da Federación Colombiana de Fútbol tra giugno 2026 e novembre 2026, Sub-19.",
-    "dal": "2026-06-12",
-    "al": "2026-11-04",
-    "categorie": [
-     "sub-19"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 5,
-    "eventi": [
-     {
-      "data": "2026-06-12",
-      "categoria": "",
-      "fonte": "Federación Colombiana de Fútbol",
-      "url": "https://fcf.com.co/2026/06/12/resolucion-super-copa-juvenil-no-013-de-2026-12-de-junio-2026/"
-     },
-     {
-      "data": "2026-07-13",
-      "categoria": "sub-19",
-      "fonte": "Federación Colombiana de Fútbol",
-      "url": "https://fcf.com.co/2026/07/13/convocatoria-de-la-seleccion-colombia-masculina-sub-19-microciclo-previo-a-a-los-juegos-suramericanos-y-centroamericanos-y-del-caribe-2026/"
-     },
-     {
-      "data": "2026-11-04",
-      "categoria": "sub-19",
-      "fonte": "Federación Colombiana de Fútbol",
-      "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
-     }
-    ],
-    "fonte": "Federación Colombiana de Fútbol",
-    "frase_en": "Called up 3 times by Federación Colombiana de Fútbol between June 2026 and November 2026, U19."
-   },
-   "anomalie": [
-    {
-     "codice": "asimmetria_copertura",
-     "titolo": "Scelto dalla federazione, assente dalla stampa",
-     "frase": "3 convocazioni di Federación Colombiana de Fútbol, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
-     "frase_en": "3 call-ups by Federación Colombiana de Fútbol, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
-     "forza": "indicativa",
-     "prove": [
-      "https://fcf.com.co/2026/06/12/resolucion-super-copa-juvenil-no-013-de-2026-12-de-junio-2026/",
-      "https://fcf.com.co/2026/07/13/convocatoria-de-la-seleccion-colombia-masculina-sub-19-microciclo-previo-a-a-los-juegos-suramericanos-y-centroamericanos-y-del-caribe-2026/",
-      "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
-     ],
-     "dati": {
-      "convocazioni": 3,
-      "tipi_fonte": [
-       "federation"
-      ]
-     }
-    }
-   ],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "Nome e club scritti da Federación Colombiana de Fútbol"
-    ],
-    "cautions": [
-     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
-     "Una sola fonte: non ancora corroborato",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Confermare l'anno di nascita con la società",
-     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced",
-     "Name and club stated by Federación Colombiana de Fútbol"
-    ],
-    "cautions_en": [
-     "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "Single source: not yet corroborated",
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Confirm the birth year with the club",
-     "Find a second independent source (aggregators, local press)",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
    "id": 138,
    "name": "Valentina Montenegro",
    "age": null,
@@ -48096,6 +48435,159 @@
       "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/",
       "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/",
       "https://fcf.com.co/2026/10/09/convocatoria-de-la-selecciones-colombia-masculinas-sub20-y-mayores-de-futsal-para-la-conmebol-liga-evolucion-zona-norte-2026/"
+     ],
+     "dati": {
+      "convocazioni": 3,
+      "tipi_fonte": [
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Federación Colombiana de Fútbol"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Federación Colombiana de Fútbol"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 411,
+   "name": "Andres Felipe Marín Bernal",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Andres Felipe Marín Bernal – Atlético Nacional",
+     "url": "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Andres Felipe Marín Bernal – Atlético Nacional",
+     "url": "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Atlético Nacional",
+   "league": "Selección Colombia Masculina Sub-19",
+   "region": "Colombia",
+   "gender": "male",
+   "score": 18,
+   "confidence": 0.55,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 19.0,
+    "n_sources": 1,
+    "detection_count": 3
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "fcf.com.co",
+     "url": "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/",
+     "seen": "2026-09-06T15:40:50.095365"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-09-06T15:40:50.095365",
+   "last_seen": "2026-12-27T06:20:11.698754",
+   "selezione": {
+    "quante": 3,
+    "frase": "Convocato 3 volte da Federación Colombiana de Fútbol tra settembre 2026 e dicembre 2026, Sub-19.",
+    "dal": "2026-09-06",
+    "al": "2026-12-26",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 3,
+    "eventi": [
+     {
+      "data": "2026-09-06",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/"
+     },
+     {
+      "data": "2026-11-04",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+     },
+     {
+      "data": "2026-12-26",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     }
+    ],
+    "fonte": "Federación Colombiana de Fútbol",
+    "frase_en": "Called up 3 times by Federación Colombiana de Fútbol between September 2026 and December 2026, U19."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "3 convocazioni di Federación Colombiana de Fútbol, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "3 call-ups by Federación Colombiana de Fútbol, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/",
+      "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/",
+      "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
      ],
      "dati": {
       "convocazioni": 3,
@@ -53357,152 +53849,6 @@
    }
   },
   {
-   "id": 411,
-   "name": "Andres Felipe Marín Bernal",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Andres Felipe Marín Bernal – Atlético Nacional",
-     "url": "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/"
-    },
-    "club": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Andres Felipe Marín Bernal – Atlético Nacional",
-     "url": "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/"
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": "Atlético Nacional",
-   "league": "Selección Colombia Masculina Sub-19",
-   "region": "Colombia",
-   "gender": "male",
-   "score": 13,
-   "confidence": 0.45,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 14.0,
-    "n_sources": 1,
-    "detection_count": 2
-   },
-   "n_sources": 1,
-   "sources": [
-    {
-     "domain": "fcf.com.co",
-     "url": "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/",
-     "seen": "2026-09-06T15:40:50.095365"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {},
-   "identity_complete": false,
-   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
-   "coverage_tier": "standard",
-   "first_detected": "2026-09-06T15:40:50.095365",
-   "last_seen": "2026-11-04T19:58:13.553833",
-   "selezione": {
-    "quante": 2,
-    "frase": "Convocato 2 volte da Federación Colombiana de Fútbol tra settembre 2026 e novembre 2026, Sub-19.",
-    "dal": "2026-09-06",
-    "al": "2026-11-04",
-    "categorie": [
-     "sub-19"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 2,
-    "eventi": [
-     {
-      "data": "2026-09-06",
-      "categoria": "sub-19",
-      "fonte": "Federación Colombiana de Fútbol",
-      "url": "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/"
-     },
-     {
-      "data": "2026-11-04",
-      "categoria": "sub-19",
-      "fonte": "Federación Colombiana de Fútbol",
-      "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
-     }
-    ],
-    "fonte": "Federación Colombiana de Fútbol",
-    "frase_en": "Called up 2 times by Federación Colombiana de Fútbol between September 2026 and November 2026, U19."
-   },
-   "anomalie": [
-    {
-     "codice": "asimmetria_copertura",
-     "titolo": "Scelto dalla federazione, assente dalla stampa",
-     "frase": "2 convocazioni di Federación Colombiana de Fútbol, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
-     "frase_en": "2 call-ups by Federación Colombiana de Fútbol, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
-     "forza": "indicativa",
-     "prove": [
-      "https://fcf.com.co/2026/09/06/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-suramericanos-santa-fe-2026/",
-      "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
-     ],
-     "dati": {
-      "convocazioni": 2,
-      "tipi_fonte": [
-       "federation"
-      ]
-     }
-    }
-   ],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "Nome e club scritti da Federación Colombiana de Fútbol"
-    ],
-    "cautions": [
-     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
-     "Una sola fonte: non ancora corroborato",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Confermare l'anno di nascita con la società",
-     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced",
-     "Name and club stated by Federación Colombiana de Fútbol"
-    ],
-    "cautions_en": [
-     "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "Single source: not yet corroborated",
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Confirm the birth year with the club",
-     "Find a second independent source (aggregators, local press)",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
    "id": 479,
    "name": "Amber Ogbolu",
    "age": null,
@@ -54461,6 +54807,298 @@
     ],
     "next_steps_en": [
      "Confirm the birth year with the club",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 732,
+   "name": "Alam García",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Alam García – Independiente Yumbo",
+     "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Alam García – Independiente Yumbo",
+     "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Independiente Yumbo",
+   "league": null,
+   "region": "Colombia",
+   "gender": "male",
+   "score": 13,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 14.0,
+    "n_sources": 1,
+    "detection_count": 2
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "fcf.com.co",
+     "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/",
+     "seen": "2026-11-04T19:58:13.553833"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-11-04T19:58:13.553833",
+   "last_seen": "2026-12-27T06:20:11.698754",
+   "selezione": {
+    "quante": 2,
+    "frase": "Convocato 2 volte da Federación Colombiana de Fútbol tra novembre 2026 e dicembre 2026, Sub-19.",
+    "dal": "2026-11-04",
+    "al": "2026-12-26",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 1,
+    "eventi": [
+     {
+      "data": "2026-11-04",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+     },
+     {
+      "data": "2026-12-26",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     }
+    ],
+    "fonte": "Federación Colombiana de Fútbol",
+    "frase_en": "Called up 2 times by Federación Colombiana de Fútbol between November 2026 and December 2026, U19."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "2 convocazioni di Federación Colombiana de Fútbol, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "2 call-ups by Federación Colombiana de Fútbol, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/",
+      "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     ],
+     "dati": {
+      "convocazioni": 2,
+      "tipi_fonte": [
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Federación Colombiana de Fútbol"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Federación Colombiana de Fútbol"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 736,
+   "name": "Francisco Peña",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Francisco Peña – Independiente Yumbo",
+     "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "Francisco Peña – Independiente Yumbo",
+     "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Independiente Yumbo",
+   "league": null,
+   "region": "Colombia",
+   "gender": "male",
+   "score": 13,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 14.0,
+    "n_sources": 1,
+    "detection_count": 2
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "fcf.com.co",
+     "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/",
+     "seen": "2026-11-04T19:58:13.553833"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-11-04T19:58:13.553833",
+   "last_seen": "2026-12-27T06:20:11.698754",
+   "selezione": {
+    "quante": 2,
+    "frase": "Convocato 2 volte da Federación Colombiana de Fútbol tra novembre 2026 e dicembre 2026, Sub-19.",
+    "dal": "2026-11-04",
+    "al": "2026-12-26",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 1,
+    "eventi": [
+     {
+      "data": "2026-11-04",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
+     },
+     {
+      "data": "2026-12-26",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     }
+    ],
+    "fonte": "Federación Colombiana de Fútbol",
+    "frase_en": "Called up 2 times by Federación Colombiana de Fútbol between November 2026 and December 2026, U19."
+   },
+   "anomalie": [
+    {
+     "codice": "asimmetria_copertura",
+     "titolo": "Scelto dalla federazione, assente dalla stampa",
+     "frase": "2 convocazioni di Federación Colombiana de Fútbol, e nessuna delle fonti di stampa che seguiamo lo ha mai scritto. Chi decide lo conosce, chi racconta no.",
+     "frase_en": "2 call-ups by Federación Colombiana de Fútbol, and none of the press outlets we track has ever written about him. The people who pick him know him; the people who report don't.",
+     "forza": "indicativa",
+     "prove": [
+      "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/",
+      "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     ],
+     "dati": {
+      "convocazioni": 2,
+      "tipi_fonte": [
+       "federation"
+      ]
+     }
+    }
+   ],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Federación Colombiana de Fútbol"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Federación Colombiana de Fútbol"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
      "Get performance stats (match reports)"
     ]
    }
@@ -57818,262 +58456,6 @@
     "pros_en": [
      "Minor context: potentially underpriced",
      "Name and club stated by Nigeria Football Federation",
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Confirm the birth year with the club",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 201,
-   "name": "Cristian Enrique Uribe Caro",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Cristian Enrique Uribe Caro – Atlético Nacional",
-     "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
-    },
-    "club": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Cristian Enrique Uribe Caro – Atlético Nacional",
-     "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": "Atlético Nacional",
-   "league": null,
-   "region": "Colombia",
-   "gender": "male",
-   "score": 11,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 4.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "fcf.com.co",
-     "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/",
-     "seen": "2026-07-31T04:02:04.097438"
-    },
-    {
-     "domain": "soccerway.com",
-     "url": "https://www.soccerway.com/player/uribe-cristian/dErefj3U/",
-     "seen": "2026-08-22T01:58:37.132698"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "eta_mancante,eta_assente,club_dichiarato",
-   "coverage_tier": "standard",
-   "first_detected": "2026-08-22T01:58:37.132698",
-   "last_seen": "2026-08-22T01:58:37.132698",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-19 (luglio 2026).",
-    "dal": "2026-07-27",
-    "al": "2026-07-27",
-    "categorie": [
-     "sub-19"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "2026-07-27",
-      "categoria": "sub-19",
-      "fonte": "Federación Colombiana de Fútbol",
-      "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
-     }
-    ],
-    "fonte": "Federación Colombiana de Fútbol",
-    "frase_en": "Called up 1 times by Federación Colombiana de Fútbol, U19."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "Nome e club scritti da Federación Colombiana de Fútbol",
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Confermare l'anno di nascita con la società",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced",
-     "Name and club stated by Federación Colombiana de Fútbol",
-     "2 distinct domains mention him"
-    ],
-    "cautions_en": [
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Confirm the birth year with the club",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 203,
-   "name": "Jaidinson Córdoba Urrutia",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Jaidinson Córdoba Urrutia – Deportivo Independiente Medellín",
-     "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
-    },
-    "club": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Jaidinson Córdoba Urrutia – Deportivo Independiente Medellín",
-     "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": "Deportivo Independiente Medellín",
-   "league": null,
-   "region": "Colombia",
-   "gender": "male",
-   "score": 11,
-   "confidence": 0.63,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 4.0,
-    "n_sources": 2,
-    "detection_count": 2
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "fcf.com.co",
-     "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/",
-     "seen": "2026-07-31T04:02:04.097438"
-    },
-    {
-     "domain": "transfermarkt.com",
-     "url": "https://www.transfermarkt.com/jaidinson-cordoba/profil/spieler/1517659",
-     "seen": "2026-08-01T08:41:41.920525"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {
-    "goals": 0,
-    "assists": 0,
-    "apps": 0,
-    "minutes": 0
-   },
-   "identity_complete": false,
-   "review_flags": "eta_mancante,eta_assente,club_dichiarato",
-   "coverage_tier": "standard",
-   "first_detected": null,
-   "last_seen": null,
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-19 (luglio 2026).",
-    "dal": "2026-07-27",
-    "al": "2026-07-27",
-    "categorie": [
-     "sub-19"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "2026-07-27",
-      "categoria": "sub-19",
-      "fonte": "Federación Colombiana de Fútbol",
-      "url": "http://www.fcf.com.co/2026/07/27/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-los-juegos-centroamericanos-y-del-caribe-santo-domingo-2026/"
-     }
-    ],
-    "fonte": "Federación Colombiana de Fútbol",
-    "frase_en": "Called up 1 times by Federación Colombiana de Fútbol, U19."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "Nome e club scritti da Federación Colombiana de Fútbol",
-     "2 domini distinti lo nominano"
-    ],
-    "cautions": [
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Confermare l'anno di nascita con la società",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced",
-     "Name and club stated by Federación Colombiana de Fútbol",
      "2 distinct domains mention him"
     ],
     "cautions_en": [
@@ -72604,128 +72986,6 @@
    }
   },
   {
-   "id": 732,
-   "name": "Alam García",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Alam García – Independiente Yumbo",
-     "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
-    },
-    "club": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Alam García – Independiente Yumbo",
-     "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": "Independiente Yumbo",
-   "league": null,
-   "region": "Colombia",
-   "gender": "male",
-   "score": 8,
-   "confidence": 0.45,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 4.0,
-    "n_sources": 1,
-    "detection_count": 1
-   },
-   "n_sources": 1,
-   "sources": [
-    {
-     "domain": "fcf.com.co",
-     "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/",
-     "seen": "2026-11-04T19:58:13.553833"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {},
-   "identity_complete": false,
-   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
-   "coverage_tier": "standard",
-   "first_detected": "2026-11-04T19:58:13.553833",
-   "last_seen": "2026-11-04T19:58:13.553833",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-19 (novembre 2026).",
-    "dal": "2026-11-04",
-    "al": "2026-11-04",
-    "categorie": [
-     "sub-19"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "2026-11-04",
-      "categoria": "sub-19",
-      "fonte": "Federación Colombiana de Fútbol",
-      "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
-     }
-    ],
-    "fonte": "Federación Colombiana de Fútbol",
-    "frase_en": "Called up 1 times by Federación Colombiana de Fútbol, U19."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "Nome e club scritti da Federación Colombiana de Fútbol"
-    ],
-    "cautions": [
-     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
-     "Una sola fonte: non ancora corroborato",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Confermare l'anno di nascita con la società",
-     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced",
-     "Name and club stated by Federación Colombiana de Fútbol"
-    ],
-    "cautions_en": [
-     "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "Single source: not yet corroborated",
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Confirm the birth year with the club",
-     "Find a second independent source (aggregators, local press)",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
    "id": 733,
    "name": "Christian Negrete",
    "age": null,
@@ -73007,128 +73267,6 @@
    },
    "position": null,
    "club": "New York Red Bulls (USA)",
-   "league": null,
-   "region": "Colombia",
-   "gender": "male",
-   "score": 8,
-   "confidence": 0.45,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 8.0,
-    "selection": 4.0,
-    "n_sources": 1,
-    "detection_count": 1
-   },
-   "n_sources": 1,
-   "sources": [
-    {
-     "domain": "fcf.com.co",
-     "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/",
-     "seen": "2026-11-04T19:58:13.553833"
-    }
-   ],
-   "n_sources_registro": 1,
-   "stats": {},
-   "identity_complete": false,
-   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
-   "coverage_tier": "standard",
-   "first_detected": "2026-11-04T19:58:13.553833",
-   "last_seen": "2026-11-04T19:58:13.553833",
-   "selezione": {
-    "quante": 1,
-    "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-19 (novembre 2026).",
-    "dal": "2026-11-04",
-    "al": "2026-11-04",
-    "categorie": [
-     "sub-19"
-    ],
-    "progressione": false,
-    "mesi_di_arco": 0,
-    "eventi": [
-     {
-      "data": "2026-11-04",
-      "categoria": "sub-19",
-      "fonte": "Federación Colombiana de Fútbol",
-      "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
-     }
-    ],
-    "fonte": "Federación Colombiana de Fútbol",
-    "frase_en": "Called up 1 times by Federación Colombiana de Fútbol, U19."
-   },
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "Contesto minore: valore potenzialmente sottoprezzato",
-     "Nome e club scritti da Federación Colombiana de Fútbol"
-    ],
-    "cautions": [
-     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
-     "Una sola fonte: non ancora corroborato",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata"
-    ],
-    "next_steps": [
-     "Confermare l'anno di nascita con la società",
-     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "Minor context: potentially underpriced",
-     "Name and club stated by Federación Colombiana de Fútbol"
-    ],
-    "cautions_en": [
-     "Only one domain says anything concrete: the other sources merely confirm the name exists",
-     "Single source: not yet corroborated",
-     "No documented performance stats",
-     "Age not confirmed"
-    ],
-    "next_steps_en": [
-     "Confirm the birth year with the club",
-     "Find a second independent source (aggregators, local press)",
-     "Get performance stats (match reports)"
-    ]
-   }
-  },
-  {
-   "id": 736,
-   "name": "Francisco Peña",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Francisco Peña – Independiente Yumbo",
-     "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
-    },
-    "club": {
-     "stato": "dichiarato",
-     "fonte": "Federación Colombiana de Fútbol",
-     "tipo": "federation",
-     "citazione": "Francisco Peña – Independiente Yumbo",
-     "url": "https://fcf.com.co/2026/11/04/convocatoria-de-la-seleccion-colombia-masculina-sub19-para-microciclo-de-trabajo-noviembre-2026/"
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": "Independiente Yumbo",
    "league": null,
    "region": "Colombia",
    "gender": "male",
@@ -75604,6 +75742,494 @@
     "cautions_en": [
      "Only one domain says anything concrete: the other sources merely confirm the name exists",
      "The club appears in no source: re-verify before relying on it",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 860,
+   "name": "Dayan Pérez",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "6.   Dayan Pérez – Cúcuta Deportivo",
+     "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "6.   Dayan Pérez – Cúcuta Deportivo",
+     "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Cúcuta Deportivo",
+   "league": null,
+   "region": "Colombia",
+   "gender": "male",
+   "score": 8,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "fcf.com.co",
+     "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/",
+     "seen": "2026-12-27T06:20:11.698754"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-27T06:20:11.698754",
+   "last_seen": "2026-12-27T06:20:11.698754",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-19 (dicembre 2026).",
+    "dal": "2026-12-26",
+    "al": "2026-12-26",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "2026-12-26",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     }
+    ],
+    "fonte": "Federación Colombiana de Fútbol",
+    "frase_en": "Called up 1 times by Federación Colombiana de Fútbol, U19."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Federación Colombiana de Fútbol"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Federación Colombiana de Fútbol"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 861,
+   "name": "Emmanuel Benítez",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "9.   Emmanuel Benítez – Atlético Nacional",
+     "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "9.   Emmanuel Benítez – Atlético Nacional",
+     "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Atlético Nacional",
+   "league": null,
+   "region": "Colombia",
+   "gender": "male",
+   "score": 8,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "fcf.com.co",
+     "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/",
+     "seen": "2026-12-27T06:20:11.698754"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-27T06:20:11.698754",
+   "last_seen": "2026-12-27T06:20:11.698754",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-19 (dicembre 2026).",
+    "dal": "2026-12-26",
+    "al": "2026-12-26",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "2026-12-26",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     }
+    ],
+    "fonte": "Federación Colombiana de Fútbol",
+    "frase_en": "Called up 1 times by Federación Colombiana de Fútbol, U19."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Federación Colombiana de Fútbol"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Federación Colombiana de Fútbol"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 862,
+   "name": "Emmanuel Valencia",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "10.   Emmanuel Valencia – Atlético Bucaramanga",
+     "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "10.   Emmanuel Valencia – Atlético Bucaramanga",
+     "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Atlético Bucaramanga",
+   "league": null,
+   "region": "Colombia",
+   "gender": "male",
+   "score": 8,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "fcf.com.co",
+     "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/",
+     "seen": "2026-12-27T06:20:11.698754"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-27T06:20:11.698754",
+   "last_seen": "2026-12-27T06:20:11.698754",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-19 (dicembre 2026).",
+    "dal": "2026-12-26",
+    "al": "2026-12-26",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "2026-12-26",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     }
+    ],
+    "fonte": "Federación Colombiana de Fútbol",
+    "frase_en": "Called up 1 times by Federación Colombiana de Fútbol, U19."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Federación Colombiana de Fútbol"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Federación Colombiana de Fútbol"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
+     "Single source: not yet corroborated",
+     "No documented performance stats",
+     "Age not confirmed"
+    ],
+    "next_steps_en": [
+     "Confirm the birth year with the club",
+     "Find a second independent source (aggregators, local press)",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
+   "id": 863,
+   "name": "Frank Mena",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "13.   Frank Mena – Millonarios F.C.",
+     "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+    },
+    "club": {
+     "stato": "dichiarato",
+     "fonte": "Federación Colombiana de Fútbol",
+     "tipo": "federation",
+     "citazione": "13.   Frank Mena – Millonarios F.C.",
+     "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": "Millonarios F.C.",
+   "league": null,
+   "region": "Colombia",
+   "gender": "male",
+   "score": 8,
+   "confidence": 0.45,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 8.0,
+    "selection": 4.0,
+    "n_sources": 1,
+    "detection_count": 1
+   },
+   "n_sources": 1,
+   "sources": [
+    {
+     "domain": "fcf.com.co",
+     "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/",
+     "seen": "2026-12-27T06:20:11.698754"
+    }
+   ],
+   "n_sources_registro": 1,
+   "stats": {},
+   "identity_complete": false,
+   "review_flags": "eta_mancante,fonte_singola,eta_assente,club_dichiarato",
+   "coverage_tier": "standard",
+   "first_detected": "2026-12-27T06:20:11.698754",
+   "last_seen": "2026-12-27T06:20:11.698754",
+   "selezione": {
+    "quante": 1,
+    "frase": "Convocato una volta da Federación Colombiana de Fútbol, Sub-19 (dicembre 2026).",
+    "dal": "2026-12-26",
+    "al": "2026-12-26",
+    "categorie": [
+     "sub-19"
+    ],
+    "progressione": false,
+    "mesi_di_arco": 0,
+    "eventi": [
+     {
+      "data": "2026-12-26",
+      "categoria": "sub-19",
+      "fonte": "Federación Colombiana de Fútbol",
+      "url": "https://fcf.com.co/2026/12/26/convocatoria-de-la-seleccion-colombia-masculina-sub-19-para-segunda-fase-de-microciclo-de-trabajo-diciembre-2026/"
+     }
+    ],
+    "fonte": "Federación Colombiana de Fútbol",
+    "frase_en": "Called up 1 times by Federación Colombiana de Fútbol, U19."
+   },
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "Contesto minore: valore potenzialmente sottoprezzato",
+     "Nome e club scritti da Federación Colombiana de Fútbol"
+    ],
+    "cautions": [
+     "Un solo dominio dice qualcosa di concreto: le altre fonti confermano solo che il nome esiste",
+     "Una sola fonte: non ancora corroborato",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata"
+    ],
+    "next_steps": [
+     "Confermare l'anno di nascita con la società",
+     "Trovare una seconda fonte indipendente (aggregatori, stampa locale)",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "Minor context: potentially underpriced",
+     "Name and club stated by Federación Colombiana de Fútbol"
+    ],
+    "cautions_en": [
+     "Only one domain says anything concrete: the other sources merely confirm the name exists",
      "Single source: not yet corroborated",
      "No documented performance stats",
      "Age not confirmed"
@@ -85561,6 +86187,123 @@
    }
   },
   {
+   "id": 446,
+   "name": "Wilkenson Siosi",
+   "age": null,
+   "age_stato": "assente",
+   "age_nota": "",
+   "claims": {
+    "nome": {
+     "stato": "dichiarato",
+     "fonte": "OFC — Oceania Football Confederation",
+     "tipo": "confederation",
+     "citazione": "after Wilkenson Siosi had been denied by a point-blank save from Tahitian goalkeeper Tokihi Tahutini.",
+     "url": "https://www.oceaniafootball.com/tahiti-defeat-solomon-islands-to-qualify-for-fifa-u20-world-cup/"
+    },
+    "club": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "eta": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    },
+    "stats": {
+     "stato": "assente",
+     "fonte": "",
+     "tipo": "",
+     "citazione": "",
+     "url": ""
+    }
+   },
+   "position": null,
+   "club": null,
+   "league": null,
+   "region": "Pacific Islands",
+   "gender": "male",
+   "score": 5,
+   "confidence": 0.91,
+   "breakdown": {
+    "youth": 6.0,
+    "production": 0.0,
+    "asymmetry": 0.0,
+    "selection": 0.0,
+    "n_sources": 3,
+    "detection_count": 6
+   },
+   "n_sources": 3,
+   "sources": [
+    {
+     "domain": "oceaniafootball.com",
+     "url": "https://www.oceaniafootball.com/tahiti-defeat-solomon-islands-to-qualify-for-fifa-u20-world-cup/",
+     "seen": "2026-09-11T05:02:28.512947"
+    },
+    {
+     "domain": "besoccer.com",
+     "url": "https://www.besoccer.com/player/siosi-w-3864583",
+     "seen": "2026-10-10T21:56:03.133058"
+    },
+    {
+     "domain": "ng.soccerway.com",
+     "url": "https://ng.soccerway.com/player/siosi-wilkenson/C4Xz8OMP/",
+     "seen": "2026-12-27T06:20:11.698754"
+    }
+   ],
+   "n_sources_registro": 2,
+   "stats": {
+    "goals": 0,
+    "assists": 0,
+    "apps": 0,
+    "minutes": 0
+   },
+   "identity_complete": false,
+   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
+   "coverage_tier": "standard",
+   "first_detected": "2026-09-11T05:02:28.512947",
+   "last_seen": "2026-12-27T06:20:11.698754",
+   "selezione": {},
+   "anomalie": [],
+   "publishable": false,
+   "assessment": {
+    "pros": [
+     "3 domini distinti lo nominano",
+     "Segnale persistente: 6 rilevamenti"
+    ],
+    "cautions": [
+     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
+     "Nessuna statistica di rendimento documentata",
+     "Età non confermata",
+     "Club non identificato"
+    ],
+    "next_steps": [
+     "Verificare il club attuale",
+     "Confermare l'anno di nascita con la società",
+     "Recuperare statistiche di rendimento (referti gara)"
+    ],
+    "pros_en": [
+     "3 distinct domains mention him",
+     "Persistent signal: 6 detections"
+    ],
+    "cautions_en": [
+     "The club appears in no source: re-verify before relying on it",
+     "No documented performance stats",
+     "Age not confirmed",
+     "Club not identified"
+    ],
+    "next_steps_en": [
+     "Verify the current club",
+     "Confirm the birth year with the club",
+     "Get performance stats (match reports)"
+    ]
+   }
+  },
+  {
    "id": 447,
    "name": "Tokihi Tahutini",
    "age": null,
@@ -87276,113 +88019,6 @@
      "Verify the current club",
      "Confirm the birth year with the club",
      "Find a second independent source (aggregators, local press)"
-    ]
-   }
-  },
-  {
-   "id": 446,
-   "name": "Wilkenson Siosi",
-   "age": null,
-   "age_stato": "assente",
-   "age_nota": "",
-   "claims": {
-    "nome": {
-     "stato": "dichiarato",
-     "fonte": "OFC — Oceania Football Confederation",
-     "tipo": "confederation",
-     "citazione": "after Wilkenson Siosi had been denied by a point-blank save from Tahitian goalkeeper Tokihi Tahutini.",
-     "url": "https://www.oceaniafootball.com/tahiti-defeat-solomon-islands-to-qualify-for-fifa-u20-world-cup/"
-    },
-    "club": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "eta": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    },
-    "stats": {
-     "stato": "assente",
-     "fonte": "",
-     "tipo": "",
-     "citazione": "",
-     "url": ""
-    }
-   },
-   "position": null,
-   "club": null,
-   "league": null,
-   "region": "Pacific Islands",
-   "gender": "male",
-   "score": 4,
-   "confidence": 0.73,
-   "breakdown": {
-    "youth": 6.0,
-    "production": 0.0,
-    "asymmetry": 0.0,
-    "selection": 0.0,
-    "n_sources": 2,
-    "detection_count": 5
-   },
-   "n_sources": 2,
-   "sources": [
-    {
-     "domain": "oceaniafootball.com",
-     "url": "https://www.oceaniafootball.com/tahiti-defeat-solomon-islands-to-qualify-for-fifa-u20-world-cup/",
-     "seen": "2026-09-11T05:02:28.512947"
-    },
-    {
-     "domain": "besoccer.com",
-     "url": "https://www.besoccer.com/player/siosi-w-3864583",
-     "seen": "2026-10-10T21:56:03.133058"
-    }
-   ],
-   "n_sources_registro": 2,
-   "stats": {},
-   "identity_complete": false,
-   "review_flags": "club_mancante,eta_mancante,eta_assente,club_assente",
-   "coverage_tier": "standard",
-   "first_detected": "2026-09-11T05:02:28.512947",
-   "last_seen": "2026-12-17T13:39:38.793651",
-   "selezione": {},
-   "anomalie": [],
-   "publishable": false,
-   "assessment": {
-    "pros": [
-     "2 domini distinti lo nominano",
-     "Segnale persistente: 5 rilevamenti"
-    ],
-    "cautions": [
-     "Il club non compare in nessuna fonte: da riverificare prima di usarlo",
-     "Nessuna statistica di rendimento documentata",
-     "Età non confermata",
-     "Club non identificato"
-    ],
-    "next_steps": [
-     "Verificare il club attuale",
-     "Confermare l'anno di nascita con la società",
-     "Recuperare statistiche di rendimento (referti gara)"
-    ],
-    "pros_en": [
-     "2 distinct domains mention him",
-     "Persistent signal: 5 detections"
-    ],
-    "cautions_en": [
-     "The club appears in no source: re-verify before relying on it",
-     "No documented performance stats",
-     "Age not confirmed",
-     "Club not identified"
-    ],
-    "next_steps_en": [
-     "Verify the current club",
-     "Confirm the birth year with the club",
-     "Get performance stats (match reports)"
     ]
    }
   },
